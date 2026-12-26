@@ -1,0 +1,19 @@
+{
+  "expected_issues": 37,
+  "issues_found": 37,
+  "articles_listed": 154,
+  "articles_imported": 154,
+  "pdf_links_found": 152,
+  "pdfs_downloaded": 152,
+  "pdf_bytes": 152610133,
+  "articles_without_pdf": [
+    "630",
+    "663"
+  ],
+  "retracted": [
+    "630"
+  ],
+  "errors": [
+    "No PDF link: https://abcresearchalert.com/article/view/663"
+  ]
+}

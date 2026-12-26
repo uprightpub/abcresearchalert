@@ -1,0 +1,636 @@
+[
+  {
+    "id": "124",
+    "url": "https://abcresearchalert.com/issue/view/124",
+    "title": "Vol. 13 No. 1 (2025): January-April Issue",
+    "volume": 13,
+    "number": 1,
+    "year": 2025,
+    "articles": [
+      "677"
+    ],
+    "cover": "assets/covers/124.png",
+    "doi": "https://doi.org/10.18034/ra.v13i1",
+    "published": "30-04-2025"
+  },
+  {
+    "id": "123",
+    "url": "https://abcresearchalert.com/issue/view/123",
+    "title": "Vol. 12 No. 3 (2024): September-December Issue",
+    "volume": 12,
+    "number": 3,
+    "year": 2024,
+    "articles": [],
+    "cover": "assets/covers/123.png",
+    "doi": "https://doi.org/10.18034/ra.v12i3",
+    "published": "31-12-2024"
+  },
+  {
+    "id": "122",
+    "url": "https://abcresearchalert.com/issue/view/122",
+    "title": "Vol. 12 No. 2 (2024): May-August Issue",
+    "volume": 12,
+    "number": 2,
+    "year": 2024,
+    "articles": [
+      "669"
+    ],
+    "cover": "assets/covers/122.png",
+    "doi": "https://doi.org/10.18034/ra.v12i2",
+    "published": "01-05-2024"
+  },
+  {
+    "id": "121",
+    "url": "https://abcresearchalert.com/issue/view/121",
+    "title": "Vol. 12 No. 1 (2024): January-April Issue",
+    "volume": 12,
+    "number": 1,
+    "year": 2024,
+    "articles": [
+      "668",
+      "673",
+      "676"
+    ],
+    "cover": "assets/covers/121.png",
+    "doi": "https://doi.org/10.18034/ra.v12i1",
+    "published": "01-01-2024"
+  },
+  {
+    "id": "120",
+    "url": "https://abcresearchalert.com/issue/view/120",
+    "title": "Vol. 11 No. 3 (2023): September-December Issue",
+    "volume": 11,
+    "number": 3,
+    "year": 2023,
+    "articles": [
+      "664",
+      "667"
+    ],
+    "cover": "assets/covers/120.png",
+    "doi": "https://doi.org/10.18034/ra.v11i3",
+    "published": "31-12-2023"
+  },
+  {
+    "id": "119",
+    "url": "https://abcresearchalert.com/issue/view/119",
+    "title": "Vol. 11 No. 2 (2023): May-August Issue",
+    "volume": 11,
+    "number": 2,
+    "year": 2023,
+    "articles": [
+      "656",
+      "657",
+      "658"
+    ],
+    "cover": "assets/covers/119.png",
+    "doi": "https://doi.org/10.18034/ra.v11i2",
+    "published": "21-05-2023"
+  },
+  {
+    "id": "116",
+    "url": "https://abcresearchalert.com/issue/view/116",
+    "title": "Vol. 11 No. 1 (2023): January-April Issue",
+    "volume": 11,
+    "number": 1,
+    "year": 2023,
+    "articles": [
+      "647",
+      "652",
+      "646"
+    ],
+    "cover": "assets/covers/116.png",
+    "doi": "https://doi.org/10.18034/ra.v11i1",
+    "published": "11-02-2023"
+  },
+  {
+    "id": "113",
+    "url": "https://abcresearchalert.com/issue/view/113",
+    "title": "Vol. 10 No. 3 (2022): September-December Issue",
+    "volume": 10,
+    "number": 3,
+    "year": 2022,
+    "articles": [
+      "626",
+      "629",
+      "653",
+      "630",
+      "631",
+      "638",
+      "639",
+      "640",
+      "643",
+      "644"
+    ],
+    "cover": "assets/covers/113.png",
+    "doi": "https://doi.org/10.18034/ra.v10i3",
+    "published": "01-09-2022"
+  },
+  {
+    "id": "110",
+    "url": "https://abcresearchalert.com/issue/view/110",
+    "title": "Vol. 10 No. 2 (2022): May-August Issue",
+    "volume": 10,
+    "number": 2,
+    "year": 2022,
+    "articles": [
+      "608",
+      "610",
+      "611",
+      "612",
+      "613",
+      "618"
+    ],
+    "cover": "assets/covers/110.png",
+    "doi": "https://doi.org/10.18034/ra.v10i2",
+    "published": "04-06-2022"
+  },
+  {
+    "id": "107",
+    "url": "https://abcresearchalert.com/issue/view/107",
+    "title": "Vol. 10 No. 1 (2022): January-April Issue",
+    "volume": 10,
+    "number": 1,
+    "year": 2022,
+    "articles": [
+      "588",
+      "600",
+      "604"
+    ],
+    "cover": "assets/covers/107.png",
+    "doi": "https://doi.org/10.18034/ra.v10i1",
+    "published": "01-01-2022"
+  },
+  {
+    "id": "106",
+    "url": "https://abcresearchalert.com/issue/view/106",
+    "title": "Vol. 9 No. 3 (2021): September-December Issue",
+    "volume": 9,
+    "number": 3,
+    "year": 2021,
+    "articles": [
+      "581",
+      "584"
+    ],
+    "cover": "assets/covers/106.png",
+    "doi": "https://doi.org/10.18034/ra.v9i3",
+    "published": "25-08-2021"
+  },
+  {
+    "id": "102",
+    "url": "https://abcresearchalert.com/issue/view/102",
+    "title": "Vol. 9 No. 2 (2021): May-August Issue",
+    "volume": 9,
+    "number": 2,
+    "year": 2021,
+    "articles": [
+      "544",
+      "557",
+      "561",
+      "563",
+      "567",
+      "573"
+    ],
+    "cover": "assets/covers/102.png",
+    "doi": "https://doi.org/10.18034/ra.v9i2",
+    "published": "30-05-2021"
+  },
+  {
+    "id": "96",
+    "url": "https://abcresearchalert.com/issue/view/96",
+    "title": "Vol. 9 No. 1 (2021): January-April Issue",
+    "volume": 9,
+    "number": 1,
+    "year": 2021,
+    "articles": [
+      "504",
+      "513",
+      "525"
+    ],
+    "cover": "assets/covers/96.png",
+    "doi": "https://doi.org/10.18034/ra.v9i1",
+    "published": "12-01-2021"
+  },
+  {
+    "id": "66",
+    "url": "https://abcresearchalert.com/issue/view/66",
+    "title": "Vol. 8 No. 3 (2020): September-December Issue",
+    "volume": 8,
+    "number": 3,
+    "year": 2020,
+    "articles": [
+      "485",
+      "488",
+      "489",
+      "496",
+      "497",
+      "661"
+    ],
+    "cover": "assets/covers/66.png",
+    "doi": "https://doi.org/10.18034/ra.v8i3",
+    "published": "14-08-2020"
+  },
+  {
+    "id": "65",
+    "url": "https://abcresearchalert.com/issue/view/65",
+    "title": "Vol. 8 No. 2 (2020): May-August Issue",
+    "volume": 8,
+    "number": 2,
+    "year": 2020,
+    "articles": [
+      "455",
+      "469",
+      "477",
+      "482"
+    ],
+    "cover": "assets/covers/65.png",
+    "doi": "https://doi.org/10.18034/ra.v8i2",
+    "published": "01-05-2020"
+  },
+  {
+    "id": "64",
+    "url": "https://abcresearchalert.com/issue/view/64",
+    "title": "Vol. 8 No. 1 (2020): January-April Issue",
+    "volume": 8,
+    "number": 1,
+    "year": 2020,
+    "articles": [
+      "447",
+      "448",
+      "449",
+      "451"
+    ],
+    "cover": "assets/covers/64.png",
+    "doi": "https://doi.org/10.18034/ra.v8i1",
+    "published": "31-01-2020"
+  },
+  {
+    "id": "62",
+    "url": "https://abcresearchalert.com/issue/view/62",
+    "title": "Vol. 7 No. 3 (2019): September-December Issue",
+    "volume": 7,
+    "number": 3,
+    "year": 2019,
+    "articles": [
+      "262",
+      "264",
+      "265",
+      "266",
+      "268",
+      "269",
+      "270",
+      "546",
+      "602",
+      "654",
+      "660",
+      "663"
+    ],
+    "cover": "assets/covers/62.png",
+    "doi": "https://doi.org/10.18034/ra.v7i3",
+    "published": "28-09-2019"
+  },
+  {
+    "id": "61",
+    "url": "https://abcresearchalert.com/issue/view/61",
+    "title": "Vol. 7 No. 2 (2019): May-August Issue",
+    "volume": 7,
+    "number": 2,
+    "year": 2019,
+    "articles": [
+      "259",
+      "260",
+      "261"
+    ],
+    "cover": "assets/covers/61.png",
+    "doi": "https://doi.org/10.18034/ra.v7i2",
+    "published": "19-06-2019"
+  },
+  {
+    "id": "60",
+    "url": "https://abcresearchalert.com/issue/view/60",
+    "title": "Vol. 7 No. 1 (2019): January-April Issue",
+    "volume": 7,
+    "number": 1,
+    "year": 2019,
+    "articles": [
+      "236",
+      "246",
+      "247",
+      "249",
+      "255",
+      "256",
+      "257",
+      "258",
+      "254",
+      "237",
+      "250"
+    ],
+    "cover": "assets/covers/60.png",
+    "doi": "https://doi.org/10.18034/ra.v7i1",
+    "published": "09-01-2019"
+  },
+  {
+    "id": "59",
+    "url": "https://abcresearchalert.com/issue/view/59",
+    "title": "Vol. 6 No. 3 (2018): September-December Issue",
+    "volume": 6,
+    "number": 3,
+    "year": 2018,
+    "articles": [
+      "332",
+      "333",
+      "334",
+      "335",
+      "662",
+      "336",
+      "672"
+    ],
+    "cover": "assets/covers/59.png",
+    "doi": "https://doi.org/10.18034/ra.v6i3",
+    "published": "31-12-2018"
+  },
+  {
+    "id": "58",
+    "url": "https://abcresearchalert.com/issue/view/58",
+    "title": "Vol. 6 No. 2 (2018): May-August Issue",
+    "volume": 6,
+    "number": 2,
+    "year": 2018,
+    "articles": [
+      "329",
+      "330",
+      "331"
+    ],
+    "cover": "assets/covers/58.png",
+    "doi": "https://doi.org/10.18034/ra.v6i2",
+    "published": "31-08-2018"
+  },
+  {
+    "id": "57",
+    "url": "https://abcresearchalert.com/issue/view/57",
+    "title": "Vol. 6 No. 1 (2018): January-April Issue",
+    "volume": 6,
+    "number": 1,
+    "year": 2018,
+    "articles": [
+      "318",
+      "319",
+      "320",
+      "321",
+      "322",
+      "323",
+      "324",
+      "325",
+      "326",
+      "327",
+      "328"
+    ],
+    "cover": "assets/covers/57.png",
+    "doi": "https://doi.org/10.18034/ra.v6i1",
+    "published": "30-04-2018"
+  },
+  {
+    "id": "56",
+    "url": "https://abcresearchalert.com/issue/view/56",
+    "title": "Vol. 5 No. 3 (2017): September-December Issue",
+    "volume": 5,
+    "number": 3,
+    "year": 2017,
+    "articles": [
+      "315",
+      "316",
+      "317",
+      "590",
+      "650",
+      "655",
+      "659"
+    ],
+    "cover": "assets/covers/56.png",
+    "doi": "https://doi.org/10.18034/ra.v5i3",
+    "published": "31-12-2017"
+  },
+  {
+    "id": "55",
+    "url": "https://abcresearchalert.com/issue/view/55",
+    "title": "Vol. 5 No. 2 (2017): May-August Issue",
+    "volume": 5,
+    "number": 2,
+    "year": 2017,
+    "articles": [
+      "312",
+      "313",
+      "314"
+    ],
+    "cover": "assets/covers/55.png",
+    "doi": "https://doi.org/10.18034/ra.v5i2",
+    "published": "31-08-2017"
+  },
+  {
+    "id": "54",
+    "url": "https://abcresearchalert.com/issue/view/54",
+    "title": "Vol. 5 No. 1 (2017): January-April Issue",
+    "volume": 5,
+    "number": 1,
+    "year": 2017,
+    "articles": [
+      "309",
+      "310",
+      "311"
+    ],
+    "cover": "assets/covers/54.png",
+    "doi": "https://doi.org/10.18034/ra.v5i1",
+    "published": "30-04-2017"
+  },
+  {
+    "id": "53",
+    "url": "https://abcresearchalert.com/issue/view/53",
+    "title": "Vol. 4 No. 3 (2016): September-December Issue",
+    "volume": 4,
+    "number": 3,
+    "year": 2016,
+    "articles": [
+      "306",
+      "307",
+      "308",
+      "651"
+    ],
+    "cover": "assets/covers/53.png",
+    "doi": "https://doi.org/10.18034/ra.v4i3",
+    "published": "31-12-2016"
+  },
+  {
+    "id": "52",
+    "url": "https://abcresearchalert.com/issue/view/52",
+    "title": "Vol. 4 No. 2 (2016): May-August Issue",
+    "volume": 4,
+    "number": 2,
+    "year": 2016,
+    "articles": [
+      "303",
+      "304",
+      "305"
+    ],
+    "cover": "assets/covers/52.png",
+    "doi": "https://doi.org/10.18034/ra.v4i2",
+    "published": "31-08-2016"
+  },
+  {
+    "id": "51",
+    "url": "https://abcresearchalert.com/issue/view/51",
+    "title": "Vol. 4 No. 1 (2016): January-April Issue",
+    "volume": 4,
+    "number": 1,
+    "year": 2016,
+    "articles": [
+      "300",
+      "301",
+      "302"
+    ],
+    "cover": "assets/covers/51.png",
+    "doi": "https://doi.org/10.18034/ra.v4i1",
+    "published": "30-04-2016"
+  },
+  {
+    "id": "50",
+    "url": "https://abcresearchalert.com/issue/view/50",
+    "title": "Vol. 3 No. 3 (2015): September-December Issue",
+    "volume": 3,
+    "number": 3,
+    "year": 2015,
+    "articles": [
+      "297",
+      "298",
+      "299"
+    ],
+    "cover": "assets/covers/50.png",
+    "doi": "https://doi.org/10.18034/ra.v3i3",
+    "published": "31-12-2015"
+  },
+  {
+    "id": "49",
+    "url": "https://abcresearchalert.com/issue/view/49",
+    "title": "Vol. 3 No. 2 (2015): May-August Issue",
+    "volume": 3,
+    "number": 2,
+    "year": 2015,
+    "articles": [
+      "294",
+      "295",
+      "296"
+    ],
+    "cover": "assets/covers/49.png",
+    "doi": "https://doi.org/10.18034/ra.v3i2",
+    "published": "31-08-2015"
+  },
+  {
+    "id": "48",
+    "url": "https://abcresearchalert.com/issue/view/48",
+    "title": "Vol. 3 No. 1 (2015): January-April Issue",
+    "volume": 3,
+    "number": 1,
+    "year": 2015,
+    "articles": [
+      "291",
+      "292",
+      "293"
+    ],
+    "cover": "assets/covers/48.png",
+    "doi": "https://doi.org/10.18034/ra.v3i1",
+    "published": "30-04-2015"
+  },
+  {
+    "id": "47",
+    "url": "https://abcresearchalert.com/issue/view/47",
+    "title": "Vol. 2 No. 3 (2014): September-December Issue",
+    "volume": 2,
+    "number": 3,
+    "year": 2014,
+    "articles": [
+      "288",
+      "289",
+      "290"
+    ],
+    "cover": "assets/covers/47.png",
+    "doi": "https://doi.org/10.18034/ra.v2i3",
+    "published": "31-12-2014"
+  },
+  {
+    "id": "46",
+    "url": "https://abcresearchalert.com/issue/view/46",
+    "title": "Vol. 2 No. 2 (2014): May-August Issue",
+    "volume": 2,
+    "number": 2,
+    "year": 2014,
+    "articles": [
+      "285",
+      "286",
+      "287"
+    ],
+    "cover": "assets/covers/46.png",
+    "doi": "https://doi.org/10.18034/ra.v2i2",
+    "published": "31-08-2014"
+  },
+  {
+    "id": "45",
+    "url": "https://abcresearchalert.com/issue/view/45",
+    "title": "Vol. 2 No. 1 (2014): January-April Issue",
+    "volume": 2,
+    "number": 1,
+    "year": 2014,
+    "articles": [
+      "284",
+      "282",
+      "283"
+    ],
+    "cover": "assets/covers/45.png",
+    "doi": "https://doi.org/10.18034/ra.v2i1",
+    "published": "30-04-2014"
+  },
+  {
+    "id": "44",
+    "url": "https://abcresearchalert.com/issue/view/44",
+    "title": "Vol. 1 No. 3 (2013): September-December Issue",
+    "volume": 1,
+    "number": 3,
+    "year": 2013,
+    "articles": [
+      "280",
+      "279",
+      "281"
+    ],
+    "cover": "assets/covers/44.png",
+    "doi": "https://doi.org/10.18034/ra.v1i3",
+    "published": "31-12-2013"
+  },
+  {
+    "id": "43",
+    "url": "https://abcresearchalert.com/issue/view/43",
+    "title": "Vol. 1 No. 2 (2013): May-August Issue",
+    "volume": 1,
+    "number": 2,
+    "year": 2013,
+    "articles": [
+      "277",
+      "278",
+      "276"
+    ],
+    "cover": "assets/covers/43.png",
+    "doi": "https://doi.org/10.18034/ra.v1i2",
+    "published": "31-08-2013"
+  },
+  {
+    "id": "42",
+    "url": "https://abcresearchalert.com/issue/view/42",
+    "title": "Vol. 1 No. 1 (2013): January-April Issue",
+    "volume": 1,
+    "number": 1,
+    "year": 2013,
+    "articles": [
+      "243",
+      "244",
+      "245"
+    ],
+    "cover": "assets/covers/42.png",
+    "doi": "https://doi.org/10.18034/ra.v1i1",
+    "published": "30-04-2013"
+  }
+]
