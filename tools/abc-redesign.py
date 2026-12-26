@@ -227,6 +227,8 @@ for p in ROOT.rglob('*.html'):
    links=[l for l in m.xpath('.//article//a[@href]') if l.get('href','').lower()==url.lower()]
    if not links:raise RuntimeError('Registered DOI row missing for '+aid)
    link=links[0]
+   parent=link.getparent()
+   if parent.tag=='p' and re.fullmatch(r'\s*DOI\s*:\s*',parent.text or '',re.I):parent.text=None
    link.set('target','_blank');link.set('rel','noopener noreferrer')
    if not link.xpath('./img[@class="doi-logo"]'):
     label=link.text or doi
