@@ -1,4 +1,8 @@
 {
+  "license_panels": 154,
+  "explicit_copyright_notices": 47,
+  "duplicate_license_links_removed": 47,
+  "missing_license_links_added": 107,
   "canonical_short_article_urls": 154,
   "legacy_article_redirects": 154,
   "short_article_links_updated": 24,
