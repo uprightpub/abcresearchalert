@@ -5,3 +5,7 @@
 
 /* Compact DOI identity and article certificate companion actions. */
 .doi-mini{display:inline-flex;align-items:center;gap:4px;line-height:1}.doi-mini img{width:22px;height:22px;object-fit:contain;vertical-align:middle}.certificate-companion.button{margin-left:8px;margin-bottom:4px}.result-foot .certificate-companion{margin:0}
+
+/* Distinct certificate action: warm orange complements the journal's burgundy and gold. */
+.certificate-download .button.secondary{background:#ffdfb3;border-color:#d28a39;color:#62330f;box-shadow:0 1px 2px rgba(98,51,15,.08)}
+.certificate-download .button.secondary:hover{background:#ffd097;border-color:#b86e28;color:#512407;text-decoration:none}

@@ -393,7 +393,7 @@ for p in ROOT.rglob('*.html'):
   for previous in full[0].xpath('./p[@class="certificate-download"]'):previous.drop_tree()
   p_cert=etree.Element('p',attrib={'class':'certificate-download'})
   link=etree.SubElement(p_cert,'a',href=r+cert['file'],attrib={'class':'button secondary','target':'_blank','rel':'noopener noreferrer'})
-  link.text='View Certificate'
+  link.text='Download Certificate'
   full[0].insert(2,p_cert)
   if item.get('original_pagination'):
    for key,name in [('firstpage','citation_firstpage'),('lastpage','citation_lastpage')]:
@@ -481,7 +481,7 @@ for f in ROOT.rglob('*.html'):
   certificate_pdf_link_count+=1
   cert=certificate_manifest[aid]
   parent=pdf_link.getparent()
-  # Article detail has its own prominent View Certificate button.
+  # Article detail has its own prominent Download Certificate button.
   existing=[a for a in parent.xpath('.//a[@href]') if site_target(f,a.get('href'))==cert['file']]
   if not existing:
    r='../'*len(f.relative_to(ROOT).parent.parts) or './'

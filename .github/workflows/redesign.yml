@@ -47,7 +47,7 @@ jobs:
             aid=str(x['id'])
             doc=html.parse(str(root/x['short_path']/'index.html'))
             assert cert[aid]['verify_url']==x['article_url']
-            assert len(doc.xpath('//a[normalize-space(.)="View Certificate"]'))==1
+            assert len(doc.xpath('//a[normalize-space(.)="Download Certificate"]'))==1
             assert len(doc.xpath('//a[@class="license-details"]'))==1
             assert doc.xpath('//link[@rel="license"]/@href')==['https://creativecommons.org/licenses/by-nc/4.0/']
             assert len(doc.xpath('//a[@class="copyright-policy-link"]'))==1
