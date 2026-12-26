@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-26",
+  "articles": 154,
+  "latest": 8,
+  "most_viewed": 8,
+  "most_cited": 8,
+  "download_coverage": 154,
+  "citation_coverage": 153,
+  "editorial_members": 12,
+  "editor_photos_recovered": 4,
+  "missing_editor_photos": [
+    "Dr. Sher Zaman Safi",
+    "Dr. Jimmy Tam Huy Pham",
+    "Dr. N. Ramu",
+    "Dr. Punit Kumar Dwivedi",
+    "Dr. Ayman Batisha",
+    "Dr. Mojtaba Moradi",
+    "Dr. Mirza Barjees Baig",
+    "Shah Md. Al-Emran Sarker"
+  ],
+  "discovery_logos": 8,
+  "favicon": true,
+  "submit_image": true,
+  "video_thumbnail": true,
+  "pages": 530
+}
