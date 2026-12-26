@@ -187,8 +187,6 @@ for p in ROOT.rglob('*.html'):
  path=str(p.relative_to(ROOT).parent).strip('.')+'/'
  if p==ROOT/'index.html':
   for hero in d.xpath('//section[contains(@class,"hero")]'):hero.drop_tree()
-  li=issues[0]
-  cover=h(li.get('cover',''))
   years=sorted({i['year'] for i in issues},reverse=True)
   yeargrid='<div class="yeargrid">'+''.join(f'<a href="archives/{y}/">{y}<span>{sum(i["year"]==y for i in issues)} issue'+('s' if sum(i['year']==y for i in issues)!=1 else '')+'</span></a>' for y in years)+'</div>'
   submit_img=imgs.get('submit-original')
@@ -202,7 +200,7 @@ for p in ROOT.rglob('*.html'):
   tabs=f'''<section class="research-section"><div class="section-heading"><h2>Research articles</h2><a href="archives/">All articles ↗</a></div><div class="tabs" role="tablist" aria-label="Article listings"><button role="tab" id="tab-latest" aria-controls="latest" aria-selected="true">Latest</button><button role="tab" id="tab-viewed" aria-controls="viewed" aria-selected="false">Most Viewed</button><button role="tab" id="tab-cited" aria-controls="cited" aria-selected="false">Most Cited</button></div><div id="latest" role="tabpanel" aria-labelledby="tab-latest">{''.join(article(a) for a in latest)}</div><div id="viewed" role="tabpanel" aria-labelledby="tab-viewed"><p class="metric-note">{h(note)}</p>{''.join(article(a,'viewed') for a in viewed)}</div><div id="cited" role="tabpanel" aria-labelledby="tab-cited"><p class="metric-note">{h(note2)}</p>{''.join(article(a,'cited') for a in cited)}</div></section>'''
   process=[('Submit','Send your manuscript through our online submission form.'),('Technical check','The editorial office checks completeness and suitability.'),('Editorial review','A consulting editor evaluates the submission and may request revisions.'),('Acceptance & proofs','After acceptance, applicable APC is confirmed and publication proofs are prepared.'),('Open access publication','Accepted work is published online with free access and citation details.')]
   processbody=''.join(f'<div class="process-step"><span>{i+1:02d}</span><h3>{h(t)}</h3><p>{h(desc)}</p></div>' for i,(t,desc) in enumerate(process))
-  contents=f'''<div class="home-layout"><div class="home-main"><section class="intro"><div class="intro-copy"><p class="eyebrow">Multidisciplinary research since 2013</p><h1>Research without<br>boundaries.</h1><p>ABC Research Alert makes scholarly research, theses and working papers freely accessible to readers around the world.</p><a class="button" href="about/">About the journal ↗</a></div><div class="current-issue"><img src="{cover}" alt="Current issue"><small>Current issue</small><a href="issue/view/{li["id"]}/">{h(li["title"])} ↗</a></div></section>{tabs}<section class="section archive-home"><div class="section-heading"><h2>Browse by year</h2><a href="archives/">All archives ↗</a></div>{yeargrid}</section><section class="section"><div class="section-heading"><h2>Straightforward Publication Process</h2></div><div class="process-grid">{processbody}</div><a href="submissions/" class="button secondary">Author guidelines ↗</a></section></div>{sidebar}</div>'''
+  contents=f'''<div class="home-layout"><div class="home-main"><section class="intro"><div class="intro-copy"><p class="eyebrow">Multidisciplinary research since 2013</p><h1>Research without<br>boundaries.</h1><p>ABC Research Alert makes scholarly research, theses and working papers freely accessible to readers around the world.</p><a class="button" href="about/">About the journal ↗</a></div><div class="current-issue" aria-label="Journal identity"><img src="{h(imgs['archive-journal-logo'])}" alt="ABC Research Alert"></div></section>{tabs}<section class="section archive-home"><div class="section-heading"><h2>Browse by year</h2><a href="archives/">All archives ↗</a></div>{yeargrid}</section><section class="section"><div class="section-heading"><h2>Straightforward Publication Process</h2></div><div class="process-grid">{processbody}</div><a href="submissions/" class="button secondary">Author guidelines ↗</a></section></div>{sidebar}</div>'''
   for child in list(m):m.remove(child)
   m.text=None
   m.append(html.fragment_fromstring(contents))
@@ -263,3 +261,12 @@ if archive_box_count!=len({int(i['year']) for i in issues}):raise RuntimeError('
 report={'doi_icon_articles':doi_icon_count,'archive_logo_volume_boxes':archive_box_count,'date':stamp,'articles':len(articles),'latest':len(latest),'most_viewed':len(viewed),'most_cited':len(cited),'download_coverage':sum(v is not None for v in download.values()),'citation_coverage':sum(a.get('doi','').lower() in citations for a in articles),'editorial_members':len(editors),'editor_photos_recovered':sum('editor-'+str(i+1) in imgs for i in range(len(editors))),'missing_editor_photos':[e[0] for i,e in enumerate(editors) if 'editor-'+str(i+1) not in imgs],'discovery_logos':sum(k in imgs for _,k,_,_ in discovery),'favicon':(ROOT/'favicon.ico').exists(),'submit_image':'submit-original' in imgs,'video_thumbnail':'video-preview' in imgs,'pages':len(list(ROOT.rglob('*.html')))}
 (DATA/'redesign-report.json').write_text(json.dumps(report,indent=2))
 print(json.dumps(report,indent=2),flush=True)
+
+# Run the complete migration audit on the actual generated version before publishing.
+import runpy
+runpy.run_path('tools/final-audit.py',run_name='__main__')
+from lxml import html
+home_doc=html.parse(str(ROOT/'index.html'))
+if any('current issue' in t.lower() for t in home_doc.xpath('//main//text()|//main//img/@alt')):raise RuntimeError('Current issue label still visible')
+# Keep a sitemap reference available on the target custom domain.
+(ROOT/'robots.txt').write_text('User-agent: *\\nAllow: /\\nSitemap: https://abcresearchalert.com/sitemap.xml\\n',encoding='utf-8')
