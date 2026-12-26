@@ -21,7 +21,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: pip install lxml Pillow
+      - run: pip install lxml Pillow reportlab
       - name: Generate distinct new design
         run: |
           cp tools/abc-style.css site/assets/style.css
@@ -39,7 +39,18 @@ jobs:
           assert len(a)==154
           assert len(list((root/'article/view').glob('*/index.html')))==154
           assert len(list((root/'issue/view').glob('*/index.html')))==37
-          assert len(list(root.rglob('*.pdf')))==152
+          assert sum(len(x['pdfs']) for x in a)==152
+          cert=json.loads((root/'data/certificates.json').read_text())
+          assert len(cert)==len(list(root.glob('certificates/*.pdf')))==154
+          from hashlib import sha256
+          for x in a:
+            aid=str(x['id'])
+            doc=html.parse(str(root/'article/view'/aid/'index.html'))
+            assert len(doc.xpath('//a[normalize-space(.)="Download Certificate"]'))==1
+            artifact=root/cert[aid]['file']
+            assert artifact.read_bytes().startswith(b'%PDF-')
+            assert sha256(artifact.read_bytes()).hexdigest()==cert[aid]['sha256']
+            assert cert[aid]['doi']==x.get('doi','')
           d=html.parse(str(root/'index.html'))
           assert [len(x.xpath('.//article')) for x in d.xpath('//*[@role="tabpanel"]')]==[8,8,8]
           assert len(d.xpath('//a[@class="discovery-card"]'))==8

@@ -233,6 +233,9 @@ doi_icon_count=0
 apa_styled_count=0
 archive_box_count=0
 if 'doi-logo' not in imgs or 'archive-journal-logo' not in imgs:raise RuntimeError('Required DOI or archive logo missing')
+from runpy import run_path
+certificate_manifest=run_path('tools/abc-certificates.py')['generate'](ROOT,articles,imgs)
+
 def write_doc(p,d):p.write_text('<!doctype html>\n'+html.tostring(d,encoding='unicode',method='html'),encoding='utf-8')
 def replace_node(old,markup):
  old.getparent().replace(old,html.fragment_fromstring(markup))
@@ -335,6 +338,14 @@ for p in ROOT.rglob('*.html'):
 
 
   item=article_by_id[aid]
+  cert=certificate_manifest[aid]
+  full=[n for n in m.xpath('.//aside/div[@class="panel"]') if any(' '.join(hx.itertext()).strip()=='Full text' for hx in n.xpath('./h3'))]
+  if len(full)!=1:raise RuntimeError('Certificate panel missing '+aid)
+  for previous in full[0].xpath('./p[@class="certificate-download"]'):previous.drop_tree()
+  p_cert=etree.Element('p',attrib={'class':'certificate-download'})
+  link=etree.SubElement(p_cert,'a',href=r+cert['file'],attrib={'class':'button secondary','download':cert['certificate_id']+'.pdf'})
+  link.text='Download Certificate'
+  full[0].insert(2,p_cert)
   if item.get('original_pagination'):
    for key,name in [('firstpage','citation_firstpage'),('lastpage','citation_lastpage')]:
     nodes=head.xpath('./meta[@name=$name]',name=name)
@@ -393,7 +404,7 @@ for p in ROOT.rglob('*.html'):
 if apa_styled_count!=len(articles):raise RuntimeError(f'APA citation coverage: {apa_styled_count}/{len(articles)}')
 if doi_icon_count!=len(registered_articles):raise RuntimeError(f'DOI icon coverage: {doi_icon_count}/{len(registered_articles)}')
 if archive_box_count!=len({int(i['year']) for i in issues}):raise RuntimeError('Archive box coverage mismatch')
-report={'apa_styled_articles':apa_styled_count,'doi_icon_articles':doi_icon_count,'archive_logo_volume_boxes':archive_box_count,'date':stamp,'articles':len(articles),'latest':len(latest),'most_viewed':len(viewed),'most_cited':len(cited),'download_coverage':sum(v is not None for v in download.values()),'citation_coverage':sum(a.get('doi','').lower() in citations for a in articles),'editorial_members':len(editors),'editor_photos_recovered':sum('editor-'+str(i+1) in imgs for i in range(len(editors))),'missing_editor_photos':[e[0] for i,e in enumerate(editors) if 'editor-'+str(i+1) not in imgs],'discovery_logos':sum(k in imgs for _,k,_,_ in discovery),'favicon':(ROOT/'favicon.ico').exists(),'submit_image':'submit-original' in imgs,'video_thumbnail':'video-preview' in imgs,'pages':len(list(ROOT.rglob('*.html')))}
+report={'certificate_count':len(certificate_manifest),'apa_styled_articles':apa_styled_count,'doi_icon_articles':doi_icon_count,'archive_logo_volume_boxes':archive_box_count,'date':stamp,'articles':len(articles),'latest':len(latest),'most_viewed':len(viewed),'most_cited':len(cited),'download_coverage':sum(v is not None for v in download.values()),'citation_coverage':sum(a.get('doi','').lower() in citations for a in articles),'editorial_members':len(editors),'editor_photos_recovered':sum('editor-'+str(i+1) in imgs for i in range(len(editors))),'missing_editor_photos':[e[0] for i,e in enumerate(editors) if 'editor-'+str(i+1) not in imgs],'discovery_logos':sum(k in imgs for _,k,_,_ in discovery),'favicon':(ROOT/'favicon.ico').exists(),'submit_image':'submit-original' in imgs,'video_thumbnail':'video-preview' in imgs,'pages':len(list(ROOT.rglob('*.html')))}
 
 metadata_report={'pdf_files_checked':sum(len(v) for v in counts.values()),'articles_with_pdf':len(counts),'article_local_pagination_count':len(pagination_changes),'pagination_corrections':pagination_changes,'reference_cleanup_articles':len(reference_changes),'reference_cleanup_totals':{k:sum(v.get(k,0) for v in reference_changes.values()) for k in ['end_markers_removed','empty_entries_removed','running_headers_removed','repeated_author_names_expanded','split_references_repaired','control_characters_removed']},'reference_cleanup':reference_changes,'existing_numeric_page_span_discrepancies':span_discrepancies,'remaining_exact_duplicate_references':duplicate_refs,'missing_pdf_articles':[a['id'] for a in articles if not a['pdfs']],'source_pdf_changed':False}
 (DATA/'metadata-audit.json').write_text(json.dumps(metadata_report,ensure_ascii=False,indent=2),encoding='utf-8')
