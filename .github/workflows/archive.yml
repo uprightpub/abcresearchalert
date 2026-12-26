@@ -1,0 +1,56 @@
+name: Import and publish open access archive
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'tools/migrate.py'
+      - '.github/workflows/archive.yml'
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: abc-archive
+  cancel-in-progress: false
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install parser
+        run: pip install lxml
+      - name: Collect metadata and PDFs, generate and validate static pages
+        run: python tools/migrate.py
+      - name: Preserve migration report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: migration-report
+          path: site/data/migration-report.json
+          if-no-files-found: warn
+      - name: Commit the verified static archive
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site
+          if ! git diff --cached --quiet; then
+            git commit -m "Import verified open access archive"
+            git push origin HEAD:main
+          fi
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+  deploy:
+    needs: import
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
