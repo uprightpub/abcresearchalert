@@ -3,12 +3,14 @@
   "checks": {
     "article_pages": 154,
     "doi_metadata": 153,
+    "legacy_article_redirects": 154,
+    "canonical_short_article_urls": 154,
     "reference_metadata": 142,
     "pdf_checksums": 152,
     "legacy_pdf_routes": 304,
     "issue_pages": 37,
-    "html_pages": 530,
-    "internal_links_checked": 17074,
+    "html_pages": 684,
+    "internal_links_checked": 22307,
     "sitemap_urls": 218
   },
   "exceptions": [

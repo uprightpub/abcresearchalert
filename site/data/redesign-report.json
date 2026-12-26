@@ -1,4 +1,7 @@
 {
+  "canonical_short_article_urls": 154,
+  "legacy_article_redirects": 154,
+  "short_article_links_updated": 178,
   "pdf_links_with_certificate": 631,
   "certificate_companion_links": 479,
   "certificate_count": 154,
@@ -19,5 +22,5 @@
   "favicon": true,
   "submit_image": true,
   "video_thumbnail": true,
-  "pages": 530
+  "pages": 684
 }
