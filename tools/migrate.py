@@ -114,7 +114,7 @@ def article(aid):
    pdfs.append({'path':path,'source':u,'galley':gid,'size':p.stat().st_size,'sha256':hashlib.sha256(p.read_bytes()).hexdigest()})
  if not meta.get('citation_pdf_url') and not retracted:errors.append('No PDF link: '+url)
  if not meta.get('citation_author') and not retracted:errors.append('No authors: '+url)
- citation=gettext(d,'//div[contains(@class,"citation_display")]//div[contains(@class,"value")]')
+ citation=gettext(d,'//*[@id="citationOutput"]')
  record={'id':aid,'source':url,'issue_id':i['id'],'year':i['year'],'volume':i['volume'],'issue':i['number'],'title':title,'authors':meta.get('citation_author',[]),'affiliations':meta.get('citation_author_institution',[]),'abstract':abstract,'keywords':meta.get('citation_keywords',[]),'date':one('date',i['published']),'firstpage':one('firstpage'),'lastpage':one('lastpage'),'doi':one('doi'),'references':meta.get('citation_reference',[]),'license':license_text,'license_urls':license_urls,'citation':citation,'pdfs':pdfs,'source_pdf_count':len(meta.get('citation_pdf_url',[])),'retracted':retracted}
  print('Article',aid,'PDFs',len(pdfs),flush=True)
  return record
@@ -190,13 +190,22 @@ def info(item):
  for el in block.xpath('.//script|.//style|.//form|.//iframe|.//input|.//button|.//img|.//h1|.//nav'):el.drop_tree()
  for a in block.xpath('.//a[@href]'):
   link=urljoin(u,a.get('href'))
+  if p=='submissions/' and urlparse(link).path in ('/login','/user/register'):
+   a.drop_tag();continue
+  if link.startswith(BASE+'/'):
+   local={'/issue/archive':'archives/','/about/submissions':'submissions/','/apc':'apc/','/about/privacy':'privacy/','/retract':'retractions/'}.get(urlparse(link).path)
+   if local:
+    a.set('href','@@ROOT@@'+local);continue
   if link.startswith(('http://','https://','mailto:')):a.set('href',link)
   else:a.attrib.pop('href',None)
  for e in block.iter():
   for k in list(e.attrib):
    if k not in ('href','colspan','rowspan','lang'):del e.attrib[k]
  content=html.tostring(block,encoding='unicode',method='html')
- page(p+'index.html',t,'<h1>'+h(t)+'</h1><div class="panel">'+content+'</div>')
+ cta=''
+ if p in ('submissions/','thesis/'):
+  cta='<p><a class="button" href="https://form.jotform.me/abcralert/submission" target="_blank" rel="noopener">Submit through Jotform</a></p>'
+ page(p+'index.html',t,'<h1>'+h(t)+'</h1>'+cta+'<div class="panel">'+content+'</div>')
 for item in routes:info(item)
 latest=issue_list[0] if issue_list else None
 cover=f'<img class="cover" src="@@ROOT@@{latest["cover"]}" alt="Latest journal issue cover">' if latest and latest['cover'] else ''
@@ -204,8 +213,9 @@ hero=f'<section class="hero"><div class="wrap hero-grid"><div><p class="meta">OP
 pg='<div class="policygrid">'+''.join(f'<a href="@@ROOT@@{p}">{h(t)}</a>' for t,p in policies)+'</div>'
 page('index.html','Home','<h2>Latest research</h2><div class="panel">'+''.join(arlink(a) for a in articles[:6])+'</div><div class="section"><h2>Browse research</h2>'+yeargrid+'</div><div class="section"><h2>Publishing policies</h2>'+pg+'</div>',hero=hero)
 # Preserve common legacy navigational routes, without relying on the former PHP application.
-for old,new in [('issue/archive','archives/'),('issue/archive/2','archives/'),('issue/current',f'issue/view/{latest["id"]}/' if latest else 'archives/'),('about/editorialTeam','editors/'),('about/submissions','submissions/'),('contactus','contact/')]:
- page(old+'/index.html','Archive',f'<h1>Continue to the journal</h1><a class="button" href="@@ROOT@@{new}">Open page</a>')
+for old,new in [('issue/archive','archives/'),('issue/archive/2','archives/'),('issue/current',f'issue/view/{latest["id"]}/' if latest else 'archives/'),('about/editorialTeam','editors/'),('about/submissions','submissions/'),('contactus','contact/'),('retract','retractions/'),('about/privacy','privacy/')]:
+ depth=len(Path(old).parts);dest='../'*depth+new
+ page(old+'/index.html','Archive',f'<h1>Continue to the journal</h1><a class="button" href="@@ROOT@@{new}">Open page</a>',metas=f'<meta http-equiv="refresh" content="0; url={h(dest)}">',canonical=CANON+'/'+new)
 write('.nojekyll','')
 report={'expected_issues':37,'issues_found':len(issue_list),'articles_listed':len(index),'articles_imported':len(articles),'pdf_links_found':sum(a['source_pdf_count'] for a in articles),'pdfs_downloaded':sum(len(a['pdfs']) for a in articles),'pdf_bytes':sum(p['size'] for a in articles for p in a['pdfs']),'articles_without_pdf':[a['id'] for a in articles if not a['pdfs']],'retracted':[a['id'] for a in articles if a['retracted']],'errors':errors}
 write('data/migration-report.json',json.dumps(report,ensure_ascii=False,indent=2))
@@ -213,3 +223,4 @@ print(json.dumps(report,indent=2),flush=True)
 if len(issue_list)!=37 or len(index)!=len(articles) or report['pdf_links_found']!=report['pdfs_downloaded'] or not articles or report['pdf_bytes']>=900_000_000:
  raise SystemExit('Archive completeness or size check failed; do not deploy.')
 if errors:print('Review migration report for source gaps before cutover.')
+
