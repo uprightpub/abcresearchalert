@@ -1,0 +1,46 @@
+name: Final technical audit and migration preparation
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/final-audit.yml'
+      - 'tools/final-audit.py'
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: abc-archive
+  cancel-in-progress: false
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install lxml
+      - name: Verify archive and prepare sitemap
+        run: python tools/final-audit.py
+      - name: Commit audit report and sitemap
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site/data/final-audit.json site/sitemap.xml site/robots.txt
+          if ! git diff --cached --quiet; then
+            git commit -m "Finalize archive technical audit and prepare sitemap"
+            git push origin HEAD:main
+          fi
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+  deploy:
+    needs: audit
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/deploy-pages@v4
+        id: deployment
