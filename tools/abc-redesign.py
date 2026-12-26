@@ -360,8 +360,8 @@ for p in ROOT.rglob('*.html'):
   if len(full)!=1:raise RuntimeError('Certificate panel missing '+aid)
   for previous in full[0].xpath('./p[@class="certificate-download"]'):previous.drop_tree()
   p_cert=etree.Element('p',attrib={'class':'certificate-download'})
-  link=etree.SubElement(p_cert,'a',href=r+cert['file'],attrib={'class':'button secondary','download':cert['certificate_id']+'.pdf'})
-  link.text='Download Certificate'
+  link=etree.SubElement(p_cert,'a',href=r+cert['file'],attrib={'class':'button secondary','target':'_blank','rel':'noopener noreferrer'})
+  link.text='View Certificate'
   full[0].insert(2,p_cert)
   if item.get('original_pagination'):
    for key,name in [('firstpage','citation_firstpage'),('lastpage','citation_lastpage')]:
@@ -449,13 +449,13 @@ for f in ROOT.rglob('*.html'):
   certificate_pdf_link_count+=1
   cert=certificate_manifest[aid]
   parent=pdf_link.getparent()
-  # Article detail has its own prominent Download Certificate button.
+  # Article detail has its own prominent View Certificate button.
   existing=[a for a in parent.xpath('.//a[@href]') if site_target(f,a.get('href'))==cert['file']]
   if not existing:
    r='../'*len(f.relative_to(ROOT).parent.parts) or './'
    cls='pdf-link certificate-companion' if 'pdf-link' in pdf_link.get('class','').split() else 'button secondary certificate-companion'
-   link=etree.Element('a',href=r+cert['file'],attrib={'class':cls,'download':cert['certificate_id']+'.pdf'})
-   link.text='Certificate ↓'
+   link=etree.Element('a',href=r+cert['file'],attrib={'class':cls,'target':'_blank','rel':'noopener noreferrer'})
+   link.text='Certificate ↗'
    pdf_link.addnext(link)
    added=True;changed=True
    certificate_companion_count+=1

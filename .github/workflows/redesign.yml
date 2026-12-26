@@ -47,7 +47,7 @@ jobs:
             aid=str(x['id'])
             doc=html.parse(str(root/x['short_path']/'index.html'))
             assert cert[aid]['verify_url']==x['article_url']
-            assert len(doc.xpath('//a[normalize-space(.)="Download Certificate"]'))==1
+            assert len(doc.xpath('//a[normalize-space(.)="View Certificate"]'))==1
             artifact=root/cert[aid]['file']
             assert artifact.read_bytes().startswith(b'%PDF-')
             assert sha256(artifact.read_bytes()).hexdigest()==cert[aid]['sha256']
@@ -59,14 +59,21 @@ jobs:
           assert (root/'favicon.ico').exists()
           assert len(html.parse(str(root/'editors/index.html')).xpath('//article[@class="editor-card"]'))==12
           bad=[]
+          certificate_links=0
           for f in root.rglob('*.html'):
-            for link in html.parse(str(f)).xpath('//a/@href|//link[@rel="stylesheet"]/@href|//link[@rel="icon"]/@href|//img/@src|//script[@src]/@src'):
+            page=html.parse(str(f))
+            for link in page.xpath('//a[contains(@href,"certificates/") and contains(@href,".pdf")]'):
+              assert link.get('target')=='_blank' and 'noopener' in link.get('rel','') and 'download' not in link.attrib
+              certificate_links+=1
+            for link in page.xpath('//a/@href|//link[@rel="stylesheet"]/@href|//link[@rel="icon"]/@href|//img/@src|//script[@src]/@src'):
               u=urlparse(link)
               if u.scheme or u.netloc or not u.path: continue
               p=(f.parent/unquote(u.path)).resolve()
               if p.is_dir():p=p/'index.html'
               if not p.exists():bad.append((str(f.relative_to(root)),link))
           if bad: print(bad[:30]);raise SystemExit('Broken internal links')
+          assert certificate_links>=154
+          print('Certificate PDF new-tab links verified:',certificate_links)
           print('All archive counts, tabs, logos, editor records and relative links verified.')
           PY
       - name: Commit verified static redesign
