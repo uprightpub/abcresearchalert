@@ -1,0 +1,1726 @@
+{
+  "pdf_files_checked": 152,
+  "articles_with_pdf": 152,
+  "article_local_pagination_count": 88,
+  "pagination_corrections": {
+    "584": {
+      "original": {
+        "firstpage": "Bangladesh",
+        "lastpage": "Bangladesh",
+        "citation_label": "Bangladesh"
+      },
+      "firstpage": "1",
+      "lastpage": "18",
+      "pdf_pages": 18
+    },
+    "581": {
+      "original": {
+        "firstpage": "Malaysia",
+        "lastpage": "Malaysia",
+        "citation_label": "Malaysia"
+      },
+      "firstpage": "1",
+      "lastpage": "11",
+      "pdf_pages": 11
+    },
+    "270": {
+      "original": {
+        "firstpage": "Canada",
+        "lastpage": "Canada",
+        "citation_label": "Canada"
+      },
+      "firstpage": "1",
+      "lastpage": "19",
+      "pdf_pages": 19
+    },
+    "269": {
+      "original": {
+        "firstpage": "Bangladesh",
+        "lastpage": "Bangladesh",
+        "citation_label": "Bangladesh"
+      },
+      "firstpage": "1",
+      "lastpage": "9",
+      "pdf_pages": 9
+    },
+    "268": {
+      "original": {
+        "firstpage": "Bangladesh",
+        "lastpage": "Bangladesh",
+        "citation_label": "Bangladesh"
+      },
+      "firstpage": "1",
+      "lastpage": "7",
+      "pdf_pages": 7
+    },
+    "266": {
+      "original": {
+        "firstpage": "Bangladesh",
+        "lastpage": "Bangladesh",
+        "citation_label": "Bangladesh"
+      },
+      "firstpage": "1",
+      "lastpage": "9",
+      "pdf_pages": 9
+    },
+    "265": {
+      "original": {
+        "firstpage": "Sudan",
+        "lastpage": "Sudan",
+        "citation_label": "Sudan"
+      },
+      "firstpage": "1",
+      "lastpage": "4",
+      "pdf_pages": 4
+    },
+    "264": {
+      "original": {
+        "firstpage": "Bangladesh",
+        "lastpage": "Bangladesh",
+        "citation_label": "Bangladesh"
+      },
+      "firstpage": "1",
+      "lastpage": "7",
+      "pdf_pages": 7
+    },
+    "262": {
+      "original": {
+        "firstpage": "Bangladesh",
+        "lastpage": "Bangladesh",
+        "citation_label": "Bangladesh"
+      },
+      "firstpage": "1",
+      "lastpage": "13",
+      "pdf_pages": 13
+    },
+    "261": {
+      "original": {
+        "firstpage": "Bangladesh",
+        "lastpage": "Bangladesh",
+        "citation_label": "Bangladesh"
+      },
+      "firstpage": "1",
+      "lastpage": "13",
+      "pdf_pages": 13
+    },
+    "260": {
+      "original": {
+        "firstpage": "Ethiopia",
+        "lastpage": "Ethiopia",
+        "citation_label": "Ethiopia"
+      },
+      "firstpage": "1",
+      "lastpage": "12",
+      "pdf_pages": 12
+    },
+    "259": {
+      "original": {
+        "firstpage": "Malaysia",
+        "lastpage": "Malaysia",
+        "citation_label": "Malaysia"
+      },
+      "firstpage": "1",
+      "lastpage": "12",
+      "pdf_pages": 12
+    },
+    "258": {
+      "original": {
+        "firstpage": "Bangladesh",
+        "lastpage": "Bangladesh",
+        "citation_label": "Bangladesh"
+      },
+      "firstpage": "1",
+      "lastpage": "9",
+      "pdf_pages": 9
+    },
+    "257": {
+      "original": {
+        "firstpage": "Bangladesh",
+        "lastpage": "Bangladesh",
+        "citation_label": "Bangladesh"
+      },
+      "firstpage": "1",
+      "lastpage": "16",
+      "pdf_pages": 16
+    },
+    "256": {
+      "original": {
+        "firstpage": "Bangladesh",
+        "lastpage": "Bangladesh",
+        "citation_label": "Bangladesh"
+      },
+      "firstpage": "1",
+      "lastpage": "5",
+      "pdf_pages": 5
+    },
+    "255": {
+      "original": {
+        "firstpage": "Bangladesh",
+        "lastpage": "Bangladesh",
+        "citation_label": "Bangladesh"
+      },
+      "firstpage": "1",
+      "lastpage": "10",
+      "pdf_pages": 10
+    },
+    "254": {
+      "original": {
+        "firstpage": "Malaysia",
+        "lastpage": "Malaysia",
+        "citation_label": "Malaysia"
+      },
+      "firstpage": "1",
+      "lastpage": "10",
+      "pdf_pages": 10
+    },
+    "250": {
+      "original": {
+        "firstpage": "Thailand",
+        "lastpage": "Thailand",
+        "citation_label": "Thailand"
+      },
+      "firstpage": "1",
+      "lastpage": "84",
+      "pdf_pages": 84
+    },
+    "249": {
+      "original": {
+        "firstpage": "Malaysia",
+        "lastpage": "Malaysia",
+        "citation_label": "Malaysia"
+      },
+      "firstpage": "1",
+      "lastpage": "11",
+      "pdf_pages": 11
+    },
+    "247": {
+      "original": {
+        "firstpage": "Malaysia",
+        "lastpage": "Malaysia",
+        "citation_label": "Malaysia"
+      },
+      "firstpage": "1",
+      "lastpage": "9",
+      "pdf_pages": 9
+    },
+    "246": {
+      "original": {
+        "firstpage": "Bangladesh",
+        "lastpage": "Bangladesh",
+        "citation_label": "Bangladesh"
+      },
+      "firstpage": "1",
+      "lastpage": "8",
+      "pdf_pages": 8
+    },
+    "237": {
+      "original": {
+        "firstpage": "Thailand",
+        "lastpage": "Thailand",
+        "citation_label": "Thailand"
+      },
+      "firstpage": "1",
+      "lastpage": "82",
+      "pdf_pages": 82
+    },
+    "236": {
+      "original": {
+        "firstpage": "Bangladesh",
+        "lastpage": "Bangladesh",
+        "citation_label": "Bangladesh"
+      },
+      "firstpage": "1",
+      "lastpage": "11",
+      "pdf_pages": 11
+    },
+    "336": {
+      "original": {
+        "firstpage": "Thailand",
+        "lastpage": "Thailand",
+        "citation_label": "Thailand"
+      },
+      "firstpage": "1",
+      "lastpage": "111",
+      "pdf_pages": 111
+    },
+    "335": {
+      "original": {
+        "firstpage": "Kenya",
+        "lastpage": "Kenya",
+        "citation_label": "Kenya"
+      },
+      "firstpage": "1",
+      "lastpage": "16",
+      "pdf_pages": 16
+    },
+    "334": {
+      "original": {
+        "firstpage": "Bangladesh",
+        "lastpage": "Bangladesh",
+        "citation_label": "Bangladesh"
+      },
+      "firstpage": "1",
+      "lastpage": "6",
+      "pdf_pages": 6
+    },
+    "333": {
+      "original": {
+        "firstpage": "Kenya",
+        "lastpage": "Kenya",
+        "citation_label": "Kenya"
+      },
+      "firstpage": "1",
+      "lastpage": "15",
+      "pdf_pages": 15
+    },
+    "332": {
+      "original": {
+        "firstpage": "Malaysia",
+        "lastpage": "Malaysia",
+        "citation_label": "Malaysia"
+      },
+      "firstpage": "1",
+      "lastpage": "6",
+      "pdf_pages": 6
+    },
+    "331": {
+      "original": {
+        "firstpage": "Bangladesh",
+        "lastpage": "Bangladesh",
+        "citation_label": "Bangladesh"
+      },
+      "firstpage": "1",
+      "lastpage": "7",
+      "pdf_pages": 7
+    },
+    "330": {
+      "original": {
+        "firstpage": "Bangladesh",
+        "lastpage": "Bangladesh",
+        "citation_label": "Bangladesh"
+      },
+      "firstpage": "1",
+      "lastpage": "7",
+      "pdf_pages": 7
+    },
+    "329": {
+      "original": {
+        "firstpage": "Ethiopia",
+        "lastpage": "Ethiopia",
+        "citation_label": "Ethiopia"
+      },
+      "firstpage": "1",
+      "lastpage": "17",
+      "pdf_pages": 17
+    },
+    "328": {
+      "original": {
+        "firstpage": "Bangladesh",
+        "lastpage": "Bangladesh",
+        "citation_label": "Bangladesh"
+      },
+      "firstpage": "1",
+      "lastpage": "41",
+      "pdf_pages": 41
+    },
+    "327": {
+      "original": {
+        "firstpage": "Sudan",
+        "lastpage": "Sudan",
+        "citation_label": "Sudan"
+      },
+      "firstpage": "1",
+      "lastpage": "15",
+      "pdf_pages": 15
+    },
+    "326": {
+      "original": {
+        "firstpage": "Bangladesh",
+        "lastpage": "Bangladesh",
+        "citation_label": "Bangladesh"
+      },
+      "firstpage": "1",
+      "lastpage": "9",
+      "pdf_pages": 9
+    },
+    "325": {
+      "original": {
+        "firstpage": "Arabia",
+        "lastpage": "Arabia",
+        "citation_label": "Saudi Arabia"
+      },
+      "firstpage": "1",
+      "lastpage": "13",
+      "pdf_pages": 13
+    },
+    "324": {
+      "original": {
+        "firstpage": "Bangladesh",
+        "lastpage": "Bangladesh",
+        "citation_label": "Bangladesh"
+      },
+      "firstpage": "1",
+      "lastpage": "14",
+      "pdf_pages": 14
+    },
+    "323": {
+      "original": {
+        "firstpage": "Canada",
+        "lastpage": "Canada",
+        "citation_label": "Canada"
+      },
+      "firstpage": "1",
+      "lastpage": "12",
+      "pdf_pages": 12
+    },
+    "322": {
+      "original": {
+        "firstpage": "Malaysia",
+        "lastpage": "Malaysia",
+        "citation_label": "Malaysia"
+      },
+      "firstpage": "1",
+      "lastpage": "15",
+      "pdf_pages": 15
+    },
+    "321": {
+      "original": {
+        "firstpage": "Malaysia",
+        "lastpage": "Malaysia",
+        "citation_label": "Malaysia"
+      },
+      "firstpage": "1",
+      "lastpage": "10",
+      "pdf_pages": 10
+    },
+    "320": {
+      "original": {
+        "firstpage": "Uganda",
+        "lastpage": "Uganda",
+        "citation_label": "Uganda"
+      },
+      "firstpage": "1",
+      "lastpage": "15",
+      "pdf_pages": 15
+    },
+    "319": {
+      "original": {
+        "firstpage": "Australia",
+        "lastpage": "Australia",
+        "citation_label": "Australia"
+      },
+      "firstpage": "1",
+      "lastpage": "10",
+      "pdf_pages": 10
+    },
+    "318": {
+      "original": {
+        "firstpage": "Bangladesh",
+        "lastpage": "Bangladesh",
+        "citation_label": "Bangladesh"
+      },
+      "firstpage": "1",
+      "lastpage": "6",
+      "pdf_pages": 6
+    },
+    "590": {
+      "original": {
+        "firstpage": "States",
+        "lastpage": "States",
+        "citation_label": "United States"
+      },
+      "firstpage": "1",
+      "lastpage": "16",
+      "pdf_pages": 16
+    },
+    "317": {
+      "original": {
+        "firstpage": "Bangladesh",
+        "lastpage": "Bangladesh",
+        "citation_label": "Bangladesh"
+      },
+      "firstpage": "1",
+      "lastpage": "8",
+      "pdf_pages": 8
+    },
+    "316": {
+      "original": {
+        "firstpage": "Peru",
+        "lastpage": "Peru",
+        "citation_label": "Peru"
+      },
+      "firstpage": "1",
+      "lastpage": "6",
+      "pdf_pages": 6
+    },
+    "315": {
+      "original": {
+        "firstpage": "Nigeria",
+        "lastpage": "Nigeria",
+        "citation_label": "Nigeria"
+      },
+      "firstpage": "1",
+      "lastpage": "10",
+      "pdf_pages": 10
+    },
+    "314": {
+      "original": {
+        "firstpage": "Iran",
+        "lastpage": "Iran",
+        "citation_label": "Iran"
+      },
+      "firstpage": "1",
+      "lastpage": "14",
+      "pdf_pages": 14
+    },
+    "313": {
+      "original": {
+        "firstpage": "Bangladesh",
+        "lastpage": "Bangladesh",
+        "citation_label": "Bangladesh"
+      },
+      "firstpage": "1",
+      "lastpage": "12",
+      "pdf_pages": 12
+    },
+    "312": {
+      "original": {
+        "firstpage": "Malaysia",
+        "lastpage": "Malaysia",
+        "citation_label": "Malaysia"
+      },
+      "firstpage": "1",
+      "lastpage": "24",
+      "pdf_pages": 24
+    },
+    "311": {
+      "original": {
+        "firstpage": "Ethiopia",
+        "lastpage": "Ethiopia",
+        "citation_label": "Ethiopia"
+      },
+      "firstpage": "1",
+      "lastpage": "11",
+      "pdf_pages": 11
+    },
+    "310": {
+      "original": {
+        "firstpage": "Ethiopia",
+        "lastpage": "Ethiopia",
+        "citation_label": "Ethiopia"
+      },
+      "firstpage": "1",
+      "lastpage": "128",
+      "pdf_pages": 128
+    },
+    "309": {
+      "original": {
+        "firstpage": "Canada",
+        "lastpage": "Canada",
+        "citation_label": "Canada"
+      },
+      "firstpage": "1",
+      "lastpage": "12",
+      "pdf_pages": 12
+    },
+    "308": {
+      "original": {
+        "firstpage": "Zambia",
+        "lastpage": "Zambia",
+        "citation_label": "Zambia"
+      },
+      "firstpage": "1",
+      "lastpage": "72",
+      "pdf_pages": 72
+    },
+    "307": {
+      "original": {
+        "firstpage": "Bangladesh",
+        "lastpage": "Bangladesh",
+        "citation_label": "Bangladesh"
+      },
+      "firstpage": "1",
+      "lastpage": "12",
+      "pdf_pages": 12
+    },
+    "306": {
+      "original": {
+        "firstpage": "Lanka",
+        "lastpage": "Lanka",
+        "citation_label": "Sri Lanka"
+      },
+      "firstpage": "1",
+      "lastpage": "34",
+      "pdf_pages": 34
+    },
+    "305": {
+      "original": {
+        "firstpage": "Philippines",
+        "lastpage": "Philippines",
+        "citation_label": "Philippines"
+      },
+      "firstpage": "1",
+      "lastpage": "81",
+      "pdf_pages": 81
+    },
+    "304": {
+      "original": {
+        "firstpage": "Zambia",
+        "lastpage": "Zambia",
+        "citation_label": "Zambia"
+      },
+      "firstpage": "1",
+      "lastpage": "35",
+      "pdf_pages": 35
+    },
+    "303": {
+      "original": {
+        "firstpage": "Ethiopia",
+        "lastpage": "Ethiopia",
+        "citation_label": "Ethiopia"
+      },
+      "firstpage": "1",
+      "lastpage": "76",
+      "pdf_pages": 76
+    },
+    "302": {
+      "original": {
+        "firstpage": "Bangladesh",
+        "lastpage": "Bangladesh",
+        "citation_label": "Bangladesh"
+      },
+      "firstpage": "1",
+      "lastpage": "124",
+      "pdf_pages": 124
+    },
+    "301": {
+      "original": {
+        "firstpage": "Kingdom",
+        "lastpage": "Kingdom",
+        "citation_label": "United Kingdom"
+      },
+      "firstpage": "1",
+      "lastpage": "88",
+      "pdf_pages": 88
+    },
+    "300": {
+      "original": {
+        "firstpage": "USA",
+        "lastpage": "USA",
+        "citation_label": "USA"
+      },
+      "firstpage": "1",
+      "lastpage": "56",
+      "pdf_pages": 56
+    },
+    "299": {
+      "original": {
+        "firstpage": "Bangladesh",
+        "lastpage": "Bangladesh",
+        "citation_label": "Bangladesh"
+      },
+      "firstpage": "1",
+      "lastpage": "111",
+      "pdf_pages": 111
+    },
+    "298": {
+      "original": {
+        "firstpage": "Belgium",
+        "lastpage": "Belgium",
+        "citation_label": "Belgium"
+      },
+      "firstpage": "1",
+      "lastpage": "82",
+      "pdf_pages": 82
+    },
+    "297": {
+      "original": {
+        "firstpage": "Ethiopia",
+        "lastpage": "Ethiopia",
+        "citation_label": "Ethiopia"
+      },
+      "firstpage": "1",
+      "lastpage": "70",
+      "pdf_pages": 70
+    },
+    "296": {
+      "original": {
+        "firstpage": "Ghana",
+        "lastpage": "Ghana",
+        "citation_label": "Ghana"
+      },
+      "firstpage": "1",
+      "lastpage": "14",
+      "pdf_pages": 14
+    },
+    "295": {
+      "original": {
+        "firstpage": "Ethiopia",
+        "lastpage": "Ethiopia",
+        "citation_label": "Ethiopia"
+      },
+      "firstpage": "1",
+      "lastpage": "11",
+      "pdf_pages": 11
+    },
+    "294": {
+      "original": {
+        "firstpage": "Kenya",
+        "lastpage": "Kenya",
+        "citation_label": "Kenya"
+      },
+      "firstpage": "1",
+      "lastpage": "11",
+      "pdf_pages": 11
+    },
+    "293": {
+      "original": {
+        "firstpage": "Australia",
+        "lastpage": "Australia",
+        "citation_label": "Australia"
+      },
+      "firstpage": "1",
+      "lastpage": "88",
+      "pdf_pages": 88
+    },
+    "292": {
+      "original": {
+        "firstpage": "Bangladesh",
+        "lastpage": "Bangladesh",
+        "citation_label": "Bangladesh"
+      },
+      "firstpage": "1",
+      "lastpage": "11",
+      "pdf_pages": 11
+    },
+    "291": {
+      "original": {
+        "firstpage": "Malaysia",
+        "lastpage": "Malaysia",
+        "citation_label": "Malaysia"
+      },
+      "firstpage": "1",
+      "lastpage": "7",
+      "pdf_pages": 7
+    },
+    "290": {
+      "original": {
+        "firstpage": "Venezuela",
+        "lastpage": "Venezuela",
+        "citation_label": "Venezuela"
+      },
+      "firstpage": "1",
+      "lastpage": "29",
+      "pdf_pages": 29
+    },
+    "289": {
+      "original": {
+        "firstpage": "Tanzania",
+        "lastpage": "Tanzania",
+        "citation_label": "Tanzania"
+      },
+      "firstpage": "1",
+      "lastpage": "103",
+      "pdf_pages": 103
+    },
+    "288": {
+      "original": {
+        "firstpage": "Ethiopia",
+        "lastpage": "Ethiopia",
+        "citation_label": "Ethiopia"
+      },
+      "firstpage": "1",
+      "lastpage": "121",
+      "pdf_pages": 121
+    },
+    "287": {
+      "original": {
+        "firstpage": "Ethiopia",
+        "lastpage": "Ethiopia",
+        "citation_label": "Ethiopia"
+      },
+      "firstpage": "1",
+      "lastpage": "33",
+      "pdf_pages": 33
+    },
+    "286": {
+      "original": {
+        "firstpage": "Ethiopia",
+        "lastpage": "Ethiopia",
+        "citation_label": "Ethiopia"
+      },
+      "firstpage": "1",
+      "lastpage": "82",
+      "pdf_pages": 82
+    },
+    "285": {
+      "original": {
+        "firstpage": "Ethiopia",
+        "lastpage": "Ethiopia",
+        "citation_label": "Ethiopia"
+      },
+      "firstpage": "1",
+      "lastpage": "124",
+      "pdf_pages": 124
+    },
+    "284": {
+      "original": {
+        "firstpage": "Ethiopia",
+        "lastpage": "Ethiopia",
+        "citation_label": "Ethiopia"
+      },
+      "firstpage": "1",
+      "lastpage": "20",
+      "pdf_pages": 20
+    },
+    "283": {
+      "original": {
+        "firstpage": "Iran",
+        "lastpage": "Iran",
+        "citation_label": "Iran"
+      },
+      "firstpage": "1",
+      "lastpage": "5",
+      "pdf_pages": 5
+    },
+    "282": {
+      "original": {
+        "firstpage": "Ghana",
+        "lastpage": "Ghana",
+        "citation_label": "Ghana"
+      },
+      "firstpage": "1",
+      "lastpage": "18",
+      "pdf_pages": 18
+    },
+    "281": {
+      "original": {
+        "firstpage": "Africa",
+        "lastpage": "Africa",
+        "citation_label": "South Africa"
+      },
+      "firstpage": "1",
+      "lastpage": "18",
+      "pdf_pages": 18
+    },
+    "280": {
+      "original": {
+        "firstpage": "Ethiopia",
+        "lastpage": "Ethiopia",
+        "citation_label": "Ethiopia"
+      },
+      "firstpage": "1",
+      "lastpage": "29",
+      "pdf_pages": 29
+    },
+    "279": {
+      "original": {
+        "firstpage": "Ethiopia",
+        "lastpage": "Ethiopia",
+        "citation_label": "Ethiopia"
+      },
+      "firstpage": "1",
+      "lastpage": "16",
+      "pdf_pages": 16
+    },
+    "278": {
+      "original": {
+        "firstpage": "Peru",
+        "lastpage": "Peru",
+        "citation_label": "Peru"
+      },
+      "firstpage": "1",
+      "lastpage": "17",
+      "pdf_pages": 17
+    },
+    "277": {
+      "original": {
+        "firstpage": "Peru",
+        "lastpage": "Peru",
+        "citation_label": "Peru"
+      },
+      "firstpage": "1",
+      "lastpage": "18",
+      "pdf_pages": 18
+    },
+    "276": {
+      "original": {
+        "firstpage": "Colombia",
+        "lastpage": "Colombia",
+        "citation_label": "Colombia"
+      },
+      "firstpage": "1",
+      "lastpage": "21",
+      "pdf_pages": 21
+    },
+    "245": {
+      "original": {
+        "firstpage": "Tanzania",
+        "lastpage": "Tanzania",
+        "citation_label": "Tanzania"
+      },
+      "firstpage": "1",
+      "lastpage": "13",
+      "pdf_pages": 13
+    },
+    "244": {
+      "original": {
+        "firstpage": "India",
+        "lastpage": "India",
+        "citation_label": "India"
+      },
+      "firstpage": "1",
+      "lastpage": "3",
+      "pdf_pages": 3
+    },
+    "243": {
+      "original": {
+        "firstpage": "India",
+        "lastpage": "India",
+        "citation_label": "India"
+      },
+      "firstpage": "1",
+      "lastpage": "12",
+      "pdf_pages": 12
+    }
+  },
+  "reference_cleanup_articles": 100,
+  "reference_cleanup_totals": {
+    "end_markers_removed": 100,
+    "empty_entries_removed": 2,
+    "running_headers_removed": 3,
+    "repeated_author_names_expanded": 4,
+    "split_references_repaired": 1,
+    "control_characters_removed": 1
+  },
+  "reference_cleanup": {
+    "664": {
+      "end_markers_removed": 1,
+      "empty_entries_removed": 0,
+      "running_headers_removed": 0,
+      "repeated_author_names_expanded": 0,
+      "split_references_repaired": 0,
+      "control_characters_removed": 0
+    },
+    "658": {
+      "end_markers_removed": 1,
+      "empty_entries_removed": 0,
+      "running_headers_removed": 0,
+      "repeated_author_names_expanded": 0,
+      "split_references_repaired": 0,
+      "control_characters_removed": 0
+    },
+    "657": {
+      "end_markers_removed": 1,
+      "empty_entries_removed": 0,
+      "running_headers_removed": 0,
+      "repeated_author_names_expanded": 0,
+      "split_references_repaired": 0,
+      "control_characters_removed": 0
+    },
+    "656": {
+      "end_markers_removed": 1,
+      "empty_entries_removed": 0,
+      "running_headers_removed": 0,
+      "repeated_author_names_expanded": 0,
+      "split_references_repaired": 0,
+      "control_characters_removed": 0
+    },
+    "647": {
+      "end_markers_removed": 1,
+      "empty_entries_removed": 0,
+      "running_headers_removed": 0,
+      "repeated_author_names_expanded": 0,
+      "split_references_repaired": 0,
+      "control_characters_removed": 0
+    },
+    "646": {
+      "end_markers_removed": 1,
+      "empty_entries_removed": 0,
+      "running_headers_removed": 0,
+      "repeated_author_names_expanded": 0,
+      "split_references_repaired": 0,
+      "control_characters_removed": 0
+    },
+    "644": {
+      "end_markers_removed": 1,
+      "empty_entries_removed": 0,
+      "running_headers_removed": 0,
+      "repeated_author_names_expanded": 0,
+      "split_references_repaired": 0,
+      "control_characters_removed": 0
+    },
+    "643": {
+      "end_markers_removed": 1,
+      "empty_entries_removed": 0,
+      "running_headers_removed": 0,
+      "repeated_author_names_expanded": 0,
+      "split_references_repaired": 0,
+      "control_characters_removed": 0
+    },
+    "640": {
+      "end_markers_removed": 1,
+      "empty_entries_removed": 0,
+      "running_headers_removed": 0,
+      "repeated_author_names_expanded": 0,
+      "split_references_repaired": 0,
+      "control_characters_removed": 0
+    },
+    "639": {
+      "end_markers_removed": 1,
+      "empty_entries_removed": 0,
+      "running_headers_removed": 0,
+      "repeated_author_names_expanded": 0,
+      "split_references_repaired": 0,
+      "control_characters_removed": 0
+    },
+    "638": {
+      "end_markers_removed": 1,
+      "empty_entries_removed": 0,
+      "running_headers_removed": 0,
+      "repeated_author_names_expanded": 0,
+      "split_references_repaired": 0,
+      "control_characters_removed": 0
+    },
+    "631": {
+      "end_markers_removed": 1,
+      "empty_entries_removed": 0,
+      "running_headers_removed": 0,
+      "repeated_author_names_expanded": 0,
+      "split_references_repaired": 0,
+      "control_characters_removed": 0
+    },
+    "630": {
+      "end_markers_removed": 1,
+      "empty_entries_removed": 0,
+      "running_headers_removed": 0,
+      "repeated_author_names_expanded": 0,
+      "split_references_repaired": 0,
+      "control_characters_removed": 0
+    },
+    "629": {
+      "end_markers_removed": 1,
+      "empty_entries_removed": 0,
+      "running_headers_removed": 0,
+      "repeated_author_names_expanded": 0,
+      "split_references_repaired": 0,
+      "control_characters_removed": 0
+    },
+    "626": {
+      "end_markers_removed": 1,
+      "empty_entries_removed": 0,
+      "running_headers_removed": 0,
+      "repeated_author_names_expanded": 0,
+      "split_references_repaired": 0,
+      "control_characters_removed": 0
+    },
+    "618": {
+      "end_markers_removed": 1,
+      "empty_entries_removed": 1,
+      "running_headers_removed": 0,
+      "repeated_author_names_expanded": 0,
+      "split_references_repaired": 0,
+      "control_characters_removed": 1
+    },
+    "613": {
+      "end_markers_removed": 1,
+      "empty_entries_removed": 0,
+      "running_headers_removed": 0,
+      "repeated_author_names_expanded": 0,
+      "split_references_repaired": 0,
+      "control_characters_removed": 0
+    },
+    "612": {
+      "end_markers_removed": 1,
+      "empty_entries_removed": 0,
+      "running_headers_removed": 0,
+      "repeated_author_names_expanded": 0,
+      "split_references_repaired": 0,
+      "control_characters_removed": 0
+    },
+    "611": {
+      "end_markers_removed": 1,
+      "empty_entries_removed": 0,
+      "running_headers_removed": 0,
+      "repeated_author_names_expanded": 0,
+      "split_references_repaired": 0,
+      "control_characters_removed": 0
+    },
+    "610": {
+      "end_markers_removed": 1,
+      "empty_entries_removed": 0,
+      "running_headers_removed": 0,
+      "repeated_author_names_expanded": 0,
+      "split_references_repaired": 0,
+      "control_characters_removed": 0
+    },
+    "608": {
+      "end_markers_removed": 1,
+      "empty_entries_removed": 0,
+      "running_headers_removed": 0,
+      "repeated_author_names_expanded": 0,
+      "split_references_repaired": 0,
+      "control_characters_removed": 0
+    },
+    "604": {
+      "end_markers_removed": 1,
+      "empty_entries_removed": 0,
+      "running_headers_removed": 0,
+      "repeated_author_names_expanded": 0,
+      "split_references_repaired": 0,
+      "control_characters_removed": 0
+    },
+    "600": {
+      "end_markers_removed": 1,
+      "empty_entries_removed": 0,
+      "running_headers_removed": 0,
+      "repeated_author_names_expanded": 0,
+      "split_references_repaired": 0,
+      "control_characters_removed": 0
+    },
+    "588": {
+      "end_markers_removed": 1,
+      "empty_entries_removed": 0,
+      "running_headers_removed": 0,
+      "repeated_author_names_expanded": 0,
+      "split_references_repaired": 0,
+      "control_characters_removed": 0
+    },
+    "584": {
+      "end_markers_removed": 1,
+      "empty_entries_removed": 0,
+      "running_headers_removed": 0,
+      "repeated_author_names_expanded": 0,
+      "split_references_repaired": 0,
+      "control_characters_removed": 0
+    },
+    "581": {
+      "end_markers_removed": 1,
+      "empty_entries_removed": 0,
+      "running_headers_removed": 0,
+      "repeated_author_names_expanded": 0,
+      "split_references_repaired": 0,
+      "control_characters_removed": 0
+    },
+    "573": {
+      "end_markers_removed": 1,
+      "empty_entries_removed": 0,
+      "running_headers_removed": 0,
+      "repeated_author_names_expanded": 0,
+      "split_references_repaired": 0,
+      "control_characters_removed": 0
+    },
+    "567": {
+      "end_markers_removed": 1,
+      "empty_entries_removed": 0,
+      "running_headers_removed": 0,
+      "repeated_author_names_expanded": 0,
+      "split_references_repaired": 0,
+      "control_characters_removed": 0
+    },
+    "563": {
+      "end_markers_removed": 1,
+      "empty_entries_removed": 0,
+      "running_headers_removed": 0,
+      "repeated_author_names_expanded": 0,
+      "split_references_repaired": 0,
+      "control_characters_removed": 0
+    },
+    "561": {
+      "end_markers_removed": 1,
+      "empty_entries_removed": 0,
+      "running_headers_removed": 0,
+      "repeated_author_names_expanded": 0,
+      "split_references_repaired": 0,
+      "control_characters_removed": 0
+    },
+    "557": {
+      "end_markers_removed": 1,
+      "empty_entries_removed": 0,
+      "running_headers_removed": 0,
+      "repeated_author_names_expanded": 0,
+      "split_references_repaired": 0,
+      "control_characters_removed": 0
+    },
+    "544": {
+      "end_markers_removed": 1,
+      "empty_entries_removed": 0,
+      "running_headers_removed": 0,
+      "repeated_author_names_expanded": 0,
+      "split_references_repaired": 0,
+      "control_characters_removed": 0
+    },
+    "525": {
+      "end_markers_removed": 1,
+      "empty_entries_removed": 0,
+      "running_headers_removed": 0,
+      "repeated_author_names_expanded": 0,
+      "split_references_repaired": 0,
+      "control_characters_removed": 0
+    },
+    "513": {
+      "end_markers_removed": 1,
+      "empty_entries_removed": 0,
+      "running_headers_removed": 0,
+      "repeated_author_names_expanded": 0,
+      "split_references_repaired": 0,
+      "control_characters_removed": 0
+    },
+    "504": {
+      "end_markers_removed": 1,
+      "empty_entries_removed": 0,
+      "running_headers_removed": 0,
+      "repeated_author_names_expanded": 0,
+      "split_references_repaired": 0,
+      "control_characters_removed": 0
+    },
+    "489": {
+      "end_markers_removed": 1,
+      "empty_entries_removed": 0,
+      "running_headers_removed": 0,
+      "repeated_author_names_expanded": 0,
+      "split_references_repaired": 0,
+      "control_characters_removed": 0
+    },
+    "488": {
+      "end_markers_removed": 1,
+      "empty_entries_removed": 0,
+      "running_headers_removed": 0,
+      "repeated_author_names_expanded": 0,
+      "split_references_repaired": 0,
+      "control_characters_removed": 0
+    },
+    "485": {
+      "end_markers_removed": 1,
+      "empty_entries_removed": 0,
+      "running_headers_removed": 0,
+      "repeated_author_names_expanded": 0,
+      "split_references_repaired": 0,
+      "control_characters_removed": 0
+    },
+    "482": {
+      "end_markers_removed": 1,
+      "empty_entries_removed": 0,
+      "running_headers_removed": 0,
+      "repeated_author_names_expanded": 0,
+      "split_references_repaired": 0,
+      "control_characters_removed": 0
+    },
+    "477": {
+      "end_markers_removed": 1,
+      "empty_entries_removed": 0,
+      "running_headers_removed": 0,
+      "repeated_author_names_expanded": 0,
+      "split_references_repaired": 0,
+      "control_characters_removed": 0
+    },
+    "469": {
+      "end_markers_removed": 1,
+      "empty_entries_removed": 0,
+      "running_headers_removed": 0,
+      "repeated_author_names_expanded": 0,
+      "split_references_repaired": 0,
+      "control_characters_removed": 0
+    },
+    "455": {
+      "end_markers_removed": 1,
+      "empty_entries_removed": 0,
+      "running_headers_removed": 0,
+      "repeated_author_names_expanded": 0,
+      "split_references_repaired": 0,
+      "control_characters_removed": 0
+    },
+    "451": {
+      "end_markers_removed": 1,
+      "empty_entries_removed": 0,
+      "running_headers_removed": 0,
+      "repeated_author_names_expanded": 0,
+      "split_references_repaired": 0,
+      "control_characters_removed": 0
+    },
+    "449": {
+      "end_markers_removed": 1,
+      "empty_entries_removed": 0,
+      "running_headers_removed": 0,
+      "repeated_author_names_expanded": 0,
+      "split_references_repaired": 0,
+      "control_characters_removed": 0
+    },
+    "448": {
+      "end_markers_removed": 1,
+      "empty_entries_removed": 0,
+      "running_headers_removed": 0,
+      "repeated_author_names_expanded": 0,
+      "split_references_repaired": 0,
+      "control_characters_removed": 0
+    },
+    "447": {
+      "end_markers_removed": 1,
+      "empty_entries_removed": 0,
+      "running_headers_removed": 0,
+      "repeated_author_names_expanded": 0,
+      "split_references_repaired": 0,
+      "control_characters_removed": 0
+    },
+    "602": {
+      "end_markers_removed": 1,
+      "empty_entries_removed": 0,
+      "running_headers_removed": 0,
+      "repeated_author_names_expanded": 0,
+      "split_references_repaired": 0,
+      "control_characters_removed": 0
+    },
+    "546": {
+      "end_markers_removed": 1,
+      "empty_entries_removed": 0,
+      "running_headers_removed": 0,
+      "repeated_author_names_expanded": 0,
+      "split_references_repaired": 0,
+      "control_characters_removed": 0
+    },
+    "270": {
+      "end_markers_removed": 1,
+      "empty_entries_removed": 0,
+      "running_headers_removed": 0,
+      "repeated_author_names_expanded": 0,
+      "split_references_repaired": 0,
+      "control_characters_removed": 0
+    },
+    "269": {
+      "end_markers_removed": 1,
+      "empty_entries_removed": 0,
+      "running_headers_removed": 0,
+      "repeated_author_names_expanded": 0,
+      "split_references_repaired": 0,
+      "control_characters_removed": 0
+    },
+    "268": {
+      "end_markers_removed": 1,
+      "empty_entries_removed": 0,
+      "running_headers_removed": 0,
+      "repeated_author_names_expanded": 0,
+      "split_references_repaired": 0,
+      "control_characters_removed": 0
+    },
+    "266": {
+      "end_markers_removed": 1,
+      "empty_entries_removed": 0,
+      "running_headers_removed": 0,
+      "repeated_author_names_expanded": 0,
+      "split_references_repaired": 0,
+      "control_characters_removed": 0
+    },
+    "265": {
+      "end_markers_removed": 1,
+      "empty_entries_removed": 0,
+      "running_headers_removed": 0,
+      "repeated_author_names_expanded": 0,
+      "split_references_repaired": 0,
+      "control_characters_removed": 0
+    },
+    "264": {
+      "end_markers_removed": 1,
+      "empty_entries_removed": 0,
+      "running_headers_removed": 0,
+      "repeated_author_names_expanded": 0,
+      "split_references_repaired": 0,
+      "control_characters_removed": 0
+    },
+    "250": {
+      "end_markers_removed": 1,
+      "empty_entries_removed": 0,
+      "running_headers_removed": 0,
+      "repeated_author_names_expanded": 0,
+      "split_references_repaired": 1,
+      "control_characters_removed": 0
+    },
+    "249": {
+      "end_markers_removed": 1,
+      "empty_entries_removed": 0,
+      "running_headers_removed": 0,
+      "repeated_author_names_expanded": 0,
+      "split_references_repaired": 0,
+      "control_characters_removed": 0
+    },
+    "247": {
+      "end_markers_removed": 1,
+      "empty_entries_removed": 0,
+      "running_headers_removed": 0,
+      "repeated_author_names_expanded": 0,
+      "split_references_repaired": 0,
+      "control_characters_removed": 0
+    },
+    "246": {
+      "end_markers_removed": 1,
+      "empty_entries_removed": 0,
+      "running_headers_removed": 0,
+      "repeated_author_names_expanded": 0,
+      "split_references_repaired": 0,
+      "control_characters_removed": 0
+    },
+    "237": {
+      "end_markers_removed": 1,
+      "empty_entries_removed": 0,
+      "running_headers_removed": 0,
+      "repeated_author_names_expanded": 0,
+      "split_references_repaired": 0,
+      "control_characters_removed": 0
+    },
+    "236": {
+      "end_markers_removed": 1,
+      "empty_entries_removed": 0,
+      "running_headers_removed": 0,
+      "repeated_author_names_expanded": 0,
+      "split_references_repaired": 0,
+      "control_characters_removed": 0
+    },
+    "336": {
+      "end_markers_removed": 1,
+      "empty_entries_removed": 0,
+      "running_headers_removed": 0,
+      "repeated_author_names_expanded": 0,
+      "split_references_repaired": 0,
+      "control_characters_removed": 0
+    },
+    "335": {
+      "end_markers_removed": 1,
+      "empty_entries_removed": 0,
+      "running_headers_removed": 0,
+      "repeated_author_names_expanded": 0,
+      "split_references_repaired": 0,
+      "control_characters_removed": 0
+    },
+    "334": {
+      "end_markers_removed": 1,
+      "empty_entries_removed": 0,
+      "running_headers_removed": 0,
+      "repeated_author_names_expanded": 0,
+      "split_references_repaired": 0,
+      "control_characters_removed": 0
+    },
+    "332": {
+      "end_markers_removed": 1,
+      "empty_entries_removed": 0,
+      "running_headers_removed": 0,
+      "repeated_author_names_expanded": 0,
+      "split_references_repaired": 0,
+      "control_characters_removed": 0
+    },
+    "331": {
+      "end_markers_removed": 1,
+      "empty_entries_removed": 0,
+      "running_headers_removed": 0,
+      "repeated_author_names_expanded": 0,
+      "split_references_repaired": 0,
+      "control_characters_removed": 0
+    },
+    "330": {
+      "end_markers_removed": 1,
+      "empty_entries_removed": 0,
+      "running_headers_removed": 0,
+      "repeated_author_names_expanded": 0,
+      "split_references_repaired": 0,
+      "control_characters_removed": 0
+    },
+    "329": {
+      "end_markers_removed": 1,
+      "empty_entries_removed": 0,
+      "running_headers_removed": 0,
+      "repeated_author_names_expanded": 0,
+      "split_references_repaired": 0,
+      "control_characters_removed": 0
+    },
+    "327": {
+      "end_markers_removed": 1,
+      "empty_entries_removed": 0,
+      "running_headers_removed": 0,
+      "repeated_author_names_expanded": 0,
+      "split_references_repaired": 0,
+      "control_characters_removed": 0
+    },
+    "325": {
+      "end_markers_removed": 1,
+      "empty_entries_removed": 0,
+      "running_headers_removed": 0,
+      "repeated_author_names_expanded": 0,
+      "split_references_repaired": 0,
+      "control_characters_removed": 0
+    },
+    "323": {
+      "end_markers_removed": 1,
+      "empty_entries_removed": 0,
+      "running_headers_removed": 0,
+      "repeated_author_names_expanded": 0,
+      "split_references_repaired": 0,
+      "control_characters_removed": 0
+    },
+    "322": {
+      "end_markers_removed": 1,
+      "empty_entries_removed": 0,
+      "running_headers_removed": 0,
+      "repeated_author_names_expanded": 0,
+      "split_references_repaired": 0,
+      "control_characters_removed": 0
+    },
+    "321": {
+      "end_markers_removed": 1,
+      "empty_entries_removed": 0,
+      "running_headers_removed": 0,
+      "repeated_author_names_expanded": 0,
+      "split_references_repaired": 0,
+      "control_characters_removed": 0
+    },
+    "320": {
+      "end_markers_removed": 1,
+      "empty_entries_removed": 0,
+      "running_headers_removed": 0,
+      "repeated_author_names_expanded": 0,
+      "split_references_repaired": 0,
+      "control_characters_removed": 0
+    },
+    "318": {
+      "end_markers_removed": 1,
+      "empty_entries_removed": 0,
+      "running_headers_removed": 0,
+      "repeated_author_names_expanded": 0,
+      "split_references_repaired": 0,
+      "control_characters_removed": 0
+    },
+    "590": {
+      "end_markers_removed": 1,
+      "empty_entries_removed": 0,
+      "running_headers_removed": 0,
+      "repeated_author_names_expanded": 0,
+      "split_references_repaired": 0,
+      "control_characters_removed": 0
+    },
+    "313": {
+      "end_markers_removed": 1,
+      "empty_entries_removed": 0,
+      "running_headers_removed": 0,
+      "repeated_author_names_expanded": 0,
+      "split_references_repaired": 0,
+      "control_characters_removed": 0
+    },
+    "308": {
+      "end_markers_removed": 1,
+      "empty_entries_removed": 0,
+      "running_headers_removed": 0,
+      "repeated_author_names_expanded": 0,
+      "split_references_repaired": 0,
+      "control_characters_removed": 0
+    },
+    "307": {
+      "end_markers_removed": 1,
+      "empty_entries_removed": 0,
+      "running_headers_removed": 0,
+      "repeated_author_names_expanded": 0,
+      "split_references_repaired": 0,
+      "control_characters_removed": 0
+    },
+    "302": {
+      "end_markers_removed": 1,
+      "empty_entries_removed": 0,
+      "running_headers_removed": 0,
+      "repeated_author_names_expanded": 0,
+      "split_references_repaired": 0,
+      "control_characters_removed": 0
+    },
+    "301": {
+      "end_markers_removed": 1,
+      "empty_entries_removed": 0,
+      "running_headers_removed": 0,
+      "repeated_author_names_expanded": 0,
+      "split_references_repaired": 0,
+      "control_characters_removed": 0
+    },
+    "300": {
+      "end_markers_removed": 1,
+      "empty_entries_removed": 0,
+      "running_headers_removed": 2,
+      "repeated_author_names_expanded": 0,
+      "split_references_repaired": 0,
+      "control_characters_removed": 0
+    },
+    "297": {
+      "end_markers_removed": 1,
+      "empty_entries_removed": 0,
+      "running_headers_removed": 0,
+      "repeated_author_names_expanded": 0,
+      "split_references_repaired": 0,
+      "control_characters_removed": 0
+    },
+    "296": {
+      "end_markers_removed": 1,
+      "empty_entries_removed": 0,
+      "running_headers_removed": 0,
+      "repeated_author_names_expanded": 0,
+      "split_references_repaired": 0,
+      "control_characters_removed": 0
+    },
+    "295": {
+      "end_markers_removed": 1,
+      "empty_entries_removed": 0,
+      "running_headers_removed": 1,
+      "repeated_author_names_expanded": 0,
+      "split_references_repaired": 0,
+      "control_characters_removed": 0
+    },
+    "294": {
+      "end_markers_removed": 1,
+      "empty_entries_removed": 0,
+      "running_headers_removed": 0,
+      "repeated_author_names_expanded": 0,
+      "split_references_repaired": 0,
+      "control_characters_removed": 0
+    },
+    "292": {
+      "end_markers_removed": 1,
+      "empty_entries_removed": 0,
+      "running_headers_removed": 0,
+      "repeated_author_names_expanded": 0,
+      "split_references_repaired": 0,
+      "control_characters_removed": 0
+    },
+    "291": {
+      "end_markers_removed": 1,
+      "empty_entries_removed": 0,
+      "running_headers_removed": 0,
+      "repeated_author_names_expanded": 0,
+      "split_references_repaired": 0,
+      "control_characters_removed": 0
+    },
+    "288": {
+      "end_markers_removed": 1,
+      "empty_entries_removed": 1,
+      "running_headers_removed": 0,
+      "repeated_author_names_expanded": 0,
+      "split_references_repaired": 0,
+      "control_characters_removed": 0
+    },
+    "287": {
+      "end_markers_removed": 1,
+      "empty_entries_removed": 0,
+      "running_headers_removed": 0,
+      "repeated_author_names_expanded": 0,
+      "split_references_repaired": 0,
+      "control_characters_removed": 0
+    },
+    "286": {
+      "end_markers_removed": 1,
+      "empty_entries_removed": 0,
+      "running_headers_removed": 0,
+      "repeated_author_names_expanded": 0,
+      "split_references_repaired": 0,
+      "control_characters_removed": 0
+    },
+    "284": {
+      "end_markers_removed": 1,
+      "empty_entries_removed": 0,
+      "running_headers_removed": 0,
+      "repeated_author_names_expanded": 0,
+      "split_references_repaired": 0,
+      "control_characters_removed": 0
+    },
+    "283": {
+      "end_markers_removed": 1,
+      "empty_entries_removed": 0,
+      "running_headers_removed": 0,
+      "repeated_author_names_expanded": 0,
+      "split_references_repaired": 0,
+      "control_characters_removed": 0
+    },
+    "282": {
+      "end_markers_removed": 1,
+      "empty_entries_removed": 0,
+      "running_headers_removed": 0,
+      "repeated_author_names_expanded": 0,
+      "split_references_repaired": 0,
+      "control_characters_removed": 0
+    },
+    "281": {
+      "end_markers_removed": 1,
+      "empty_entries_removed": 0,
+      "running_headers_removed": 0,
+      "repeated_author_names_expanded": 4,
+      "split_references_repaired": 0,
+      "control_characters_removed": 0
+    },
+    "280": {
+      "end_markers_removed": 1,
+      "empty_entries_removed": 0,
+      "running_headers_removed": 0,
+      "repeated_author_names_expanded": 0,
+      "split_references_repaired": 0,
+      "control_characters_removed": 0
+    },
+    "279": {
+      "end_markers_removed": 1,
+      "empty_entries_removed": 0,
+      "running_headers_removed": 0,
+      "repeated_author_names_expanded": 0,
+      "split_references_repaired": 0,
+      "control_characters_removed": 0
+    },
+    "278": {
+      "end_markers_removed": 1,
+      "empty_entries_removed": 0,
+      "running_headers_removed": 0,
+      "repeated_author_names_expanded": 0,
+      "split_references_repaired": 0,
+      "control_characters_removed": 0
+    },
+    "277": {
+      "end_markers_removed": 1,
+      "empty_entries_removed": 0,
+      "running_headers_removed": 0,
+      "repeated_author_names_expanded": 0,
+      "split_references_repaired": 0,
+      "control_characters_removed": 0
+    },
+    "245": {
+      "end_markers_removed": 1,
+      "empty_entries_removed": 0,
+      "running_headers_removed": 0,
+      "repeated_author_names_expanded": 0,
+      "split_references_repaired": 0,
+      "control_characters_removed": 0
+    },
+    "243": {
+      "end_markers_removed": 1,
+      "empty_entries_removed": 0,
+      "running_headers_removed": 0,
+      "repeated_author_names_expanded": 0,
+      "split_references_repaired": 0,
+      "control_characters_removed": 0
+    }
+  },
+  "existing_numeric_page_span_discrepancies": [],
+  "remaining_exact_duplicate_references": [
+    {
+      "id": "667",
+      "duplicate_entries": 2
+    },
+    {
+      "id": "631",
+      "duplicate_entries": 1
+    },
+    {
+      "id": "301",
+      "duplicate_entries": 2
+    },
+    {
+      "id": "297",
+      "duplicate_entries": 1
+    },
+    {
+      "id": "288",
+      "duplicate_entries": 1
+    }
+  ],
+  "missing_pdf_articles": [
+    "630",
+    "663"
+  ],
+  "source_pdf_changed": false
+}
