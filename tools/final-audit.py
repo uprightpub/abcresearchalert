@@ -39,7 +39,7 @@ for a in articles:
   count('doi_metadata')
  check(d.xpath('//link[@rel="canonical"]/@href')==[base+f'article/view/{i}/'],f'{i} canonical')
  if a['references']:
-  check(meta(d,'citation_reference')==a['references'],f'{i} reference metadata mismatch')
+  check(meta(d,'citation_reference')==[ref for ref in a['references'] if ref.strip()],f'{i} reference metadata mismatch')
   count('reference_metadata')
  if not a['pdfs']:warnings.append({'article':i,'missing_source_pdf':True,'retracted':bool(a.get('retracted'))})
  for p in a['pdfs']:
