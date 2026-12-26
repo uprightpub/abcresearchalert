@@ -26,7 +26,7 @@ check(len(issues)==37,'Issue count')
 check(len({a['id'] for a in articles})==154,'Duplicate articles')
 check(len({a['doi'].lower() for a in articles if a['doi']})==153,'Duplicate/missing DOI')
 for a in articles:
- i=a['id'];f=root/f'article/view/{i}/index.html'
+ i=a['id'];legacy=root/f'article/view/{i}/index.html';f=root/a['short_path']/'index.html'
  check(f.exists(),f'{i} missing article')
  if not f.exists():continue
  d=doc(f);count('article_pages')
@@ -37,7 +37,16 @@ for a in articles:
   check(meta(d,'citation_doi')==[a['doi']],f'{i} DOI mismatch')
   check(a['doi'].lower() in metrics['citations'],f'{i} DOI absent in Crossref snapshot')
   count('doi_metadata')
- check(d.xpath('//link[@rel="canonical"]/@href')==[base+f'article/view/{i}/'],f'{i} canonical')
+ check(d.xpath('//link[@rel="canonical"]/@href')==[base+a['short_path']],f'{i} canonical')
+ check(meta(d,'citation_abstract_html_url')==[base+a['short_path']],f'{i} citation landing URL')
+ check(not d.xpath('//meta[@http-equiv="refresh"]'),f'{i} canonical landing redirects')
+ check(legacy.exists(),f'{i} legacy URL missing')
+ if legacy.exists():
+  ld=doc(legacy);refresh=ld.xpath('//meta[@http-equiv="refresh"]/@content')
+  check(ld.xpath('//link[@rel="canonical"]/@href')==[base+a['short_path']],f'{i} legacy canonical')
+  check(len(refresh)==1 and local(legacy,refresh[0].split('url=',1)[-1])==f.resolve(),f'{i} legacy redirect')
+  count('legacy_article_redirects')
+ count('canonical_short_article_urls')
  if a['references']:
   check(meta(d,'citation_reference')==[ref for ref in a['references'] if ref.strip()],f'{i} reference metadata mismatch')
   count('reference_metadata')
@@ -86,6 +95,8 @@ for url in sorted(set(urls)):
 (root/'robots.txt').write_text('User-agent: *\nAllow: /\n',encoding='utf-8')
 counts['sitemap_urls']=len(urls)
 check(len(urls)>=154+37,'Incomplete sitemap')
+check(all(base+x['short_path'] in urls for x in articles),'Short article URLs missing from sitemap')
+check(not any(re.search(r'/article/view/\d+/$',u) for u in urls),'Legacy articles present in sitemap')
 edit=doc(root/'editors/index.html')
 check('Managing Editor' in edit.xpath('//h2/text()'),'Managing Editor heading missing')
 check(not re.search(r'Journal Admin(?:istration)?\b',' '.join(edit.xpath('//main//text()'))),'Old editorial role still present')

@@ -56,7 +56,7 @@ def generate(root,articles,imgs):
  signature=ImageReader(BytesIO(base64.b64decode(SIGNATURE_BASE64)))
  records={}
  for a in articles:
-  aid=str(a['id']);cid=f"ABCRA-{a['year']}-{aid}";url=f"https://abcresearchalert.com/article/view/{aid}/";doi=a.get('doi','');retracted=bool(a.get('retracted'));doi_url='https://doi.org/'+doi if doi else ''
+  aid=str(a['id']);cid=f"ABCRA-{a['year']}-{aid}";url=a["article_url"];doi=a.get('doi','');retracted=bool(a.get('retracted'));doi_url='https://doi.org/'+doi if doi else ''
   path=out/(aid+'.pdf');c=canvas.Canvas(str(path),pagesize=(W,H),pageCompression=1,invariant=1)
   c.setTitle(f'ABC Research Alert | {cid}');c.setAuthor('ABC Research Alert editorial office');c.setSubject('Verified publication record; retracted' if retracted else 'Certificate of publication')
   # Asymmetric academic certificate, rich wine panel, fine gold and teal details.

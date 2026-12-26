@@ -45,7 +45,8 @@ jobs:
           from hashlib import sha256
           for x in a:
             aid=str(x['id'])
-            doc=html.parse(str(root/'article/view'/aid/'index.html'))
+            doc=html.parse(str(root/x['short_path']/'index.html'))
+            assert cert[aid]['verify_url']==x['article_url']
             assert len(doc.xpath('//a[normalize-space(.)="Download Certificate"]'))==1
             artifact=root/cert[aid]['file']
             assert artifact.read_bytes().startswith(b'%PDF-')
