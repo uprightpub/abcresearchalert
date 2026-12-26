@@ -46,7 +46,7 @@ if editor_doc is None:raise RuntimeError('Could not recover editorial and discov
 orig=editor_doc.xpath('//div[contains(@class,"page_editorial_team")]')[0]
 portraits=orig.xpath('.//img/@src')
 editors=[
-('Dr. Sher Zaman Safi','University of Malaya, Malaysia','https://loop.frontiersin.org/people/2025073/publications'),
+('Dr. Sher Zaman Safi','Faculty of Medicine, Bioscience, and Nursing, MAHSA University, Selangor, Malaysia','https://loop.frontiersin.org/people/2025073/publications'),
 ('Dr. Jimmy Tam Huy Pham','Midwestern University, Glendale, Arizona, USA','https://www.webofscience.com/wos/author/record/D-1537-2013'),
 ('Dr. N. Ramu','Annamalai University, India','https://annamalaiuniversity.ac.in/faculty_view.php?id=04257'),
 ('Dr. Punit Kumar Dwivedi','Prestige Institute of Management and Research, India','http://scholar.google.co.in/citations?user=HDiLCwMAAAAJ&hl=en'),
