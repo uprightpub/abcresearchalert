@@ -1,0 +1,81 @@
+name: Redesign and deploy ABC Research Alert
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'tools/abc-*'
+      - '.github/workflows/redesign.yml'
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: abc-archive
+  cancel-in-progress: false
+jobs:
+  redesign:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install lxml Pillow
+      - name: Generate distinct new design
+        run: |
+          cp tools/abc-style.css site/assets/style.css
+          cp tools/abc-journal.js site/assets/journal.js
+          python tools/abc-redesign.py
+      - name: Verify static pages and archive integrity
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          from lxml import html
+          from urllib.parse import urlparse,unquote
+          import json
+          root=Path('site').resolve()
+          a=json.loads((root/'data/articles.json').read_text())
+          assert len(a)==154
+          assert len(list((root/'article/view').glob('*/index.html')))==154
+          assert len(list((root/'issue/view').glob('*/index.html')))==37
+          assert len(list(root.rglob('*.pdf')))==152
+          d=html.parse(str(root/'index.html'))
+          assert [len(x.xpath('.//article')) for x in d.xpath('//*[@role="tabpanel"]')]==[8,8,8]
+          assert len(d.xpath('//a[@class="discovery-card"]'))==8
+          assert len(d.xpath('//a[@class="discovery-card"]//img'))==8
+          assert (root/'favicon.ico').exists()
+          assert len(html.parse(str(root/'editors/index.html')).xpath('//article[@class="editor-card"]'))==12
+          bad=[]
+          for f in root.rglob('*.html'):
+            for link in html.parse(str(f)).xpath('//a/@href|//link[@rel="stylesheet"]/@href|//link[@rel="icon"]/@href|//img/@src|//script[@src]/@src'):
+              u=urlparse(link)
+              if u.scheme or u.netloc or not u.path: continue
+              p=(f.parent/unquote(u.path)).resolve()
+              if p.is_dir():p=p/'index.html'
+              if not p.exists():bad.append((str(f.relative_to(root)),link))
+          if bad: print(bad[:30]);raise SystemExit('Broken internal links')
+          print('All archive counts, tabs, logos, editor records and relative links verified.')
+          PY
+      - name: Commit verified static redesign
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site
+          if ! git diff --cached --quiet; then
+            git commit -m "Publish distinct ABC Research Alert editorial design"
+            git push origin HEAD:main
+          fi
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+  deploy:
+    needs: redesign
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
