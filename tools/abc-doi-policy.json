@@ -1,0 +1,11 @@
+{
+  "effective_year": 2026,
+  "prefix": "10.18034",
+  "journal_code": "ra",
+  "first_volume": 14,
+  "format": "10.18034/ra.v{volume}.{serial}",
+  "serial_scope": "volume",
+  "first_serial": 1,
+  "examples": ["10.18034/ra.v14.1", "10.18034/ra.v14.2", "10.18034/ra.v15.1"],
+  "registration": "Confirm DOI availability and publication metadata with Crossref before registration. Never reuse or renumber a registered DOI. Existing or recovered registered DOIs remain unchanged."
+}

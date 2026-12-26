@@ -3,7 +3,7 @@
 from pathlib import Path
 from html import escape
 from lxml import html, etree
-from urllib.parse import urljoin, urlparse
+from urllib.parse import urljoin, urlparse, unquote
 from concurrent.futures import ThreadPoolExecutor, as_completed
 import json, re, subprocess, datetime, base64, io, os
 from PIL import Image
@@ -14,6 +14,19 @@ BASE='https://abcresearchalert.com/'
 DATA=ROOT/'data'
 articles=json.loads((DATA/'articles.json').read_text())
 issues=json.loads((DATA/'issues.json').read_text())
+
+# From 2026 onward use volume-wide article serials, not issue or OJS IDs.
+# Existing registered DOIs recovered later are exempt only with a documented legacy flag.
+doi_policy=json.loads(Path('tools/abc-doi-policy.json').read_text())
+all_dois=[a['doi'].lower() for a in articles if a.get('doi')]
+if len(set(all_dois))!=len(all_dois):raise RuntimeError('Duplicate DOI in archive')
+for a in articles:
+ if int(a['year'])<doi_policy['effective_year'] or not a.get('doi') or a.get('legacy_registered_doi'):continue
+ expected_volume=doi_policy['first_volume']+int(a['year'])-doi_policy['effective_year']
+ expected_prefix=f"{doi_policy['prefix']}/{doi_policy['journal_code']}.v{expected_volume}."
+ if int(a['volume'])!=expected_volume or not re.fullmatch(re.escape(expected_prefix)+r'[1-9][0-9]*',a['doi']):
+  raise RuntimeError('Future DOI does not follow the volume-serial policy: '+a['doi'])
+
 
 # Correct demonstrably malformed pagination and references, preserving the source PDFs.
 import shutil,sys
@@ -210,7 +223,7 @@ def article(a,rank=None):
  if rank=='viewed':value=f'<span class="metric">{download[a["id"]]:,} downloads</span>'
  if rank=='cited':value=f'<span class="metric">{citations[a["doi"].lower()]:,} citations</span>'
  pdf=''.join(f'<a class="pdf-link" href="{h(p["path"])}">PDF ↓</a>' for p in a['pdfs'])
- doi=f'<a href="https://doi.org/{h(a["doi"])}" target="_blank" rel="noopener">DOI ↗</a>' if a['doi'] else ''
+ doi=f'<a class="doi-mini" href="https://doi.org/{h(a["doi"])}" target="_blank" rel="noopener noreferrer" aria-label="Open DOI in new tab" title="{h(a["doi"])}"><img src="{h(imgs["doi-logo"])}" alt="DOI®"> <span aria-hidden="true">↗</span></a>' if a['doi'] else ''
  return f'<article class="result"><div class="result-kicker">Vol. {a["volume"]}, No. {a["issue"]} · {a["year"]} {value}</div><h3><a href="article/view/{a["id"]}/">{h(a["title"])}</a></h3><p class="byline">{h(", ".join(a["authors"]))}</p><div class="result-foot">{doi}{pdf}</div></article>'
 def cards():
  out=[]
@@ -401,10 +414,53 @@ for p in ROOT.rglob('*.html'):
    for child in list(m):m.remove(child)
    m.text=None;m.append(html.fragment_fromstring(wrap_page(old,path,r)))
  write_doc(p,d)
+
+# Pair every article-source PDF link with the corresponding certificate, including
+# the historical OJS download/galley routes. Non-article PDFs are not certificates.
+pdf_owner={}
+for a in articles:
+ for pdf in a['pdfs']:
+  source=pdf['path'].lstrip('/')
+  aid=str(a['id'])
+  pdf_owner[source]=aid
+  match=re.fullmatch(r'article/view/(\d+)/(\d+)\.pdf',source)
+  if match:
+   for kind in ('view','download'):
+    pdf_owner[f'article/{kind}/{match[1]}/{match[2]}']=aid
+def site_target(f,href):
+ u=urlparse(urljoin(BASE+f.relative_to(ROOT).as_posix(),href))
+ if u.netloc.lower() not in ('abcresearchalert.com','www.abcresearchalert.com'):return ''
+ return unquote(u.path).strip('/')
+certificate_pdf_link_count=0
+certificate_companion_count=0
+for f in ROOT.rglob('*.html'):
+ d=html.parse(str(f)).getroot()
+ changed=False
+ for previous in d.xpath('//a[contains(concat(" ",normalize-space(@class)," ")," certificate-companion ")]'):
+  previous.drop_tree();changed=True
+ for pdf_link in d.xpath('//a[@href]'):
+  aid=pdf_owner.get(site_target(f,pdf_link.get('href')))
+  if not aid:continue
+  certificate_pdf_link_count+=1
+  cert=certificate_manifest[aid]
+  parent=pdf_link.getparent()
+  # Article detail has its own prominent Download Certificate button.
+  existing=[a for a in parent.xpath('.//a[@href]') if site_target(f,a.get('href'))==cert['file']]
+  if not existing:
+   r='../'*len(f.relative_to(ROOT).parent.parts) or './'
+   cls='pdf-link certificate-companion' if 'pdf-link' in pdf_link.get('class','').split() else 'button secondary certificate-companion'
+   link=etree.Element('a',href=r+cert['file'],attrib={'class':cls,'download':cert['certificate_id']+'.pdf'})
+   link.text='Certificate ↓'
+   pdf_link.addnext(link)
+   added=True;changed=True
+   certificate_companion_count+=1
+  assert any(site_target(f,a.get('href'))==cert['file'] for a in parent.xpath('.//a[@href]')),str(f)+' certificate missing for '+aid
+ if changed:write_doc(f,d)
+
 if apa_styled_count!=len(articles):raise RuntimeError(f'APA citation coverage: {apa_styled_count}/{len(articles)}')
 if doi_icon_count!=len(registered_articles):raise RuntimeError(f'DOI icon coverage: {doi_icon_count}/{len(registered_articles)}')
 if archive_box_count!=len({int(i['year']) for i in issues}):raise RuntimeError('Archive box coverage mismatch')
-report={'certificate_count':len(certificate_manifest),'apa_styled_articles':apa_styled_count,'doi_icon_articles':doi_icon_count,'archive_logo_volume_boxes':archive_box_count,'date':stamp,'articles':len(articles),'latest':len(latest),'most_viewed':len(viewed),'most_cited':len(cited),'download_coverage':sum(v is not None for v in download.values()),'citation_coverage':sum(a.get('doi','').lower() in citations for a in articles),'editorial_members':len(editors),'editor_photos_recovered':sum('editor-'+str(i+1) in imgs for i in range(len(editors))),'missing_editor_photos':[e[0] for i,e in enumerate(editors) if 'editor-'+str(i+1) not in imgs],'discovery_logos':sum(k in imgs for _,k,_,_ in discovery),'favicon':(ROOT/'favicon.ico').exists(),'submit_image':'submit-original' in imgs,'video_thumbnail':'video-preview' in imgs,'pages':len(list(ROOT.rglob('*.html')))}
+report={'pdf_links_with_certificate':certificate_pdf_link_count,'certificate_companion_links':certificate_companion_count,'certificate_count':len(certificate_manifest),'apa_styled_articles':apa_styled_count,'doi_icon_articles':doi_icon_count,'archive_logo_volume_boxes':archive_box_count,'date':stamp,'articles':len(articles),'latest':len(latest),'most_viewed':len(viewed),'most_cited':len(cited),'download_coverage':sum(v is not None for v in download.values()),'citation_coverage':sum(a.get('doi','').lower() in citations for a in articles),'editorial_members':len(editors),'editor_photos_recovered':sum('editor-'+str(i+1) in imgs for i in range(len(editors))),'missing_editor_photos':[e[0] for i,e in enumerate(editors) if 'editor-'+str(i+1) not in imgs],'discovery_logos':sum(k in imgs for _,k,_,_ in discovery),'favicon':(ROOT/'favicon.ico').exists(),'submit_image':'submit-original' in imgs,'video_thumbnail':'video-preview' in imgs,'pages':len(list(ROOT.rglob('*.html')))}
 
 metadata_report={'pdf_files_checked':sum(len(v) for v in counts.values()),'articles_with_pdf':len(counts),'article_local_pagination_count':len(pagination_changes),'pagination_corrections':pagination_changes,'reference_cleanup_articles':len(reference_changes),'reference_cleanup_totals':{k:sum(v.get(k,0) for v in reference_changes.values()) for k in ['end_markers_removed','empty_entries_removed','running_headers_removed','repeated_author_names_expanded','split_references_repaired','control_characters_removed']},'reference_cleanup':reference_changes,'existing_numeric_page_span_discrepancies':span_discrepancies,'remaining_exact_duplicate_references':duplicate_refs,'missing_pdf_articles':[a['id'] for a in articles if not a['pdfs']],'source_pdf_changed':False}
 (DATA/'metadata-audit.json').write_text(json.dumps(metadata_report,ensure_ascii=False,indent=2),encoding='utf-8')
