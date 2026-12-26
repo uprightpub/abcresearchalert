@@ -1,0 +1,1234 @@
+{
+  "677": {
+    "certificate_id": "ABCRA-2025-677",
+    "file": "certificates/677.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/677/",
+    "doi": "10.18034/ra.v13i1.677",
+    "status": "published",
+    "sha256": "8601501053f998aa30af8cabd29fae7287399f67ae03de6b6d380c7d75691f2b"
+  },
+  "669": {
+    "certificate_id": "ABCRA-2024-669",
+    "file": "certificates/669.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/669/",
+    "doi": "10.18034/ra.v12i2.669",
+    "status": "published",
+    "sha256": "928e38dacc296e2ea90efd0771cbdd1452433734377d272566da98fe50122847"
+  },
+  "676": {
+    "certificate_id": "ABCRA-2024-676",
+    "file": "certificates/676.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/676/",
+    "doi": "10.18034/ra.v12i1.676",
+    "status": "published",
+    "sha256": "182882c506493cbe2da68fdbc0943a7a41c0fefa5b2ab5dc21451f4b8d01cfa3"
+  },
+  "673": {
+    "certificate_id": "ABCRA-2024-673",
+    "file": "certificates/673.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/673/",
+    "doi": "10.18034/ra.v12i1.673",
+    "status": "published",
+    "sha256": "3c649a2dc4d4595d55459342515b2672ef5d64cf0f5cb20fff8fe59e566761c7"
+  },
+  "668": {
+    "certificate_id": "ABCRA-2024-668",
+    "file": "certificates/668.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/668/",
+    "doi": "10.18034/ra.v12i1.668",
+    "status": "published",
+    "sha256": "26647ff322b0c2a60e733cd5665938d007f90dafb54a2ba7bb10a65de6ddce2b"
+  },
+  "667": {
+    "certificate_id": "ABCRA-2023-667",
+    "file": "certificates/667.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/667/",
+    "doi": "10.18034/ra.v11i3.667",
+    "status": "published",
+    "sha256": "f34b6a8c10b24f29cb7366dc3b3871b8dcea99ae83783446c298a1af336fc63a"
+  },
+  "664": {
+    "certificate_id": "ABCRA-2023-664",
+    "file": "certificates/664.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/664/",
+    "doi": "10.18034/ra.v11i3.664",
+    "status": "published",
+    "sha256": "bf6f55b7c3fc60c67ebf6a7d1e8ad61d8ea509dde3a8b7c727b526624d653184"
+  },
+  "658": {
+    "certificate_id": "ABCRA-2023-658",
+    "file": "certificates/658.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/658/",
+    "doi": "10.18034/ra.v11i2.658",
+    "status": "published",
+    "sha256": "bb82afd8a1f204a28afa0bbee2298bc84285444e4568b957d7f39c14386aa60d"
+  },
+  "657": {
+    "certificate_id": "ABCRA-2023-657",
+    "file": "certificates/657.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/657/",
+    "doi": "10.18034/ra.v11i2.657",
+    "status": "published",
+    "sha256": "7dab3628e5164c5d1bd19cc97988834be544674d0405d0c044b478a4ff9fa2ee"
+  },
+  "656": {
+    "certificate_id": "ABCRA-2023-656",
+    "file": "certificates/656.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/656/",
+    "doi": "10.18034/ra.v11i2.656",
+    "status": "published",
+    "sha256": "37baab98a19bb518e58f597440f17646e492270f9ebbd951acfb85b594ba4a5d"
+  },
+  "652": {
+    "certificate_id": "ABCRA-2023-652",
+    "file": "certificates/652.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/652/",
+    "doi": "10.18034/ra.v11i1.652",
+    "status": "published",
+    "sha256": "ddb09164f7fb9a9e7ae673f2f5fface3f5d43433ede30ccf44bae6fb4a8e6b45"
+  },
+  "647": {
+    "certificate_id": "ABCRA-2023-647",
+    "file": "certificates/647.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/647/",
+    "doi": "10.18034/ra.v11i1.647",
+    "status": "published",
+    "sha256": "417b953c26315c2156a6847afec0ed25975c1cfb5d1c0becf36d03c669bc57f9"
+  },
+  "646": {
+    "certificate_id": "ABCRA-2023-646",
+    "file": "certificates/646.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/646/",
+    "doi": "10.18034/ra.v11i1.646",
+    "status": "published",
+    "sha256": "f967a6f745ef2256b867a9b4ec7e4b574001925e1658f3d735c2df4adbdacb21"
+  },
+  "653": {
+    "certificate_id": "ABCRA-2022-653",
+    "file": "certificates/653.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/653/",
+    "doi": "10.18034/ra.v10i3.653",
+    "status": "published",
+    "sha256": "6a2702c0e173f9bd9284cd61c83861d85556e4bd43caeafd2aa9f831e3cf7e53"
+  },
+  "644": {
+    "certificate_id": "ABCRA-2022-644",
+    "file": "certificates/644.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/644/",
+    "doi": "10.18034/ra.v10i3.644",
+    "status": "published",
+    "sha256": "5f9f2f3a54c542b4a286d452d815f751ca2bf868f29201393506d878accdbb17"
+  },
+  "643": {
+    "certificate_id": "ABCRA-2022-643",
+    "file": "certificates/643.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/643/",
+    "doi": "10.18034/ra.v10i3.643",
+    "status": "published",
+    "sha256": "7ad7adf173f2498408e07df5de55b306bde29eb4d7d233cf97739e6bebf51b6c"
+  },
+  "640": {
+    "certificate_id": "ABCRA-2022-640",
+    "file": "certificates/640.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/640/",
+    "doi": "10.18034/ra.v10i3.640",
+    "status": "published",
+    "sha256": "c00a6bfc2f0c74a5ecc304786a3a3c5dda64909b2b054457f408f84c64efb54d"
+  },
+  "639": {
+    "certificate_id": "ABCRA-2022-639",
+    "file": "certificates/639.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/639/",
+    "doi": "10.18034/ra.v10i3.639",
+    "status": "published",
+    "sha256": "27535017d471cb6589093a36b15294c176f00c58a825f1957c6733b0f1411f8b"
+  },
+  "638": {
+    "certificate_id": "ABCRA-2022-638",
+    "file": "certificates/638.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/638/",
+    "doi": "10.18034/ra.v10i3.638",
+    "status": "published",
+    "sha256": "bc14eb8f8e7a8496404f41153bb71c37ed4ddb0fa83d8d9c0c109670f4e42eda"
+  },
+  "631": {
+    "certificate_id": "ABCRA-2022-631",
+    "file": "certificates/631.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/631/",
+    "doi": "10.18034/ra.v10i3.631",
+    "status": "published",
+    "sha256": "00f0e1ca79dfe558a9ef893819ca07611b8599aff9e1543854816157b07ee8cb"
+  },
+  "630": {
+    "certificate_id": "ABCRA-2022-630",
+    "file": "certificates/630.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/630/",
+    "doi": "",
+    "status": "retracted",
+    "sha256": "a860a8426f6061c49f7901f5f4734fc6cde68608d6dadd5035b05607269d8dca"
+  },
+  "629": {
+    "certificate_id": "ABCRA-2022-629",
+    "file": "certificates/629.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/629/",
+    "doi": "10.18034/ra.v10i3.629",
+    "status": "published",
+    "sha256": "00a56e316fcb7d6f2a6b32eee8e46dba331fa6e0d160634f2b6cad00878038d0"
+  },
+  "626": {
+    "certificate_id": "ABCRA-2022-626",
+    "file": "certificates/626.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/626/",
+    "doi": "10.18034/ra.v10i3.626",
+    "status": "published",
+    "sha256": "ebdb3d8c16b3aa5d2cc94601d7db0fce2b2f93f333e1d637ace53c3933390692"
+  },
+  "618": {
+    "certificate_id": "ABCRA-2022-618",
+    "file": "certificates/618.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/618/",
+    "doi": "10.18034/ra.v10i2.618",
+    "status": "published",
+    "sha256": "57dd30dc1fae14eda98aa9cc1c5de709cde1a1b8ebcba5ef6b7fa7285dfc002c"
+  },
+  "613": {
+    "certificate_id": "ABCRA-2022-613",
+    "file": "certificates/613.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/613/",
+    "doi": "10.18034/ra.v10i2.613",
+    "status": "published",
+    "sha256": "a0247196ebefa538eaefaaee4927240f1f3fc1aa7234ff1527d0f80c4dbb5d21"
+  },
+  "612": {
+    "certificate_id": "ABCRA-2022-612",
+    "file": "certificates/612.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/612/",
+    "doi": "10.18034/ra.v10i2.612",
+    "status": "published",
+    "sha256": "d772df1e09ccc4727b554c408d9a52b93261ac6ea11dbb63a50a8cf198847cf1"
+  },
+  "611": {
+    "certificate_id": "ABCRA-2022-611",
+    "file": "certificates/611.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/611/",
+    "doi": "10.18034/ra.v10i2.611",
+    "status": "published",
+    "sha256": "fe36c54169abbfe768726adb5c82e47ed7ce70d6bce49bc96f5f5aab9efd18ce"
+  },
+  "610": {
+    "certificate_id": "ABCRA-2022-610",
+    "file": "certificates/610.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/610/",
+    "doi": "10.18034/ra.v10i2.610",
+    "status": "published",
+    "sha256": "c4516f65abb83c81b62b2f55725ef55f6c09f1f7fd9cabe2458ecc5e1458dbcb"
+  },
+  "608": {
+    "certificate_id": "ABCRA-2022-608",
+    "file": "certificates/608.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/608/",
+    "doi": "10.18034/ra.v10i2.608",
+    "status": "published",
+    "sha256": "5d32e8ffcd2de707686b4f1674a7fe7dbb3d1dd040f976592e2ef62fb52a69f1"
+  },
+  "604": {
+    "certificate_id": "ABCRA-2022-604",
+    "file": "certificates/604.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/604/",
+    "doi": "10.18034/ra.v10i1.604",
+    "status": "published",
+    "sha256": "dd9fcbde264c67c0942e121b1bc15c20d12148c72d7cc9617688b384a236c1fd"
+  },
+  "600": {
+    "certificate_id": "ABCRA-2022-600",
+    "file": "certificates/600.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/600/",
+    "doi": "10.18034/ra.v10i1.600",
+    "status": "published",
+    "sha256": "4200317ec7de3746c4ab25f05dbbb09e11988cc37f0a2b9a593bd18e6c77b7ff"
+  },
+  "588": {
+    "certificate_id": "ABCRA-2022-588",
+    "file": "certificates/588.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/588/",
+    "doi": "10.18034/ra.v10i1.588",
+    "status": "published",
+    "sha256": "16182570d87f8d2a94a7e9e0ac050ad57dce86db61435960cb9b70ec1745a587"
+  },
+  "584": {
+    "certificate_id": "ABCRA-2021-584",
+    "file": "certificates/584.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/584/",
+    "doi": "10.18034/ra.v9i3.584",
+    "status": "published",
+    "sha256": "b7f24d4c7d3fb2ac22a49c69b77df5c67113e2b6cc7bf5457e82c4d31ba9c610"
+  },
+  "581": {
+    "certificate_id": "ABCRA-2021-581",
+    "file": "certificates/581.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/581/",
+    "doi": "10.18034/ra.v9i3.581",
+    "status": "published",
+    "sha256": "a6e7b7f442f8f7ff5434743b686b218948f632ce0442d17a9e5db1c02e8c7647"
+  },
+  "573": {
+    "certificate_id": "ABCRA-2021-573",
+    "file": "certificates/573.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/573/",
+    "doi": "10.18034/ra.v9i2.573",
+    "status": "published",
+    "sha256": "3810b73164bf845c3a3e0112c906845b966395e7b4ba250b2dd2726e3c98d600"
+  },
+  "567": {
+    "certificate_id": "ABCRA-2021-567",
+    "file": "certificates/567.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/567/",
+    "doi": "10.18034/ra.v9i2.567",
+    "status": "published",
+    "sha256": "61ff91bd238edc35fd9a4e82ceea7eb2823b60a1b68caebdcf2bc0aa861fe3a7"
+  },
+  "563": {
+    "certificate_id": "ABCRA-2021-563",
+    "file": "certificates/563.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/563/",
+    "doi": "10.18034/ra.v9i2.563",
+    "status": "published",
+    "sha256": "5ef4ddb94a8b5ac7c83932e9c8036a1138ba9be2c59ef530bf312f58ba1b9b38"
+  },
+  "561": {
+    "certificate_id": "ABCRA-2021-561",
+    "file": "certificates/561.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/561/",
+    "doi": "10.18034/ra.v9i2.561",
+    "status": "published",
+    "sha256": "0f89855160d56a74aa55c5ec9eed53a9f09133268f14eb6366e7a1ff56b378ee"
+  },
+  "557": {
+    "certificate_id": "ABCRA-2021-557",
+    "file": "certificates/557.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/557/",
+    "doi": "10.18034/ra.v9i2.557",
+    "status": "published",
+    "sha256": "1dfb90b9207520ac813965fbd61149e417db5ff8d0d3d5a019eb7a91fdff74d8"
+  },
+  "544": {
+    "certificate_id": "ABCRA-2021-544",
+    "file": "certificates/544.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/544/",
+    "doi": "10.18034/ra.v9i2.544",
+    "status": "published",
+    "sha256": "4de73e2dd7a2bf90cd0c0ccb82e0c11b0d277e6686768e08d6e19997e08bafbb"
+  },
+  "525": {
+    "certificate_id": "ABCRA-2021-525",
+    "file": "certificates/525.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/525/",
+    "doi": "10.18034/ra.v9i1.525",
+    "status": "published",
+    "sha256": "9ec039ef03c1e082cc1b6571ad1cc0547f26b23d8c08e0960552a5a6804ff015"
+  },
+  "513": {
+    "certificate_id": "ABCRA-2021-513",
+    "file": "certificates/513.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/513/",
+    "doi": "10.18034/ra.v9i1.513",
+    "status": "published",
+    "sha256": "806dc587242befa0b0f1c09ffb01a6fc0b0fd95578e6e6f3b70fb2e1a3597da4"
+  },
+  "504": {
+    "certificate_id": "ABCRA-2021-504",
+    "file": "certificates/504.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/504/",
+    "doi": "10.18034/ra.v9i1.504",
+    "status": "published",
+    "sha256": "8f2862b86b03a28c6b8dc89386fc1848d499bb9308f6414cb2dee53eedd2da52"
+  },
+  "661": {
+    "certificate_id": "ABCRA-2020-661",
+    "file": "certificates/661.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/661/",
+    "doi": "10.18034/ra.v8i3.661",
+    "status": "published",
+    "sha256": "5efd54a5625516fd234eac9587cb92186ae06ddddb6ff526df243504b7c6b6ed"
+  },
+  "497": {
+    "certificate_id": "ABCRA-2020-497",
+    "file": "certificates/497.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/497/",
+    "doi": "10.18034/ra.v8i3.497",
+    "status": "published",
+    "sha256": "da5cc0aa0e49741e4190c7bb13effdbb3b5be47145ba3c6b3eafb8d324ba729c"
+  },
+  "496": {
+    "certificate_id": "ABCRA-2020-496",
+    "file": "certificates/496.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/496/",
+    "doi": "10.18034/ra.v8i3.496",
+    "status": "published",
+    "sha256": "a54252d45d76e1fbae61b209c642081ca41741774657188149a7b0bc6d696546"
+  },
+  "489": {
+    "certificate_id": "ABCRA-2020-489",
+    "file": "certificates/489.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/489/",
+    "doi": "10.18034/ra.v8i3.489",
+    "status": "published",
+    "sha256": "6be1dd593b7bcb4eb796b1b443e2066770a8803696960df03a2652d02a0b77a0"
+  },
+  "488": {
+    "certificate_id": "ABCRA-2020-488",
+    "file": "certificates/488.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/488/",
+    "doi": "10.18034/ra.v8i3.488",
+    "status": "published",
+    "sha256": "d5caf64c172cc76a6738dc91b9157dddffa14d37d3271be159066e411d6cbe2a"
+  },
+  "485": {
+    "certificate_id": "ABCRA-2020-485",
+    "file": "certificates/485.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/485/",
+    "doi": "10.18034/ra.v8i3.485",
+    "status": "published",
+    "sha256": "fd794f9db890f3eaf412e12b2bd9713da66c4d967f8f5210069445ab297abe90"
+  },
+  "482": {
+    "certificate_id": "ABCRA-2020-482",
+    "file": "certificates/482.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/482/",
+    "doi": "10.18034/ra.v8i2.482",
+    "status": "published",
+    "sha256": "5ec8ee396c84edc93194e06bfc9255b36b411cf45a43032f1981a2a6f69676fe"
+  },
+  "477": {
+    "certificate_id": "ABCRA-2020-477",
+    "file": "certificates/477.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/477/",
+    "doi": "10.18034/ra.v8i2.477",
+    "status": "published",
+    "sha256": "8e3c722f4ce2e5b5ba85a7d6f093d7d33c168094de29dcaa5bda2cbdc83edc3e"
+  },
+  "469": {
+    "certificate_id": "ABCRA-2020-469",
+    "file": "certificates/469.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/469/",
+    "doi": "10.18034/ra.v8i2.469",
+    "status": "published",
+    "sha256": "2a7243613f0a0eab5a680a10d25cc7a2ff95e32358cea3172cbd4da018647d45"
+  },
+  "455": {
+    "certificate_id": "ABCRA-2020-455",
+    "file": "certificates/455.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/455/",
+    "doi": "10.18034/ra.v8i2.455",
+    "status": "published",
+    "sha256": "d1034d6dfae97a45b6b29e1f55bdeaa180e4a2e235bfbd2d91949f5997777e6c"
+  },
+  "451": {
+    "certificate_id": "ABCRA-2020-451",
+    "file": "certificates/451.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/451/",
+    "doi": "10.18034/ra.v8i1.451",
+    "status": "published",
+    "sha256": "2754003eeba2813d9e34b07ea0ec4ac07448945f1a165482626c0559ca3ceead"
+  },
+  "449": {
+    "certificate_id": "ABCRA-2020-449",
+    "file": "certificates/449.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/449/",
+    "doi": "10.18034/ra.v8i1.449",
+    "status": "published",
+    "sha256": "edfaada3254387af5433133108e2a0008fd1344e10cf1a31a376a5b09af823ce"
+  },
+  "448": {
+    "certificate_id": "ABCRA-2020-448",
+    "file": "certificates/448.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/448/",
+    "doi": "10.18034/ra.v8i1.448",
+    "status": "published",
+    "sha256": "1c3aa397918a2045a6c2bd725de14ff6e270b88ff2d5a743e228e86dd156e126"
+  },
+  "447": {
+    "certificate_id": "ABCRA-2020-447",
+    "file": "certificates/447.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/447/",
+    "doi": "10.18034/ra.v8i1.447",
+    "status": "published",
+    "sha256": "4f1197283fb572069e2823811e4dc57070ed2d4288015eccaa075092c6b94f3d"
+  },
+  "663": {
+    "certificate_id": "ABCRA-2019-663",
+    "file": "certificates/663.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/663/",
+    "doi": "10.18034/ra.v7i3.663",
+    "status": "published",
+    "sha256": "8764389167dfd51f413e49737c00fc9b3c7bb20f0632f72fe2a641ecdb346b43"
+  },
+  "660": {
+    "certificate_id": "ABCRA-2019-660",
+    "file": "certificates/660.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/660/",
+    "doi": "10.18034/ra.v7i3.660",
+    "status": "published",
+    "sha256": "f9535ff29ac13f3fc85156dd6a1c7958b812150dfa4ec216ce80ac8019401f41"
+  },
+  "654": {
+    "certificate_id": "ABCRA-2019-654",
+    "file": "certificates/654.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/654/",
+    "doi": "10.18034/ra.v7i3.654",
+    "status": "published",
+    "sha256": "a48435db22a7ba8230c1e8fb5698d9678478e7c4532fd50546b5452cc071fcfb"
+  },
+  "602": {
+    "certificate_id": "ABCRA-2019-602",
+    "file": "certificates/602.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/602/",
+    "doi": "10.18034/ra.v7i3.602",
+    "status": "published",
+    "sha256": "95d4a32b61f29a99994aa3784550645c5b90e13a002f334c46010ae8d19b68f0"
+  },
+  "546": {
+    "certificate_id": "ABCRA-2019-546",
+    "file": "certificates/546.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/546/",
+    "doi": "10.18034/ra.v7i3.546",
+    "status": "published",
+    "sha256": "7d1bf27855c294013c99cd2cdd3c418879564fd807f45d80d62ce41b89dcb6c8"
+  },
+  "270": {
+    "certificate_id": "ABCRA-2019-270",
+    "file": "certificates/270.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/270/",
+    "doi": "10.18034/ra.v7i3.270",
+    "status": "published",
+    "sha256": "196e31b714fe90827855e1e66021549853c1a054a8dcf04a4e9f8458f2e566d5"
+  },
+  "269": {
+    "certificate_id": "ABCRA-2019-269",
+    "file": "certificates/269.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/269/",
+    "doi": "10.18034/ra.v7i3.269",
+    "status": "published",
+    "sha256": "159f6f5f339f306b4231fec43d98287421e460261464e86ee3c6deb052e99ed0"
+  },
+  "268": {
+    "certificate_id": "ABCRA-2019-268",
+    "file": "certificates/268.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/268/",
+    "doi": "10.18034/ra.v7i3.268",
+    "status": "published",
+    "sha256": "bb32fadf80280e78dbd465a7293df1c6bec401aa2c6a7de6f625d58c237ca065"
+  },
+  "266": {
+    "certificate_id": "ABCRA-2019-266",
+    "file": "certificates/266.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/266/",
+    "doi": "10.18034/ra.v7i3.266",
+    "status": "published",
+    "sha256": "3d44534bd43798f56d8f61d432cba81e356d471dc05733559c5cac69a6443463"
+  },
+  "265": {
+    "certificate_id": "ABCRA-2019-265",
+    "file": "certificates/265.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/265/",
+    "doi": "10.18034/ra.v7i3.265",
+    "status": "published",
+    "sha256": "b4928cc138f8670be5dd5909c1d819f33a5d457ddf834ea47fbdf728d9b7b0c9"
+  },
+  "264": {
+    "certificate_id": "ABCRA-2019-264",
+    "file": "certificates/264.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/264/",
+    "doi": "10.18034/ra.v7i3.264",
+    "status": "published",
+    "sha256": "17d90b5d8afebeee0caeed85ca7b663074a77514952e8cc8c537aa9f67b32bde"
+  },
+  "262": {
+    "certificate_id": "ABCRA-2019-262",
+    "file": "certificates/262.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/262/",
+    "doi": "10.18034/ra.v7i3.262",
+    "status": "published",
+    "sha256": "83b0421eb958ff9925d209e285a4a0f6c6a68623a4c3618493dee817da68d870"
+  },
+  "261": {
+    "certificate_id": "ABCRA-2019-261",
+    "file": "certificates/261.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/261/",
+    "doi": "10.18034/ra.v7i2.261",
+    "status": "published",
+    "sha256": "c2f3de6a49924f1a6f5b0b2dd3da677d95e62ab577339da68ab5e5297d60e8df"
+  },
+  "260": {
+    "certificate_id": "ABCRA-2019-260",
+    "file": "certificates/260.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/260/",
+    "doi": "10.18034/ra.v7i2.260",
+    "status": "published",
+    "sha256": "f4eaf922eb2c0bcce316bd02bac0e1e6779764952a1f2ec6898e37334e76731f"
+  },
+  "259": {
+    "certificate_id": "ABCRA-2019-259",
+    "file": "certificates/259.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/259/",
+    "doi": "10.18034/ra.v7i2.259",
+    "status": "published",
+    "sha256": "617395922ba484fa6df650185e41df58dbacf75ccb11ff4739efcefa24e849ef"
+  },
+  "258": {
+    "certificate_id": "ABCRA-2019-258",
+    "file": "certificates/258.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/258/",
+    "doi": "10.18034/ra.v7i1.258",
+    "status": "published",
+    "sha256": "5ffc54898ad79f539dd2b9e0147303be2e660e29b163c118d59825d0334b54e9"
+  },
+  "257": {
+    "certificate_id": "ABCRA-2019-257",
+    "file": "certificates/257.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/257/",
+    "doi": "10.18034/ra.v7i1.257",
+    "status": "published",
+    "sha256": "fe7fc13d16d34d6bde4d5e1ff828897a3108b882608717b2844d25f42da4918a"
+  },
+  "256": {
+    "certificate_id": "ABCRA-2019-256",
+    "file": "certificates/256.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/256/",
+    "doi": "10.18034/ra.v7i1.256",
+    "status": "published",
+    "sha256": "9e239eb70f71b33723dbf1279a57c4498b147d56f7cc14b4b51ba0dc9b54d3b0"
+  },
+  "255": {
+    "certificate_id": "ABCRA-2019-255",
+    "file": "certificates/255.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/255/",
+    "doi": "10.18034/ra.v7i1.255",
+    "status": "published",
+    "sha256": "e19542f26c779ccbbb4571f9b6f0e626259cc5f7fdc86b598d95f026f8b4e74d"
+  },
+  "254": {
+    "certificate_id": "ABCRA-2019-254",
+    "file": "certificates/254.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/254/",
+    "doi": "10.18034/ra.v7i1.254",
+    "status": "published",
+    "sha256": "3bf9d25724cffe54f7dd8043f9b5c9a09b03a913db4c698f0f52c39c694d1542"
+  },
+  "250": {
+    "certificate_id": "ABCRA-2019-250",
+    "file": "certificates/250.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/250/",
+    "doi": "10.18034/ra.v7i1.250",
+    "status": "published",
+    "sha256": "d20d78bb23ecd10265d1210f99040742c272345f63977167492f2f53b5909257"
+  },
+  "249": {
+    "certificate_id": "ABCRA-2019-249",
+    "file": "certificates/249.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/249/",
+    "doi": "10.18034/ra.v7i1.249",
+    "status": "published",
+    "sha256": "b44e5842bcc5d404731579accfff4ba27357fd3dc6ae49f47a9e70320b4dd4d6"
+  },
+  "247": {
+    "certificate_id": "ABCRA-2019-247",
+    "file": "certificates/247.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/247/",
+    "doi": "10.18034/ra.v7i1.247",
+    "status": "published",
+    "sha256": "f2ab997d27653d0e6a373697435ab90fa7ab16bfcf0d74072946478392954db5"
+  },
+  "246": {
+    "certificate_id": "ABCRA-2019-246",
+    "file": "certificates/246.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/246/",
+    "doi": "10.18034/ra.v7i1.246",
+    "status": "published",
+    "sha256": "4f486f65c887230dc7dd150c896108a849e5e6f8e46b93f321ba99af4b41685a"
+  },
+  "237": {
+    "certificate_id": "ABCRA-2019-237",
+    "file": "certificates/237.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/237/",
+    "doi": "10.18034/ra.v7i1.237",
+    "status": "published",
+    "sha256": "6ea0c03cc592d85d69e137d4bae46a8b7f90df8bb65da9b53da374133021a165"
+  },
+  "236": {
+    "certificate_id": "ABCRA-2019-236",
+    "file": "certificates/236.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/236/",
+    "doi": "10.18034/ra.v7i1.236",
+    "status": "published",
+    "sha256": "c39ff7dafb66590229ef103c40f6c0f8b0b4f551d178858d653e0af1d067e8e1"
+  },
+  "672": {
+    "certificate_id": "ABCRA-2018-672",
+    "file": "certificates/672.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/672/",
+    "doi": "10.18034/ra.v6i3.672",
+    "status": "published",
+    "sha256": "93ecc588771d56d145cc0e292ef4178714e1d3cbfa3f01bc5441c655b0f2b523"
+  },
+  "662": {
+    "certificate_id": "ABCRA-2018-662",
+    "file": "certificates/662.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/662/",
+    "doi": "10.18034/ra.v6i3.662",
+    "status": "published",
+    "sha256": "39f5809fd2df61e10eda7d9d4ed4e64d46f1ee1f618e3e5690c81d325d6d47ad"
+  },
+  "336": {
+    "certificate_id": "ABCRA-2018-336",
+    "file": "certificates/336.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/336/",
+    "doi": "10.18034/ra.v6i3.336",
+    "status": "published",
+    "sha256": "2b49cd1d6de97eb9e592b80dd8ce8d1881d0c519016334020983bb043af536e4"
+  },
+  "335": {
+    "certificate_id": "ABCRA-2018-335",
+    "file": "certificates/335.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/335/",
+    "doi": "10.18034/ra.v6i3.335",
+    "status": "published",
+    "sha256": "69b812e6cc9f5ae1430b2a39a073b8e589bf5b80e74a794c388ea4d0c5c6920c"
+  },
+  "334": {
+    "certificate_id": "ABCRA-2018-334",
+    "file": "certificates/334.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/334/",
+    "doi": "10.18034/ra.v6i3.334",
+    "status": "published",
+    "sha256": "b005479b8bdbf1821f1803d02104b89873472774d212851523775e8db7d8c80a"
+  },
+  "333": {
+    "certificate_id": "ABCRA-2018-333",
+    "file": "certificates/333.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/333/",
+    "doi": "10.18034/ra.v6i3.333",
+    "status": "published",
+    "sha256": "3ba2b9b07404b9f38694765c7629947595d14d74778b29fb7af2cbe48bfa955c"
+  },
+  "332": {
+    "certificate_id": "ABCRA-2018-332",
+    "file": "certificates/332.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/332/",
+    "doi": "10.18034/ra.v6i3.332",
+    "status": "published",
+    "sha256": "19f685c3026b5f407bde65b7a50f15ffe7a9cdf49d5798f6bc5a825ceda6c0a3"
+  },
+  "331": {
+    "certificate_id": "ABCRA-2018-331",
+    "file": "certificates/331.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/331/",
+    "doi": "10.18034/ra.v6i2.331",
+    "status": "published",
+    "sha256": "72e7b388e8da2e40e07cc922115730803c62752aeca779a9a8369a139f73b3fd"
+  },
+  "330": {
+    "certificate_id": "ABCRA-2018-330",
+    "file": "certificates/330.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/330/",
+    "doi": "10.18034/ra.v6i2.330",
+    "status": "published",
+    "sha256": "4c586ef4fb4aac773cccb722f28de699b1b6a952a596b2f08990ab0e26d78f4c"
+  },
+  "329": {
+    "certificate_id": "ABCRA-2018-329",
+    "file": "certificates/329.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/329/",
+    "doi": "10.18034/ra.v6i2.329",
+    "status": "published",
+    "sha256": "894e4665377e68006785c16823abfffbf65b55e4ee21362d338a1149ac173af6"
+  },
+  "328": {
+    "certificate_id": "ABCRA-2018-328",
+    "file": "certificates/328.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/328/",
+    "doi": "10.18034/ra.v6i1.328",
+    "status": "published",
+    "sha256": "8421ce4c051a80cfff75a9dbb71ce046428373a0f225d6cb5fb214a3758b76cb"
+  },
+  "327": {
+    "certificate_id": "ABCRA-2018-327",
+    "file": "certificates/327.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/327/",
+    "doi": "10.18034/ra.v6i1.327",
+    "status": "published",
+    "sha256": "39f664a2e6c492f6e784fdfba46ce12fcaddc0aec5ddb7304b757b9002e640d2"
+  },
+  "326": {
+    "certificate_id": "ABCRA-2018-326",
+    "file": "certificates/326.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/326/",
+    "doi": "10.18034/ra.v6i1.326",
+    "status": "published",
+    "sha256": "087583c779992c300059652c551c598d9516c32ed117cea8d6c0be812114f3f1"
+  },
+  "325": {
+    "certificate_id": "ABCRA-2018-325",
+    "file": "certificates/325.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/325/",
+    "doi": "10.18034/ra.v6i1.325",
+    "status": "published",
+    "sha256": "eba1ecc0a88c05053df89907df95d8167ee466443c3a4f35a7a1dbdede04f79c"
+  },
+  "324": {
+    "certificate_id": "ABCRA-2018-324",
+    "file": "certificates/324.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/324/",
+    "doi": "10.18034/ra.v6i1.324",
+    "status": "published",
+    "sha256": "761dd73447b7f700256f042bd7ad690b1d625504ffc994cd4ea2040a70fe7ac6"
+  },
+  "323": {
+    "certificate_id": "ABCRA-2018-323",
+    "file": "certificates/323.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/323/",
+    "doi": "10.18034/ra.v6i1.323",
+    "status": "published",
+    "sha256": "069675711c9362d441bac7ebfa555805db569425fe82452a532ca1deb00975b1"
+  },
+  "322": {
+    "certificate_id": "ABCRA-2018-322",
+    "file": "certificates/322.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/322/",
+    "doi": "10.18034/ra.v6i1.322",
+    "status": "published",
+    "sha256": "5600048ae13d07687334779d35ae9d3f594ac794c3c82657232e392617ea3f44"
+  },
+  "321": {
+    "certificate_id": "ABCRA-2018-321",
+    "file": "certificates/321.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/321/",
+    "doi": "10.18034/ra.v6i1.321",
+    "status": "published",
+    "sha256": "b519fe3a0bdac71bdb41aa5d7544a1634eea0df522caee1689959a254cd18a7e"
+  },
+  "320": {
+    "certificate_id": "ABCRA-2018-320",
+    "file": "certificates/320.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/320/",
+    "doi": "10.18034/ra.v6i1.320",
+    "status": "published",
+    "sha256": "68df5abc710efecdad25292d65d0f16a543f1ce19d8648b4916ed6b27011d704"
+  },
+  "319": {
+    "certificate_id": "ABCRA-2018-319",
+    "file": "certificates/319.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/319/",
+    "doi": "10.18034/ra.v6i1.319",
+    "status": "published",
+    "sha256": "e252b42365e72812a1972c6e7d49ad980f9160481c2b4d4d6c2d9e02b19df4eb"
+  },
+  "318": {
+    "certificate_id": "ABCRA-2018-318",
+    "file": "certificates/318.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/318/",
+    "doi": "10.18034/ra.v6i1.318",
+    "status": "published",
+    "sha256": "b89ead2f3ab4774b5fafb9bcb1e9896d5901aa77deea8eeeb56e8f4c99a8f043"
+  },
+  "659": {
+    "certificate_id": "ABCRA-2017-659",
+    "file": "certificates/659.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/659/",
+    "doi": "10.18034/ra.v5i3.659",
+    "status": "published",
+    "sha256": "1adcdfe14ef33640ea97ac45e9df1b2dea4d1b7111eadb4480d2a926fac4f1f9"
+  },
+  "655": {
+    "certificate_id": "ABCRA-2017-655",
+    "file": "certificates/655.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/655/",
+    "doi": "10.18034/ra.v5i3.655",
+    "status": "published",
+    "sha256": "9994df9b7aaa400a635fffd64fe06980d503ce4679232651519e732d6747c5d8"
+  },
+  "650": {
+    "certificate_id": "ABCRA-2017-650",
+    "file": "certificates/650.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/650/",
+    "doi": "10.18034/ra.v5i3.650",
+    "status": "published",
+    "sha256": "9b26c6a946c626a11c3b4e8ecddb30d1521e8ef9773c976223a00c450653ae84"
+  },
+  "590": {
+    "certificate_id": "ABCRA-2017-590",
+    "file": "certificates/590.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/590/",
+    "doi": "10.18034/ra.v5i3.590",
+    "status": "published",
+    "sha256": "c9047c66b5fd0e0f94a386b1969d0d7b0ece76a1e934d9389a284d915f345b6a"
+  },
+  "317": {
+    "certificate_id": "ABCRA-2017-317",
+    "file": "certificates/317.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/317/",
+    "doi": "10.18034/ra.v5i3.317",
+    "status": "published",
+    "sha256": "b54558eb65f8a74ab42ce91bd28bc09e5ed8e2f9132e063b3f55b03b1f141791"
+  },
+  "316": {
+    "certificate_id": "ABCRA-2017-316",
+    "file": "certificates/316.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/316/",
+    "doi": "10.18034/ra.v5i3.316",
+    "status": "published",
+    "sha256": "08a992074de758a0ac5f9e595ee21b6d2ea6baa2dbe7a6c06622c7ff11d83fea"
+  },
+  "315": {
+    "certificate_id": "ABCRA-2017-315",
+    "file": "certificates/315.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/315/",
+    "doi": "10.18034/ra.v5i3.315",
+    "status": "published",
+    "sha256": "2e3e7c136c26e1553a45bef4b856cf8ea7bb1152f90cd7374e2c9c130b1012f6"
+  },
+  "314": {
+    "certificate_id": "ABCRA-2017-314",
+    "file": "certificates/314.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/314/",
+    "doi": "10.18034/ra.v5i2.314",
+    "status": "published",
+    "sha256": "3109e7ba29df51c3c5ac4db7dec0ab258fb13c1fa9ef8eb324d629e056cf1e8a"
+  },
+  "313": {
+    "certificate_id": "ABCRA-2017-313",
+    "file": "certificates/313.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/313/",
+    "doi": "10.18034/ra.v5i2.313",
+    "status": "published",
+    "sha256": "3ac7cec88d8ed12a189f5b27e171d3ea8bd642bf120a363f06b363274f764cb1"
+  },
+  "312": {
+    "certificate_id": "ABCRA-2017-312",
+    "file": "certificates/312.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/312/",
+    "doi": "10.18034/ra.v5i2.312",
+    "status": "published",
+    "sha256": "acd818d54bf9d9540df668393f3f92ee1fc247f94ac6b1e5b12c1527662153a1"
+  },
+  "311": {
+    "certificate_id": "ABCRA-2017-311",
+    "file": "certificates/311.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/311/",
+    "doi": "10.18034/ra.v5i1.311",
+    "status": "published",
+    "sha256": "8d35cf5574b342ebadb20742d2e9fbd7030e59459f477a8810a39c5abb640c92"
+  },
+  "310": {
+    "certificate_id": "ABCRA-2017-310",
+    "file": "certificates/310.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/310/",
+    "doi": "10.18034/ra.v5i1.310",
+    "status": "published",
+    "sha256": "6c88141bbeb6287440874cd133b199dfd77a7eb068c02e1fa9780741084f3b50"
+  },
+  "309": {
+    "certificate_id": "ABCRA-2017-309",
+    "file": "certificates/309.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/309/",
+    "doi": "10.18034/ra.v5i1.309",
+    "status": "published",
+    "sha256": "23ec0c2c2f74bbc49e0bd899a56169f1741adb3b35d000980ce97a62028e5a1d"
+  },
+  "651": {
+    "certificate_id": "ABCRA-2016-651",
+    "file": "certificates/651.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/651/",
+    "doi": "10.18034/ra.v4i3.651",
+    "status": "published",
+    "sha256": "35465b5371c16c4fa3d81d5b0b451defb6167e7b10e3b1058fef264f3b5ec513"
+  },
+  "308": {
+    "certificate_id": "ABCRA-2016-308",
+    "file": "certificates/308.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/308/",
+    "doi": "10.18034/ra.v4i3.308",
+    "status": "published",
+    "sha256": "397bd63f0b5dbb2f48d05721988bb90ee6125910d00a25dc21f7f0d929809142"
+  },
+  "307": {
+    "certificate_id": "ABCRA-2016-307",
+    "file": "certificates/307.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/307/",
+    "doi": "10.18034/ra.v4i3.307",
+    "status": "published",
+    "sha256": "d4d8e11fd3e34cf1b213aadf1dcce1b585e27445bba447cac24ba388070f86e7"
+  },
+  "306": {
+    "certificate_id": "ABCRA-2016-306",
+    "file": "certificates/306.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/306/",
+    "doi": "10.18034/ra.v4i3.306",
+    "status": "published",
+    "sha256": "fda1dba615543e7a540e5a27200cf897080dc6fd0e6f1eb2c65746ae5bc71033"
+  },
+  "305": {
+    "certificate_id": "ABCRA-2016-305",
+    "file": "certificates/305.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/305/",
+    "doi": "10.18034/ra.v4i2.305",
+    "status": "published",
+    "sha256": "5ef31fa5d4aa4ce355f8690f7411cb46ce4355ff0a76dc7b0aa6df9c8bb8c07d"
+  },
+  "304": {
+    "certificate_id": "ABCRA-2016-304",
+    "file": "certificates/304.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/304/",
+    "doi": "10.18034/ra.v4i2.304",
+    "status": "published",
+    "sha256": "7283c1e238b0fa5f7990f1e97bab3c2e5632be6b856b2f651d78d1910e30b248"
+  },
+  "303": {
+    "certificate_id": "ABCRA-2016-303",
+    "file": "certificates/303.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/303/",
+    "doi": "10.18034/ra.v4i2.303",
+    "status": "published",
+    "sha256": "7a2509c2b5c5f2d9735bb3a1ac91efe05af24331092430bdf1cd767a3ede177e"
+  },
+  "302": {
+    "certificate_id": "ABCRA-2016-302",
+    "file": "certificates/302.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/302/",
+    "doi": "10.18034/ra.v4i1.302",
+    "status": "published",
+    "sha256": "0e6e4723b739c82270a3c55e65cfa30a985e944f5517809cce4dd2e50b1428f1"
+  },
+  "301": {
+    "certificate_id": "ABCRA-2016-301",
+    "file": "certificates/301.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/301/",
+    "doi": "10.18034/ra.v4i1.301",
+    "status": "published",
+    "sha256": "a61e6d90018c0ae844fbc156888fc5d4e343f60d1afb226118e5ccdde984633c"
+  },
+  "300": {
+    "certificate_id": "ABCRA-2016-300",
+    "file": "certificates/300.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/300/",
+    "doi": "10.18034/ra.v4i1.300",
+    "status": "published",
+    "sha256": "679f98b9e3f1ec5fb2a7221bf37f700cafbfeebdbb8ad945d942b83e75fb0baf"
+  },
+  "299": {
+    "certificate_id": "ABCRA-2015-299",
+    "file": "certificates/299.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/299/",
+    "doi": "10.18034/ra.v3i3.299",
+    "status": "published",
+    "sha256": "afdb1345a60149580ef6bd6862dd60ab53865af43a9a504deed22339039b30ea"
+  },
+  "298": {
+    "certificate_id": "ABCRA-2015-298",
+    "file": "certificates/298.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/298/",
+    "doi": "10.18034/ra.v3i3.298",
+    "status": "published",
+    "sha256": "26144e44056ad0709240dcf664bb1c5f09349f175f44a971f9bd79a871b56d6d"
+  },
+  "297": {
+    "certificate_id": "ABCRA-2015-297",
+    "file": "certificates/297.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/297/",
+    "doi": "10.18034/ra.v3i3.297",
+    "status": "published",
+    "sha256": "3743839141448753554eae9e4dae0630b2fa9b32ba3888d1e32db276ca9a409a"
+  },
+  "296": {
+    "certificate_id": "ABCRA-2015-296",
+    "file": "certificates/296.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/296/",
+    "doi": "10.18034/ra.v3i2.296",
+    "status": "published",
+    "sha256": "90d8b8c7cdca81ba4ba21cec6410cfba3b6dc27a4ad609aa6a2f66d73d0536ca"
+  },
+  "295": {
+    "certificate_id": "ABCRA-2015-295",
+    "file": "certificates/295.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/295/",
+    "doi": "10.18034/ra.v3i2.295",
+    "status": "published",
+    "sha256": "247dda76e73dee6bece0e6a77787ea9126919619056fc2f59e50a166aa7c5d9c"
+  },
+  "294": {
+    "certificate_id": "ABCRA-2015-294",
+    "file": "certificates/294.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/294/",
+    "doi": "10.18034/ra.v3i2.294",
+    "status": "published",
+    "sha256": "2744b6e7b1b0c1f3b4bef8b72686100a3cc88a968a9d58a7eac42f856bfa8226"
+  },
+  "293": {
+    "certificate_id": "ABCRA-2015-293",
+    "file": "certificates/293.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/293/",
+    "doi": "10.18034/ra.v3i1.293",
+    "status": "published",
+    "sha256": "0216dd9384751570824b2c5c0f2e5f8005472bd61149dbcac29aedfc55831ba9"
+  },
+  "292": {
+    "certificate_id": "ABCRA-2015-292",
+    "file": "certificates/292.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/292/",
+    "doi": "10.18034/ra.v3i1.292",
+    "status": "published",
+    "sha256": "b53c9cf55bba4806becb2c57d99a6f7f3300354d93193692e819a2121dd2c771"
+  },
+  "291": {
+    "certificate_id": "ABCRA-2015-291",
+    "file": "certificates/291.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/291/",
+    "doi": "10.18034/ra.v3i1.291",
+    "status": "published",
+    "sha256": "19b2717ee94d5e1f7cd484ea2f6e79745efd314e794c41c1b0c22694dbbdd97e"
+  },
+  "290": {
+    "certificate_id": "ABCRA-2014-290",
+    "file": "certificates/290.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/290/",
+    "doi": "10.18034/ra.v2i3.290",
+    "status": "published",
+    "sha256": "f9cc62200cbb444e57530346bc26a6583ebc9891195574092b82e2e54bc06a35"
+  },
+  "289": {
+    "certificate_id": "ABCRA-2014-289",
+    "file": "certificates/289.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/289/",
+    "doi": "10.18034/ra.v2i3.289",
+    "status": "published",
+    "sha256": "7761ba8fa78fd808413fd5888dc50d2ce1fb3260fdbb4456e518edaddfe5fe7d"
+  },
+  "288": {
+    "certificate_id": "ABCRA-2014-288",
+    "file": "certificates/288.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/288/",
+    "doi": "10.18034/ra.v2i3.288",
+    "status": "published",
+    "sha256": "71718441c6576e000f0c184e720fdd577fab3ae1cb975412fb6f35ec47400805"
+  },
+  "287": {
+    "certificate_id": "ABCRA-2014-287",
+    "file": "certificates/287.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/287/",
+    "doi": "10.18034/ra.v2i2.287",
+    "status": "published",
+    "sha256": "f71f06c557faa9ed8ccbd79f4ddb3b5e8b3aaa0736d5c65f8fd76642587f6c06"
+  },
+  "286": {
+    "certificate_id": "ABCRA-2014-286",
+    "file": "certificates/286.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/286/",
+    "doi": "10.18034/ra.v2i2.286",
+    "status": "published",
+    "sha256": "0b5d8da66f55173706b5ca9529a31b071c7b922f31c99331f1231084995d478b"
+  },
+  "285": {
+    "certificate_id": "ABCRA-2014-285",
+    "file": "certificates/285.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/285/",
+    "doi": "10.18034/ra.v2i2.285",
+    "status": "published",
+    "sha256": "7d66687730940ecf72d768fd9623c6cfc0bae99585ec0e1adc6a42db9bae949a"
+  },
+  "284": {
+    "certificate_id": "ABCRA-2014-284",
+    "file": "certificates/284.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/284/",
+    "doi": "10.18034/ra.v2i1.284",
+    "status": "published",
+    "sha256": "1b484db62a85f7fcf5875f4c187136363a77067ecabe2c5081038969ff96c2b0"
+  },
+  "283": {
+    "certificate_id": "ABCRA-2014-283",
+    "file": "certificates/283.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/283/",
+    "doi": "10.18034/ra.v2i1.283",
+    "status": "published",
+    "sha256": "1e500dc484c26f2c3b907eb76ae62d8d059edd32efa4d359718514acc031ed06"
+  },
+  "282": {
+    "certificate_id": "ABCRA-2014-282",
+    "file": "certificates/282.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/282/",
+    "doi": "10.18034/ra.v2i1.282",
+    "status": "published",
+    "sha256": "c38e832e2984b78e18d57fec2ff840726372ef1272f8261d2635f37f0d8d3fe4"
+  },
+  "281": {
+    "certificate_id": "ABCRA-2013-281",
+    "file": "certificates/281.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/281/",
+    "doi": "10.18034/ra.v1i3.281",
+    "status": "published",
+    "sha256": "a418334db06e1d86b650086279a04f5dd884618015c1f7d35a2add7b098e4e28"
+  },
+  "280": {
+    "certificate_id": "ABCRA-2013-280",
+    "file": "certificates/280.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/280/",
+    "doi": "10.18034/ra.v1i3.280",
+    "status": "published",
+    "sha256": "8aea6d381b04fdfd6f7aeefdb20898c908bd140359b827edf9eb2371b1c8a344"
+  },
+  "279": {
+    "certificate_id": "ABCRA-2013-279",
+    "file": "certificates/279.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/279/",
+    "doi": "10.18034/ra.v1i3.279",
+    "status": "published",
+    "sha256": "53ed12f13c8d30c6bbc1506a72d4aa85eedf1a0587bf1b2da236947ae45b4163"
+  },
+  "278": {
+    "certificate_id": "ABCRA-2013-278",
+    "file": "certificates/278.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/278/",
+    "doi": "10.18034/ra.v1i2.278",
+    "status": "published",
+    "sha256": "629453253c33fc654261664e3f1e9c4f10f0d5f46349406e8a291000898d5d69"
+  },
+  "277": {
+    "certificate_id": "ABCRA-2013-277",
+    "file": "certificates/277.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/277/",
+    "doi": "10.18034/ra.v1i2.277",
+    "status": "published",
+    "sha256": "45bcf1aeba38acf3bab91c3c55988f8c360897d6b7793f9da4474167c2f9a614"
+  },
+  "276": {
+    "certificate_id": "ABCRA-2013-276",
+    "file": "certificates/276.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/276/",
+    "doi": "10.18034/ra.v1i2.276",
+    "status": "published",
+    "sha256": "c84ee38ac09f002f8983f94c625d53b1203250d09ed1c6326a7e7d15d51c51df"
+  },
+  "245": {
+    "certificate_id": "ABCRA-2013-245",
+    "file": "certificates/245.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/245/",
+    "doi": "10.18034/ra.v1i1.245",
+    "status": "published",
+    "sha256": "ebd10692a940e9d065f0d80d4dad3bc5598207aaa6c62ce0aa48a2b3e432fa39"
+  },
+  "244": {
+    "certificate_id": "ABCRA-2013-244",
+    "file": "certificates/244.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/244/",
+    "doi": "10.18034/ra.v1i1.244",
+    "status": "published",
+    "sha256": "300a02b44a930de50603e1b8828b2bb2c4bcefb3c012f3f8db5f316faa012d7a"
+  },
+  "243": {
+    "certificate_id": "ABCRA-2013-243",
+    "file": "certificates/243.pdf",
+    "verify_url": "https://abcresearchalert.com/article/view/243/",
+    "doi": "10.18034/ra.v1i1.243",
+    "status": "published",
+    "sha256": "5a77b5a338b63177d73c080c895587a8830111e936d8362ddc8528d4c6002008"
+  }
+}
