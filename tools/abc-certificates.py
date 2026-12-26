@@ -103,7 +103,7 @@ def generate(root,articles,imgs):
   txt(c,'AUTHORIZED EDITORIAL SIGNATURE' if not retracted else 'EDITORIAL RECORD',x,112,8,'ABCSansBold',MUTED)
   if not retracted:
    c.saveState();clip=c.beginPath();clip.rect(x,62,200,46);c.clipPath(clip,stroke=0,fill=0)
-   c.drawImage(signature,x-84,16,374,131,mask=[235,255,235,255,235,255]);c.restoreState()
+   c.drawImage(signature,x-95,27,320,112,mask=[235,255,235,255,235,255]);c.restoreState()
    c.setStrokeColor(GOLD);c.line(x,61,x+198,61)
    txt(c,'Ruhul Amin',x,47,11,'ABCSansBold',INK);txt(c,'Managing Editor',x,34,9,'ABCSans',MUTED)
   else:
