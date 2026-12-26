@@ -38,7 +38,7 @@ def asset(name,src):
   return 'assets/journal/'+p.name
  except Exception as e:
   print('Asset unavailable',name,str(e),flush=True);return None
-source=fetch(BASE+'about/editorialTeam') or (Path('tools/abc-editor-source.html').read_bytes() if Path('tools/abc-editor-source.html').exists() else b'')
+source=Path('tools/abc-editor-source.html').read_bytes() if Path('tools/abc-editor-source.html').exists() else fetch(BASE+'about/editorialTeam')
 editor_doc=html.fromstring(source) if source else None
 if editor_doc is None:raise RuntimeError('Could not recover editorial and discovery source')
 orig=editor_doc.xpath('//div[contains(@class,"page_editorial_team")]')[0]
@@ -192,7 +192,7 @@ for p in ROOT.rglob('*.html'):
   m.text=None
   m.append(html.fragment_fromstring(contents))
  elif path=='editors/':
-  b=f'<h1>Editorial Team</h1><h2>Consulting Editors</h2><div class="editor-grid">'+''.join(portrait_card(i,e) for i,e in enumerate(editors[:-1]))+'</div><h2>Journal Administration</h2><div class="editor-grid">'+portrait_card(len(editors)-1,editors[-1])+'</div>'
+  b=f'<h1>Editorial Team</h1><h2>Consulting Editors</h2><div class="editor-grid">'+''.join(portrait_card(i,e) for i,e in enumerate(editors[:-1]))+'</div><h2>Managing Editor</h2><div class="editor-grid">'+portrait_card(len(editors)-1,editors[-1])+'</div>'
   for child in list(m):m.remove(child)
   m.text=None;m.append(html.fragment_fromstring('<div>'+b+'</div>'))
  elif path in [p for t,p in policies]:
