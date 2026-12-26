@@ -1,1 +1,3 @@
-User-agent: *\nAllow: /\nSitemap: https://abcresearchalert.com/sitemap.xml\n
+User-agent: *
+Allow: /
+Sitemap: https://abcresearchalert.com/sitemap.xml
