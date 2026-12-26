@@ -248,6 +248,7 @@ registered_articles={str(a['id']):a for a in articles if a.get('doi','').lower()
 doi_icon_count=0
 apa_styled_count=0
 archive_box_count=0
+license_panel_count=copyright_notice_count=duplicate_license_links_removed=missing_license_links_added=0
 if 'doi-logo' not in imgs or 'archive-journal-logo' not in imgs:raise RuntimeError('Required DOI or archive logo missing')
 from runpy import run_path
 certificate_manifest=run_path('tools/abc-certificates.py')['generate'](ROOT,articles,imgs)
@@ -355,6 +356,37 @@ for p in ROOT.rglob('*.html'):
 
 
   item=article_by_id[aid]
+
+  # Keep source copyright data intact; replace repetitive OJS policy boilerplate
+  # with the verified, article-specific CC BY-NC 4.0 notice and a single deed link.
+  license_text=item.get('license','').strip()
+  license_url='https://creativecommons.org/licenses/by-nc/4.0/'
+  if not re.search(r'CC BY-NC 4\.0|Attribution-NonCommercial 4\.0 International License',license_text,re.I):
+   raise RuntimeError('License needs editorial verification for article '+aid)
+  panels=[n for n in m.xpath('.//aside/div[contains(concat(" ",normalize-space(@class)," ")," panel ")]') if any(' '.join(hx.itertext()).strip()=='Copyright & license' for hx in n.xpath('./h3'))]
+  if len(panels)!=1:raise RuntimeError('Copyright panel missing '+aid)
+  license_panel=panels[0]
+  for element in list(license_panel):license_panel.remove(element)
+  license_panel.text=None
+  etree.SubElement(license_panel,'h3').text='Copyright & license'
+  match=re.search(r'Copyright \(c\)\s*(.*?)\s+This work is licensed',license_text,re.I)
+  if match:
+   etree.SubElement(license_panel,'p',attrib={'class':'copyright-notice'}).text='Copyright © '+match.group(1)
+   copyright_notice_count+=1
+  etree.SubElement(license_panel,'p').text='Authors retain copyright.'
+  p_license=etree.SubElement(license_panel,'p')
+  etree.SubElement(p_license,'strong').text='CC BY-NC 4.0'
+  etree.SubElement(p_license,'span').text=' · Creative Commons Attribution-NonCommercial 4.0 International'
+  etree.SubElement(license_panel,'p').text='Open access. Noncommercial sharing and reuse are permitted subject to attribution and the license terms.'
+  p_link=etree.SubElement(license_panel,'p')
+  etree.SubElement(p_link,'a',href=license_url,target='_blank',rel='license noopener noreferrer',attrib={'class':'license-details'}).text='License details ↗'
+  p_policy=etree.SubElement(license_panel,'p')
+  etree.SubElement(p_policy,'a',href=r+'copyright/',attrib={'class':'copyright-policy-link'}).text='Journal copyright policy'
+  for node in head.xpath('./link[contains(concat(" ",normalize-space(@rel)," ")," license ")]'):node.drop_tree()
+  etree.SubElement(head,'link',rel='license',href=license_url)
+  license_panel_count+=1
+  duplicate_license_links_removed+=max(0,len(item.get('license_urls',[]))-len(set(item.get('license_urls',[]))))
+  if not item.get('license_urls'):missing_license_links_added+=1
   cert=certificate_manifest[aid]
   full=[n for n in m.xpath('.//aside/div[@class="panel"]') if any(' '.join(hx.itertext()).strip()=='Full text' for hx in n.xpath('./h3'))]
   if len(full)!=1:raise RuntimeError('Certificate panel missing '+aid)
@@ -466,7 +498,7 @@ short_links_updated=short_urls['build'](ROOT,articles,article_routes)
 if apa_styled_count!=len(articles):raise RuntimeError(f'APA citation coverage: {apa_styled_count}/{len(articles)}')
 if doi_icon_count!=len(registered_articles):raise RuntimeError(f'DOI icon coverage: {doi_icon_count}/{len(registered_articles)}')
 if archive_box_count!=len({int(i['year']) for i in issues}):raise RuntimeError('Archive box coverage mismatch')
-report={'canonical_short_article_urls':len(article_routes),'legacy_article_redirects':len(article_routes),'short_article_links_updated':short_links_updated,'pdf_links_with_certificate':certificate_pdf_link_count,'certificate_companion_links':certificate_companion_count,'certificate_count':len(certificate_manifest),'apa_styled_articles':apa_styled_count,'doi_icon_articles':doi_icon_count,'archive_logo_volume_boxes':archive_box_count,'date':stamp,'articles':len(articles),'latest':len(latest),'most_viewed':len(viewed),'most_cited':len(cited),'download_coverage':sum(v is not None for v in download.values()),'citation_coverage':sum(a.get('doi','').lower() in citations for a in articles),'editorial_members':len(editors),'editor_photos_recovered':sum('editor-'+str(i+1) in imgs for i in range(len(editors))),'missing_editor_photos':[e[0] for i,e in enumerate(editors) if 'editor-'+str(i+1) not in imgs],'discovery_logos':sum(k in imgs for _,k,_,_ in discovery),'favicon':(ROOT/'favicon.ico').exists(),'submit_image':'submit-original' in imgs,'video_thumbnail':'video-preview' in imgs,'pages':len(list(ROOT.rglob('*.html')))}
+report={'license_panels':license_panel_count,'explicit_copyright_notices':copyright_notice_count,'duplicate_license_links_removed':duplicate_license_links_removed,'missing_license_links_added':missing_license_links_added,'canonical_short_article_urls':len(article_routes),'legacy_article_redirects':len(article_routes),'short_article_links_updated':short_links_updated,'pdf_links_with_certificate':certificate_pdf_link_count,'certificate_companion_links':certificate_companion_count,'certificate_count':len(certificate_manifest),'apa_styled_articles':apa_styled_count,'doi_icon_articles':doi_icon_count,'archive_logo_volume_boxes':archive_box_count,'date':stamp,'articles':len(articles),'latest':len(latest),'most_viewed':len(viewed),'most_cited':len(cited),'download_coverage':sum(v is not None for v in download.values()),'citation_coverage':sum(a.get('doi','').lower() in citations for a in articles),'editorial_members':len(editors),'editor_photos_recovered':sum('editor-'+str(i+1) in imgs for i in range(len(editors))),'missing_editor_photos':[e[0] for i,e in enumerate(editors) if 'editor-'+str(i+1) not in imgs],'discovery_logos':sum(k in imgs for _,k,_,_ in discovery),'favicon':(ROOT/'favicon.ico').exists(),'submit_image':'submit-original' in imgs,'video_thumbnail':'video-preview' in imgs,'pages':len(list(ROOT.rglob('*.html')))}
 
 metadata_report={'pdf_files_checked':sum(len(v) for v in counts.values()),'articles_with_pdf':len(counts),'article_local_pagination_count':len(pagination_changes),'pagination_corrections':pagination_changes,'reference_cleanup_articles':len(reference_changes),'reference_cleanup_totals':{k:sum(v.get(k,0) for v in reference_changes.values()) for k in ['end_markers_removed','empty_entries_removed','running_headers_removed','repeated_author_names_expanded','split_references_repaired','control_characters_removed']},'reference_cleanup':reference_changes,'existing_numeric_page_span_discrepancies':span_discrepancies,'remaining_exact_duplicate_references':duplicate_refs,'missing_pdf_articles':[a['id'] for a in articles if not a['pdfs']],'source_pdf_changed':False}
 (DATA/'metadata-audit.json').write_text(json.dumps(metadata_report,ensure_ascii=False,indent=2),encoding='utf-8')

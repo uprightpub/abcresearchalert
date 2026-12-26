@@ -48,6 +48,11 @@ jobs:
             doc=html.parse(str(root/x['short_path']/'index.html'))
             assert cert[aid]['verify_url']==x['article_url']
             assert len(doc.xpath('//a[normalize-space(.)="View Certificate"]'))==1
+            assert len(doc.xpath('//a[@class="license-details"]'))==1
+            assert doc.xpath('//link[@rel="license"]/@href')==['https://creativecommons.org/licenses/by-nc/4.0/']
+            assert len(doc.xpath('//a[@class="copyright-policy-link"]'))==1
+            expected_notice='Copyright (c)' in x.get('license','')
+            assert bool(doc.xpath('//p[@class="copyright-notice"]'))==expected_notice
             artifact=root/cert[aid]['file']
             assert artifact.read_bytes().startswith(b'%PDF-')
             assert sha256(artifact.read_bytes()).hexdigest()==cert[aid]['sha256']
