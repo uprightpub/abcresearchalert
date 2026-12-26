@@ -269,4 +269,4 @@ from lxml import html
 home_doc=html.parse(str(ROOT/'index.html'))
 if any('current issue' in t.lower() for t in home_doc.xpath('//main//text()|//main//img/@alt')):raise RuntimeError('Current issue label still visible')
 # Keep a sitemap reference available on the target custom domain.
-(ROOT/'robots.txt').write_text('User-agent: *\\nAllow: /\\nSitemap: https://abcresearchalert.com/sitemap.xml\\n',encoding='utf-8')
+(ROOT/'robots.txt').write_text(chr(10).join(['User-agent: *','Allow: /','Sitemap: https://abcresearchalert.com/sitemap.xml','']),encoding='utf-8')
