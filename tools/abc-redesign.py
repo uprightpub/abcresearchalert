@@ -164,6 +164,7 @@ def wrap_page(body,section,r='../'):
  return f'<div class="info-layout"><aside class="info-nav"><h3>About the journal</h3>{links}</aside><div class="info-content">{body}</div></div>'
 registered_articles={str(a['id']):a for a in articles if a.get('doi','').lower() in citations}
 doi_icon_count=0
+apa_styled_count=0
 archive_box_count=0
 if 'doi-logo' not in imgs or 'archive-journal-logo' not in imgs:raise RuntimeError('Required DOI or archive logo missing')
 def write_doc(p,d):p.write_text('<!doctype html>\n'+html.tostring(d,encoding='unicode',method='html'),encoding='utf-8')
@@ -247,6 +248,24 @@ for p in ROOT.rglob('*.html'):
      para.text=t[:j]
      a_link=etree.SubElement(para,'a',href=url,target='_blank',rel='noopener noreferrer')
      a_link.text=t[j:j+len(url)];a_link.tail=t[j+len(url):]
+
+  # APA 7: italicize journal title and volume only, retaining the original
+  # citation wording, issue number, pages and previously linked DOI.
+  for panel in m.xpath('.//article//div[contains(concat(" ",normalize-space(@class)," ")," panel ")]'):
+   if not any(' '.join(x.itertext()).strip().lower()=='how to cite' for x in panel.xpath('./h2')):continue
+   for para in panel.xpath('./p'):
+    if para.xpath('./em[@class="apa-journal-volume"]'):
+     apa_styled_count+=1;continue
+    t=para.text or ''
+    matches=list(re.finditer(r'ABC Research Alert,\s*\d+',t))
+    if not matches:raise RuntimeError('APA journal/volume not found for '+aid)
+    found=matches[-1]
+    para.text=t[:found.start()]
+    emphasis=etree.Element('em',attrib={'class':'apa-journal-volume'})
+    emphasis.text=found.group(0)
+    emphasis.tail=t[found.end():]
+    para.insert(0,emphasis)
+    apa_styled_count+=1
  elif path=='editors/':
   b=f'<h1>Editorial Team</h1><h2>Consulting Editors</h2><div class="editor-grid">'+''.join(portrait_card(i,e) for i,e in enumerate(editors[:-1]))+'</div><h2>Managing Editor</h2><div class="editor-grid">'+portrait_card(len(editors)-1,editors[-1])+'</div>'
   for child in list(m):m.remove(child)
@@ -258,9 +277,10 @@ for p in ROOT.rglob('*.html'):
    for child in list(m):m.remove(child)
    m.text=None;m.append(html.fragment_fromstring(wrap_page(old,path,r)))
  write_doc(p,d)
+if apa_styled_count!=len(articles):raise RuntimeError(f'APA citation coverage: {apa_styled_count}/{len(articles)}')
 if doi_icon_count!=len(registered_articles):raise RuntimeError(f'DOI icon coverage: {doi_icon_count}/{len(registered_articles)}')
 if archive_box_count!=len({int(i['year']) for i in issues}):raise RuntimeError('Archive box coverage mismatch')
-report={'doi_icon_articles':doi_icon_count,'archive_logo_volume_boxes':archive_box_count,'date':stamp,'articles':len(articles),'latest':len(latest),'most_viewed':len(viewed),'most_cited':len(cited),'download_coverage':sum(v is not None for v in download.values()),'citation_coverage':sum(a.get('doi','').lower() in citations for a in articles),'editorial_members':len(editors),'editor_photos_recovered':sum('editor-'+str(i+1) in imgs for i in range(len(editors))),'missing_editor_photos':[e[0] for i,e in enumerate(editors) if 'editor-'+str(i+1) not in imgs],'discovery_logos':sum(k in imgs for _,k,_,_ in discovery),'favicon':(ROOT/'favicon.ico').exists(),'submit_image':'submit-original' in imgs,'video_thumbnail':'video-preview' in imgs,'pages':len(list(ROOT.rglob('*.html')))}
+report={'apa_styled_articles':apa_styled_count,'doi_icon_articles':doi_icon_count,'archive_logo_volume_boxes':archive_box_count,'date':stamp,'articles':len(articles),'latest':len(latest),'most_viewed':len(viewed),'most_cited':len(cited),'download_coverage':sum(v is not None for v in download.values()),'citation_coverage':sum(a.get('doi','').lower() in citations for a in articles),'editorial_members':len(editors),'editor_photos_recovered':sum('editor-'+str(i+1) in imgs for i in range(len(editors))),'missing_editor_photos':[e[0] for i,e in enumerate(editors) if 'editor-'+str(i+1) not in imgs],'discovery_logos':sum(k in imgs for _,k,_,_ in discovery),'favicon':(ROOT/'favicon.ico').exists(),'submit_image':'submit-original' in imgs,'video_thumbnail':'video-preview' in imgs,'pages':len(list(ROOT.rglob('*.html')))}
 (DATA/'redesign-report.json').write_text(json.dumps(report,indent=2))
 print(json.dumps(report,indent=2),flush=True)
 
