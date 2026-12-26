@@ -5,7 +5,7 @@
     "verify_url": "https://abcresearchalert.com/2025/1/",
     "doi": "10.18034/ra.v13i1.677",
     "status": "published",
-    "sha256": "c983e90c7a308301f29aabbc4254619c28b3aa704db2aedecf0b2fa8771fa0b0"
+    "sha256": "2e356b31bdd50a3d3f2cee77cbfc694c0e9393c2a4550ca48e453bb2a84a5386"
   },
   "669": {
     "certificate_id": "ABCRA-2024-669",
@@ -13,7 +13,7 @@
     "verify_url": "https://abcresearchalert.com/2024/4/",
     "doi": "10.18034/ra.v12i2.669",
     "status": "published",
-    "sha256": "6e0617c9de68440e4e23424784f56180b335315241884be2b52909fbc348fcae"
+    "sha256": "c7aed5b0f97bba3800a577b0b8f88872f2f219ac498d15de9229d1108912ad80"
   },
   "676": {
     "certificate_id": "ABCRA-2024-676",
@@ -21,7 +21,7 @@
     "verify_url": "https://abcresearchalert.com/2024/3/",
     "doi": "10.18034/ra.v12i1.676",
     "status": "published",
-    "sha256": "1903d89cb2f4bc9ceff632ee09734d19140ed9cf425a18c6ebd0d339a29b2220"
+    "sha256": "f9d01b040c56b335da27ef8c2331859bebfe8e7280ed56b556b2046138435d2e"
   },
   "673": {
     "certificate_id": "ABCRA-2024-673",
@@ -29,7 +29,7 @@
     "verify_url": "https://abcresearchalert.com/2024/2/",
     "doi": "10.18034/ra.v12i1.673",
     "status": "published",
-    "sha256": "e335849d1d7ad88f8bb5053d4ea6cbaba9513378dd25e68058ad8e5de4dee439"
+    "sha256": "aa3ac5e3c00d49fb097c79ebe46ca4e02218ebc541b5e0301ae732c1ce94e224"
   },
   "668": {
     "certificate_id": "ABCRA-2024-668",
@@ -37,7 +37,7 @@
     "verify_url": "https://abcresearchalert.com/2024/1/",
     "doi": "10.18034/ra.v12i1.668",
     "status": "published",
-    "sha256": "4c40eaea5f30df296bbded776b6d2480f389c49249d9e928eb9e5374ec3d233f"
+    "sha256": "d6e5e0b53c5de7dc9bcc2aa4e57940a33d94b8f0c24d6638c525bbd48861e1ad"
   },
   "667": {
     "certificate_id": "ABCRA-2023-667",
@@ -45,7 +45,7 @@
     "verify_url": "https://abcresearchalert.com/2023/8/",
     "doi": "10.18034/ra.v11i3.667",
     "status": "published",
-    "sha256": "d47ef30c3a23600bf9665e5e010740c156a2f566675adbf0018bdcbe13d80813"
+    "sha256": "b6273182a60fd7e557bba2068561ac3a07be6994d245788f0cbaa861e7a319ad"
   },
   "664": {
     "certificate_id": "ABCRA-2023-664",
@@ -53,7 +53,7 @@
     "verify_url": "https://abcresearchalert.com/2023/7/",
     "doi": "10.18034/ra.v11i3.664",
     "status": "published",
-    "sha256": "3e76f4c5bb98062cba079cfbfe4218f8a416f88cd49897f7f704b6379cd4ce5f"
+    "sha256": "4abf61ea98d13cab7ee684ec7dc58beaa068307b891fad1958d6333a9b07c496"
   },
   "658": {
     "certificate_id": "ABCRA-2023-658",
@@ -61,7 +61,7 @@
     "verify_url": "https://abcresearchalert.com/2023/6/",
     "doi": "10.18034/ra.v11i2.658",
     "status": "published",
-    "sha256": "531eefad2622f21a6cb5e2d033953b8099078cd6b9cfb944f0ace10b5098020e"
+    "sha256": "41191d2034838a3e33813e2bcb04607dcfb7d9ff36004c9016c4b851b3b77639"
   },
   "657": {
     "certificate_id": "ABCRA-2023-657",
@@ -69,7 +69,7 @@
     "verify_url": "https://abcresearchalert.com/2023/5/",
     "doi": "10.18034/ra.v11i2.657",
     "status": "published",
-    "sha256": "a990aad9dca4998b1411e2783b588a106807f72cb57614542d4380386855c02e"
+    "sha256": "91cff1a518c9ce2cce175c6d95f8a4b1e2e6c5d30c63a59346e793c573a1fb6b"
   },
   "656": {
     "certificate_id": "ABCRA-2023-656",
@@ -77,7 +77,7 @@
     "verify_url": "https://abcresearchalert.com/2023/4/",
     "doi": "10.18034/ra.v11i2.656",
     "status": "published",
-    "sha256": "e438e47a60492c17207d2a0f9d398ea272c2bdca5341f9410aa300f8c1d2b115"
+    "sha256": "97bdd8e947677930ed181dd8442e520d90de9681047891bbb99c20840272bc23"
   },
   "652": {
     "certificate_id": "ABCRA-2023-652",
@@ -85,7 +85,7 @@
     "verify_url": "https://abcresearchalert.com/2023/2/",
     "doi": "10.18034/ra.v11i1.652",
     "status": "published",
-    "sha256": "177f466b6c5c1d26941685af75e6584ea9c92a85ba7fd96a01176ff0e2029534"
+    "sha256": "62d7581905ddc7028378dcdd9be3c5587061602a8b8669325f62833f2e6bf9b0"
   },
   "647": {
     "certificate_id": "ABCRA-2023-647",
@@ -93,7 +93,7 @@
     "verify_url": "https://abcresearchalert.com/2023/1/",
     "doi": "10.18034/ra.v11i1.647",
     "status": "published",
-    "sha256": "f97656eb104627b3be629083f5bce10d4041e9282745b3d6067a839d6f600bcb"
+    "sha256": "933a30eb9f3611ec2da6825ffe121366b8ff95a478139b06383fd67cde88d2b8"
   },
   "646": {
     "certificate_id": "ABCRA-2023-646",
@@ -101,7 +101,7 @@
     "verify_url": "https://abcresearchalert.com/2023/3/",
     "doi": "10.18034/ra.v11i1.646",
     "status": "published",
-    "sha256": "9932406c6e52dad8a471b47e1f74d347dd04900b92649f262529d18c5d062bb9"
+    "sha256": "ab972759e7a34f1ffcd4cad4ab59c21edef1bb35b501f0de4f8be7563b6da159"
   },
   "653": {
     "certificate_id": "ABCRA-2022-653",
@@ -109,7 +109,7 @@
     "verify_url": "https://abcresearchalert.com/2022/12/",
     "doi": "10.18034/ra.v10i3.653",
     "status": "published",
-    "sha256": "a9aeb54e0dcdecc0054bfb8ce7e7cc4135db3522ef8f80896e33653dbdfea575"
+    "sha256": "115391367b95ba7ded08650a69098f6a6aa208b6b42a0281b80f645ca3c6d5b6"
   },
   "644": {
     "certificate_id": "ABCRA-2022-644",
@@ -117,7 +117,7 @@
     "verify_url": "https://abcresearchalert.com/2022/19/",
     "doi": "10.18034/ra.v10i3.644",
     "status": "published",
-    "sha256": "3bd83b7e1212d665b5733a2c011f95034deaf64568d43e58db7648fb35ea517b"
+    "sha256": "16eb6d898e4b6c42cc5b3fc4838309d8a37b566200571d322a842698471ab6b6"
   },
   "643": {
     "certificate_id": "ABCRA-2022-643",
@@ -125,7 +125,7 @@
     "verify_url": "https://abcresearchalert.com/2022/18/",
     "doi": "10.18034/ra.v10i3.643",
     "status": "published",
-    "sha256": "cb07e02675598964df051e350da4b16b1d4b64ad4db573e387ebef2c3119abe0"
+    "sha256": "076c2f22aa8e6fcd6dc860616965f822bdca4a76fd4b7994ed1faa076947d3f9"
   },
   "640": {
     "certificate_id": "ABCRA-2022-640",
@@ -133,7 +133,7 @@
     "verify_url": "https://abcresearchalert.com/2022/17/",
     "doi": "10.18034/ra.v10i3.640",
     "status": "published",
-    "sha256": "0859d49f6ac65052f7cd2864cb4f9fe2d7a512ffa17b92ec3f470c57589d320c"
+    "sha256": "1d7fa962684bb61b1a9886bf143e4f594ca3743cc57d13d8ea64ca21932f8087"
   },
   "639": {
     "certificate_id": "ABCRA-2022-639",
@@ -141,7 +141,7 @@
     "verify_url": "https://abcresearchalert.com/2022/16/",
     "doi": "10.18034/ra.v10i3.639",
     "status": "published",
-    "sha256": "6418b267f93015733518239797679e15443ec87e14e87e889e14dde236933a3b"
+    "sha256": "99968ba1ae17083c0a0b04e22bf9c9691412d019e5639ab227fa3ee99c91b097"
   },
   "638": {
     "certificate_id": "ABCRA-2022-638",
@@ -149,7 +149,7 @@
     "verify_url": "https://abcresearchalert.com/2022/15/",
     "doi": "10.18034/ra.v10i3.638",
     "status": "published",
-    "sha256": "fed97c4520ec0071eed6798cbc93002498614ddbc15c1e65026216eee748aefc"
+    "sha256": "069892f286f5697c4a557ffc3e2a64f0b920f1b1d52ebf1d2da275007a827e30"
   },
   "631": {
     "certificate_id": "ABCRA-2022-631",
@@ -157,7 +157,7 @@
     "verify_url": "https://abcresearchalert.com/2022/14/",
     "doi": "10.18034/ra.v10i3.631",
     "status": "published",
-    "sha256": "857012d60487250b0b3a7643aa4aa18a06b0795b2d2ec766562adb44decc32cb"
+    "sha256": "d323025843d3cede7f8a930a0ddee064c9ca522406b47cfc7bffb0a6a3846a58"
   },
   "630": {
     "certificate_id": "ABCRA-2022-630",
@@ -173,7 +173,7 @@
     "verify_url": "https://abcresearchalert.com/2022/11/",
     "doi": "10.18034/ra.v10i3.629",
     "status": "published",
-    "sha256": "7d594e6751616452a4bdcf12cc6287fff4de1bbb84aa7a29563d00b59f108cab"
+    "sha256": "7965058a25502fd1778258606ecf18b18fc64c094ec0887c421aefa3bd54d50d"
   },
   "626": {
     "certificate_id": "ABCRA-2022-626",
@@ -181,7 +181,7 @@
     "verify_url": "https://abcresearchalert.com/2022/10/",
     "doi": "10.18034/ra.v10i3.626",
     "status": "published",
-    "sha256": "3660eef46e701a12a82f98cd5238e05f1c2775bdb138c8697cbae85bb079f247"
+    "sha256": "7e9af330d03aba17952122faa5d1aa23a5f95fd8d025d51051848437abf1eb46"
   },
   "618": {
     "certificate_id": "ABCRA-2022-618",
@@ -189,7 +189,7 @@
     "verify_url": "https://abcresearchalert.com/2022/9/",
     "doi": "10.18034/ra.v10i2.618",
     "status": "published",
-    "sha256": "a881743a582298666be5ece5ce6f68e9da0bbaa4362b399e512be416a4e0e30b"
+    "sha256": "3f9e6be85d8badd1f72eb61f4c301813ab5f425a983102ae6de9f74e1c79cd7c"
   },
   "613": {
     "certificate_id": "ABCRA-2022-613",
@@ -197,7 +197,7 @@
     "verify_url": "https://abcresearchalert.com/2022/8/",
     "doi": "10.18034/ra.v10i2.613",
     "status": "published",
-    "sha256": "e88f888d8d30f9236b4db283e97899e6e17d51d3505e86f9eed5fb1871536345"
+    "sha256": "793c2bdac33c3409b1df02e478f42f13cd88a1135216e48cf53cfa491f034da3"
   },
   "612": {
     "certificate_id": "ABCRA-2022-612",
@@ -205,7 +205,7 @@
     "verify_url": "https://abcresearchalert.com/2022/7/",
     "doi": "10.18034/ra.v10i2.612",
     "status": "published",
-    "sha256": "1f72cf4c2d647027274601764ef15f2e0dbce73428f1e986b8bc2eb3c2e7431f"
+    "sha256": "1bf065cbfe1e987fcde8606525c553a39d794218d1bfd5bcd6a1cc546e0689ee"
   },
   "611": {
     "certificate_id": "ABCRA-2022-611",
@@ -213,7 +213,7 @@
     "verify_url": "https://abcresearchalert.com/2022/6/",
     "doi": "10.18034/ra.v10i2.611",
     "status": "published",
-    "sha256": "62b11d59dd4b1d90d4a084af4e0f1e0cfb450bd74146e1eb98fcd92fb0225753"
+    "sha256": "e78b79eddfbf0bf3d56a813770f0acebbef2348f56b105adab70f4dd61550eca"
   },
   "610": {
     "certificate_id": "ABCRA-2022-610",
@@ -221,7 +221,7 @@
     "verify_url": "https://abcresearchalert.com/2022/5/",
     "doi": "10.18034/ra.v10i2.610",
     "status": "published",
-    "sha256": "0d55575c955fc92088eecd548fcd932df4084b9e25678bb60f312927cbf93388"
+    "sha256": "b9bd8ccac6a1acb13b6c4ca45a57660c6eaa27fe4502f580e5838a7452996a90"
   },
   "608": {
     "certificate_id": "ABCRA-2022-608",
@@ -229,7 +229,7 @@
     "verify_url": "https://abcresearchalert.com/2022/4/",
     "doi": "10.18034/ra.v10i2.608",
     "status": "published",
-    "sha256": "4308d999e03e57463aba5a3b54d00fc4a5cc889620878eaa186523ec8c3fe6c2"
+    "sha256": "5d9fd8438b61e918b94c536c5cdebdd4c31148e2ce6f636e8e1278d96428caa0"
   },
   "604": {
     "certificate_id": "ABCRA-2022-604",
@@ -237,7 +237,7 @@
     "verify_url": "https://abcresearchalert.com/2022/3/",
     "doi": "10.18034/ra.v10i1.604",
     "status": "published",
-    "sha256": "acb194b4bc8ad50627ae683f1f4e111ff10911378af1045d9d5f2fa00f4b8030"
+    "sha256": "2b3399102eca11f18b3222c44e44f153f0ccb03f7ab90badd5a6186f6cab5ebd"
   },
   "600": {
     "certificate_id": "ABCRA-2022-600",
@@ -245,7 +245,7 @@
     "verify_url": "https://abcresearchalert.com/2022/2/",
     "doi": "10.18034/ra.v10i1.600",
     "status": "published",
-    "sha256": "1add108c07e748160ff3f54d9d9c14f9a6307ef6e2af78216a150bb85756aa07"
+    "sha256": "98b090d1f8a54caf32b5180287ba92fcd5d05b0d08bd03860cb9c176d50cd0d5"
   },
   "588": {
     "certificate_id": "ABCRA-2022-588",
@@ -253,7 +253,7 @@
     "verify_url": "https://abcresearchalert.com/2022/1/",
     "doi": "10.18034/ra.v10i1.588",
     "status": "published",
-    "sha256": "ebb0804d5e56994aaf534ca0aabb569ae5abaf1451ed10eba5a522bf015d9c8f"
+    "sha256": "23caf8a25d7dd716d1b13bbd1b3cf753e99d1c6882a10ea52e646fd90079c708"
   },
   "584": {
     "certificate_id": "ABCRA-2021-584",
@@ -261,7 +261,7 @@
     "verify_url": "https://abcresearchalert.com/2021/11/",
     "doi": "10.18034/ra.v9i3.584",
     "status": "published",
-    "sha256": "83ad670901a9e46a0148de27c5b505941cefeae8cf059750c5e93df67ada27dd"
+    "sha256": "c4d793121217ef22518f7f95a3d66b5f7e28c6db15d7d44e3936e9139f77ec86"
   },
   "581": {
     "certificate_id": "ABCRA-2021-581",
@@ -269,7 +269,7 @@
     "verify_url": "https://abcresearchalert.com/2021/10/",
     "doi": "10.18034/ra.v9i3.581",
     "status": "published",
-    "sha256": "bfc25df738dd9c766d72fec230f1ebe079a8511c99ef17548da985abfa23aff7"
+    "sha256": "d1630bc0684684f08123bd4c9ea6f51ec8df7d3dd4b3486afb5837bb1384637e"
   },
   "573": {
     "certificate_id": "ABCRA-2021-573",
@@ -277,7 +277,7 @@
     "verify_url": "https://abcresearchalert.com/2021/9/",
     "doi": "10.18034/ra.v9i2.573",
     "status": "published",
-    "sha256": "e692e4b1ec98406daacfc36621ea07e47721fdf38f7a8cc37cd03b8a6864da5d"
+    "sha256": "2ab11270be8e024b7547fa0e1690e5bccc87bfd03bff50e1bcfeae6cb5ba40c9"
   },
   "567": {
     "certificate_id": "ABCRA-2021-567",
@@ -285,7 +285,7 @@
     "verify_url": "https://abcresearchalert.com/2021/8/",
     "doi": "10.18034/ra.v9i2.567",
     "status": "published",
-    "sha256": "5563093a3186a586d751800ab82777ce584789dea4f1df1181b4a411afcf6015"
+    "sha256": "1df139fcdcc0c53488def74d27157f0cc8c8c2d174dd3f76309fdb5057001344"
   },
   "563": {
     "certificate_id": "ABCRA-2021-563",
@@ -293,7 +293,7 @@
     "verify_url": "https://abcresearchalert.com/2021/7/",
     "doi": "10.18034/ra.v9i2.563",
     "status": "published",
-    "sha256": "e441d9109dc3d2d6d8a3e50cdcbb9fe829dfeda023d3cb8a17a531340d554d9c"
+    "sha256": "f4b311c578dfed239d83b530f7be735c1f1b4f4755e30c12c2ca00b0fa8e2842"
   },
   "561": {
     "certificate_id": "ABCRA-2021-561",
@@ -301,7 +301,7 @@
     "verify_url": "https://abcresearchalert.com/2021/6/",
     "doi": "10.18034/ra.v9i2.561",
     "status": "published",
-    "sha256": "85af1dbb6eec501881662208f14728f7a259a2b3d8c21602116eae3dc7b4b15f"
+    "sha256": "c83b424f95ed95aedaa4a13f6d001a19a631211e9475cd05609cd92bea13e11e"
   },
   "557": {
     "certificate_id": "ABCRA-2021-557",
@@ -309,7 +309,7 @@
     "verify_url": "https://abcresearchalert.com/2021/5/",
     "doi": "10.18034/ra.v9i2.557",
     "status": "published",
-    "sha256": "739c76ccd604a7d1c4f387db039df5038dba069adc0a0ca9d0c63d55b0509401"
+    "sha256": "7c18c183e7d0636d712a247f66908249ae69f9af7bf9691e501ee11cf5b53e06"
   },
   "544": {
     "certificate_id": "ABCRA-2021-544",
@@ -317,7 +317,7 @@
     "verify_url": "https://abcresearchalert.com/2021/4/",
     "doi": "10.18034/ra.v9i2.544",
     "status": "published",
-    "sha256": "368008646785747f1fc9944552c66fe3e66cda2346401d5bcaaa985529003ed5"
+    "sha256": "7c5929ce729125b5ae921bc1c173dafabe3dc98e0c8dcd2fce0384cd81db4551"
   },
   "525": {
     "certificate_id": "ABCRA-2021-525",
@@ -325,7 +325,7 @@
     "verify_url": "https://abcresearchalert.com/2021/3/",
     "doi": "10.18034/ra.v9i1.525",
     "status": "published",
-    "sha256": "ee088ffec10f9be1aeea609b36b034c7a89ae5089371f53b96325d7eeef2cfc3"
+    "sha256": "e1e9e8030ab869bd73d92edae880d0b65b82b7495ce6690fb2bfd7a8bcf355ea"
   },
   "513": {
     "certificate_id": "ABCRA-2021-513",
@@ -333,7 +333,7 @@
     "verify_url": "https://abcresearchalert.com/2021/2/",
     "doi": "10.18034/ra.v9i1.513",
     "status": "published",
-    "sha256": "bf409e94b93f0ebbcfd434cf7bde36aad83672a84d81a2a776cef5ca2cf91d09"
+    "sha256": "6c280829044dfa0bc3cc9e8f395942aeafb6b5a99702b167b7dc1f6203903bb3"
   },
   "504": {
     "certificate_id": "ABCRA-2021-504",
@@ -341,7 +341,7 @@
     "verify_url": "https://abcresearchalert.com/2021/1/",
     "doi": "10.18034/ra.v9i1.504",
     "status": "published",
-    "sha256": "c2bce0d0605a8c2c0b0da33be7c3f67068d791687b18d58efa06a5f34c5ed7d1"
+    "sha256": "a4b4e65db98077ebb0e9f1f6a741be028677ae49c933fda71b7090df83975bdc"
   },
   "661": {
     "certificate_id": "ABCRA-2020-661",
@@ -349,7 +349,7 @@
     "verify_url": "https://abcresearchalert.com/2020/14/",
     "doi": "10.18034/ra.v8i3.661",
     "status": "published",
-    "sha256": "f9577e221eb192f024b3152cbc283fb96b7fa16d9846c366ae2ad249d2478f18"
+    "sha256": "22e840d8fc0385557b6754b0a6b74878303e992a36fd9ba7bebd61a8d0150664"
   },
   "497": {
     "certificate_id": "ABCRA-2020-497",
@@ -357,7 +357,7 @@
     "verify_url": "https://abcresearchalert.com/2020/13/",
     "doi": "10.18034/ra.v8i3.497",
     "status": "published",
-    "sha256": "ffaeec9a9e3ea41985f3f371b09c73b9d2384e805524c1dd80bc5fc173cf2c07"
+    "sha256": "b7adf3d590ee9f2a9ed44b1237a5934f053380d881963b261b01a3aebeb62fd1"
   },
   "496": {
     "certificate_id": "ABCRA-2020-496",
@@ -365,7 +365,7 @@
     "verify_url": "https://abcresearchalert.com/2020/12/",
     "doi": "10.18034/ra.v8i3.496",
     "status": "published",
-    "sha256": "e8ffd531b41497f391cf4747a15feea9cefea1e76f81a66dbf8b2aa360966649"
+    "sha256": "7b98d7afb4465869f70c6aae6546f74a000d3bd16185508cb15f555b346f7e3a"
   },
   "489": {
     "certificate_id": "ABCRA-2020-489",
@@ -373,7 +373,7 @@
     "verify_url": "https://abcresearchalert.com/2020/11/",
     "doi": "10.18034/ra.v8i3.489",
     "status": "published",
-    "sha256": "7c67d334fa83168bc899cff26cd96dd9afb98bad15a6dc4c121f6d31e3960700"
+    "sha256": "f7af562cb78a2a7e512a52871f74041ddf03592cf85ba82a6df65dc7ad31b93d"
   },
   "488": {
     "certificate_id": "ABCRA-2020-488",
@@ -381,7 +381,7 @@
     "verify_url": "https://abcresearchalert.com/2020/10/",
     "doi": "10.18034/ra.v8i3.488",
     "status": "published",
-    "sha256": "8a8965435457de9e215432d8d5fe191c046c7c79b545b5490232c91ff0cce417"
+    "sha256": "2efab9cac9260a59093e44d8c73c640aa4f98a106dcdf0e436cca2d37eaf3cda"
   },
   "485": {
     "certificate_id": "ABCRA-2020-485",
@@ -389,7 +389,7 @@
     "verify_url": "https://abcresearchalert.com/2020/9/",
     "doi": "10.18034/ra.v8i3.485",
     "status": "published",
-    "sha256": "e50282a0c9accf0b253c6ec86413e562a3a7f94e279938199650c31e04636f9d"
+    "sha256": "12bbc0042fc2ae1295e1a39d3931036f85207c5c8d1b6fcd654bfc054c21b8b3"
   },
   "482": {
     "certificate_id": "ABCRA-2020-482",
@@ -397,7 +397,7 @@
     "verify_url": "https://abcresearchalert.com/2020/8/",
     "doi": "10.18034/ra.v8i2.482",
     "status": "published",
-    "sha256": "2d5a758385a876d81da9f1efa5ac544e40211ada60e6b98dbd3053788a3db81a"
+    "sha256": "6f16e6692f6bfc0e87ae730dc9ea3ec26454d928208856af8880e375f20ac1d9"
   },
   "477": {
     "certificate_id": "ABCRA-2020-477",
@@ -405,7 +405,7 @@
     "verify_url": "https://abcresearchalert.com/2020/7/",
     "doi": "10.18034/ra.v8i2.477",
     "status": "published",
-    "sha256": "13ddff1f6a85c080c0dadc76f073133d370a77a5496d7e3a07725865dcd2c6f4"
+    "sha256": "2874b7758f6bf16fe7087b4a148e23d27a099d5d6d447013bf7e3fc94934e9e9"
   },
   "469": {
     "certificate_id": "ABCRA-2020-469",
@@ -413,7 +413,7 @@
     "verify_url": "https://abcresearchalert.com/2020/6/",
     "doi": "10.18034/ra.v8i2.469",
     "status": "published",
-    "sha256": "79f20ca88f67beb520a49245f2f87989c1d6337bc520e95654f692f2b191511c"
+    "sha256": "737d936fbe458e8ad9f4249bd7cc5166781eac20ce194b95f1eb9eba2c732b6c"
   },
   "455": {
     "certificate_id": "ABCRA-2020-455",
@@ -421,7 +421,7 @@
     "verify_url": "https://abcresearchalert.com/2020/5/",
     "doi": "10.18034/ra.v8i2.455",
     "status": "published",
-    "sha256": "45219b7384d732d59de344358abe8e9d895c6f119e02f6570b835bd623092192"
+    "sha256": "a3998f9757864ffcf45cfd82b014c14e2880bbafaf79bac62dcf50292d0e2e8f"
   },
   "451": {
     "certificate_id": "ABCRA-2020-451",
@@ -429,7 +429,7 @@
     "verify_url": "https://abcresearchalert.com/2020/4/",
     "doi": "10.18034/ra.v8i1.451",
     "status": "published",
-    "sha256": "c5eb628bb1f910654c42d5c2a79b2ca12be7671593bd548f6dd7a01b50e5246c"
+    "sha256": "94c39dc20a912a9625f3fe6ccad3a294a4333b1ab1eb1b5b3f5c30e8b3a2b05d"
   },
   "449": {
     "certificate_id": "ABCRA-2020-449",
@@ -437,7 +437,7 @@
     "verify_url": "https://abcresearchalert.com/2020/3/",
     "doi": "10.18034/ra.v8i1.449",
     "status": "published",
-    "sha256": "fb178c0ad12609c3e672be31562d159ff1df33b01a354fdd98eed852c2aac045"
+    "sha256": "7815f81e9d18f39f0a7a3d13d57853c0ee727137d7ae692efc9455990f997b53"
   },
   "448": {
     "certificate_id": "ABCRA-2020-448",
@@ -445,7 +445,7 @@
     "verify_url": "https://abcresearchalert.com/2020/2/",
     "doi": "10.18034/ra.v8i1.448",
     "status": "published",
-    "sha256": "f282ac81eb44e1c3d8d49bd10ef177d925df1b654c2e97dd9043cac6384c57ee"
+    "sha256": "3801fa3c66d40feed65cc24f5a1c87ca2aeb8ab3e0fab846eb5f8f1cf51fbc99"
   },
   "447": {
     "certificate_id": "ABCRA-2020-447",
@@ -453,7 +453,7 @@
     "verify_url": "https://abcresearchalert.com/2020/1/",
     "doi": "10.18034/ra.v8i1.447",
     "status": "published",
-    "sha256": "ca01d4c7d2d7176a553e34ed3c57e001535398a0b605a8eae8af69e4b6877dd1"
+    "sha256": "af6c10b724ac40b3b564463c0d461508962bf6aaff6b12d0483a6bb937905005"
   },
   "663": {
     "certificate_id": "ABCRA-2019-663",
@@ -461,7 +461,7 @@
     "verify_url": "https://abcresearchalert.com/2019/26/",
     "doi": "10.18034/ra.v7i3.663",
     "status": "published",
-    "sha256": "c2f780e25c49ed46971623cce9f48b9375ecbbc43ef3925a43d351ac8ef4fcc0"
+    "sha256": "5997dcc0187b78d8292fe596286aa0de65b2fa901e32939122e37ec20bafcf3a"
   },
   "660": {
     "certificate_id": "ABCRA-2019-660",
@@ -469,7 +469,7 @@
     "verify_url": "https://abcresearchalert.com/2019/25/",
     "doi": "10.18034/ra.v7i3.660",
     "status": "published",
-    "sha256": "fc0ba6b3dfbb1bf0b241b8b418f76d98f2a45498ae62e2afb322bccac9217af8"
+    "sha256": "9bdc9544c88e95889d08528158c972add575aec5bf68a179e18964e2786941ac"
   },
   "654": {
     "certificate_id": "ABCRA-2019-654",
@@ -477,7 +477,7 @@
     "verify_url": "https://abcresearchalert.com/2019/24/",
     "doi": "10.18034/ra.v7i3.654",
     "status": "published",
-    "sha256": "21f90fef801def4c6b51b5115e41791091b296f880a769b1882d7ab685ac16e6"
+    "sha256": "cb59d3d139ba6f129f66a46c6e1f6619b274d226e5e3da53bd0ba890abc8bda4"
   },
   "602": {
     "certificate_id": "ABCRA-2019-602",
@@ -485,7 +485,7 @@
     "verify_url": "https://abcresearchalert.com/2019/23/",
     "doi": "10.18034/ra.v7i3.602",
     "status": "published",
-    "sha256": "95fe3ca2037ca1bcc3ef3436356674e48c27349f722eec17b7f7d9d051ecd2d6"
+    "sha256": "ca3c63abc77d2c1726578cb7b073185a433d71d5dc0104e98422933551c765f3"
   },
   "546": {
     "certificate_id": "ABCRA-2019-546",
@@ -493,7 +493,7 @@
     "verify_url": "https://abcresearchalert.com/2019/22/",
     "doi": "10.18034/ra.v7i3.546",
     "status": "published",
-    "sha256": "1eb2d6d0c6127696be72fe22a2ae0ffccfdbf9dbc1a79f4db69d862a5a55795b"
+    "sha256": "b64049eb959786da229afe940f7e4a7c05fcd41ce49367ddc0c349ebec44507b"
   },
   "270": {
     "certificate_id": "ABCRA-2019-270",
@@ -501,7 +501,7 @@
     "verify_url": "https://abcresearchalert.com/2019/21/",
     "doi": "10.18034/ra.v7i3.270",
     "status": "published",
-    "sha256": "6e2bec23f3d3d0b2dd26bf9401edbb990e03f0b3dfbf9f2da84c7881daf0233c"
+    "sha256": "ef7cebea2490942543b4ee1835df8dbaea2cdb94fb882fc48269f3726b8b7122"
   },
   "269": {
     "certificate_id": "ABCRA-2019-269",
@@ -509,7 +509,7 @@
     "verify_url": "https://abcresearchalert.com/2019/20/",
     "doi": "10.18034/ra.v7i3.269",
     "status": "published",
-    "sha256": "d541c482a3f019654c40197b51cb63a716c46cfab1c1abdfa70d68bbbd401976"
+    "sha256": "3ce5b11596aa6a15e15b2ed56c931f087235abf6dc73dfe920cc0f1ffea41229"
   },
   "268": {
     "certificate_id": "ABCRA-2019-268",
@@ -517,7 +517,7 @@
     "verify_url": "https://abcresearchalert.com/2019/19/",
     "doi": "10.18034/ra.v7i3.268",
     "status": "published",
-    "sha256": "a6377b08f87565039dd70a3b83399b0e4b8c089d81fafd66ceac13bc04be85f9"
+    "sha256": "acfb1e33aa9d6ae9ebd15317b922317b995aea249f568970f0fcb76150c9dcdf"
   },
   "266": {
     "certificate_id": "ABCRA-2019-266",
@@ -525,7 +525,7 @@
     "verify_url": "https://abcresearchalert.com/2019/18/",
     "doi": "10.18034/ra.v7i3.266",
     "status": "published",
-    "sha256": "1f5c28d92f0f93e6d7c69f88483c117cf0847014d377c8f78322a45da2e83b27"
+    "sha256": "5022e22597e56b99190047fda093e8c4d86e21bb126e25963863997c648a908d"
   },
   "265": {
     "certificate_id": "ABCRA-2019-265",
@@ -533,7 +533,7 @@
     "verify_url": "https://abcresearchalert.com/2019/17/",
     "doi": "10.18034/ra.v7i3.265",
     "status": "published",
-    "sha256": "0960967476b444eb4f6db8a3ab171f58a6e76379bc20bd6c394436f4b47fa9c2"
+    "sha256": "c4224af32aebd633b3204018eec5d4c4f44ac77f8ac0c08c7e3bbef3d8dba5b6"
   },
   "264": {
     "certificate_id": "ABCRA-2019-264",
@@ -541,7 +541,7 @@
     "verify_url": "https://abcresearchalert.com/2019/16/",
     "doi": "10.18034/ra.v7i3.264",
     "status": "published",
-    "sha256": "b902a887c2bfa691c74544f951ac269faf760c8d7180ca9f8e1a7bd689a2e1da"
+    "sha256": "fb32785f056c97933868813cf69620eed98b57b365e6f3086bd37e20dcdf58ee"
   },
   "262": {
     "certificate_id": "ABCRA-2019-262",
@@ -549,7 +549,7 @@
     "verify_url": "https://abcresearchalert.com/2019/15/",
     "doi": "10.18034/ra.v7i3.262",
     "status": "published",
-    "sha256": "f29f5546b7856210be35ad1a3bddcdceb64b0c93d7de38dfc16b4f69f16f8a99"
+    "sha256": "1a9ac319cd87cd768370ef598b252ad7cd9b63fb319699962e2c68e1279da5c6"
   },
   "261": {
     "certificate_id": "ABCRA-2019-261",
@@ -557,7 +557,7 @@
     "verify_url": "https://abcresearchalert.com/2019/14/",
     "doi": "10.18034/ra.v7i2.261",
     "status": "published",
-    "sha256": "790a000253542383f3a1c7ec4bb3964bc6a88d233b36df2ca52a2338c459120a"
+    "sha256": "456215c6143846abc44428179d4db9f475bda64a8db04ad4edbcc997ceeb49cc"
   },
   "260": {
     "certificate_id": "ABCRA-2019-260",
@@ -565,7 +565,7 @@
     "verify_url": "https://abcresearchalert.com/2019/13/",
     "doi": "10.18034/ra.v7i2.260",
     "status": "published",
-    "sha256": "b6a73405816f1bd31189765196390ce6e0dded4642ded99dd107c8ca9e095993"
+    "sha256": "c60214a9096a157dadc95f1d987e404a06eaefce51fde31fdabbdb25133b0a6a"
   },
   "259": {
     "certificate_id": "ABCRA-2019-259",
@@ -573,7 +573,7 @@
     "verify_url": "https://abcresearchalert.com/2019/12/",
     "doi": "10.18034/ra.v7i2.259",
     "status": "published",
-    "sha256": "455fc858b0dbef5f85f7abf967212a469434a381836f4204ee878e9ac4c65dca"
+    "sha256": "0e0c7503e6dc6e67a1fc97cb3c9b7c690a2f127151b7b292e56b653e16189084"
   },
   "258": {
     "certificate_id": "ABCRA-2019-258",
@@ -581,7 +581,7 @@
     "verify_url": "https://abcresearchalert.com/2019/8/",
     "doi": "10.18034/ra.v7i1.258",
     "status": "published",
-    "sha256": "92099c2f9b36f775230d232ce901851c26f580bbc197fc87edf4db10816ba649"
+    "sha256": "46bf2b3c9205148555acd919e456cba0ee0cf7d553e9bdf5da7a3c41abdbc472"
   },
   "257": {
     "certificate_id": "ABCRA-2019-257",
@@ -589,7 +589,7 @@
     "verify_url": "https://abcresearchalert.com/2019/7/",
     "doi": "10.18034/ra.v7i1.257",
     "status": "published",
-    "sha256": "31ccbcd5641a5aec189d3755bc6600c9054d7df86274741a94677da908241bbe"
+    "sha256": "1db578a4f95d564088fc643f12f821f6ac5293cf30c00d034a05a77d043ebaf4"
   },
   "256": {
     "certificate_id": "ABCRA-2019-256",
@@ -597,7 +597,7 @@
     "verify_url": "https://abcresearchalert.com/2019/6/",
     "doi": "10.18034/ra.v7i1.256",
     "status": "published",
-    "sha256": "5c1e6a8abc5314e8c7db6520194cd0aae76e0eb26aba8a8688888daea6a8f522"
+    "sha256": "7753928c07dd1229208714b543f29011329117b8df2a96c3dc1e15b97731436f"
   },
   "255": {
     "certificate_id": "ABCRA-2019-255",
@@ -605,7 +605,7 @@
     "verify_url": "https://abcresearchalert.com/2019/5/",
     "doi": "10.18034/ra.v7i1.255",
     "status": "published",
-    "sha256": "7a715f4a6444cfa8729bfa9d6d16f82b82bf62158355006fe36d29c312713956"
+    "sha256": "2a469c359519cf54614c984598b795da0bb80d68da4e449d7ddeedccaba465e6"
   },
   "254": {
     "certificate_id": "ABCRA-2019-254",
@@ -613,7 +613,7 @@
     "verify_url": "https://abcresearchalert.com/2019/9/",
     "doi": "10.18034/ra.v7i1.254",
     "status": "published",
-    "sha256": "4f03f1d5075040fc93d78984000875eaf5d44b9cdb2229306c36f1095cd41468"
+    "sha256": "50cd4919ede040b9a72b1169e73bf798ef23743aa5b75281074bd8ee0c38947f"
   },
   "250": {
     "certificate_id": "ABCRA-2019-250",
@@ -621,7 +621,7 @@
     "verify_url": "https://abcresearchalert.com/2019/11/",
     "doi": "10.18034/ra.v7i1.250",
     "status": "published",
-    "sha256": "680400c404f7300b27c9c70cb4d2d76fb13edeaa6c26292034b16786ed38d29d"
+    "sha256": "71e09a9ad49004944135550ffc31bc905a979412d2dac58a8d0d3120d61a228b"
   },
   "249": {
     "certificate_id": "ABCRA-2019-249",
@@ -629,7 +629,7 @@
     "verify_url": "https://abcresearchalert.com/2019/4/",
     "doi": "10.18034/ra.v7i1.249",
     "status": "published",
-    "sha256": "bb97bd7166a08534cd9b7d1a26d2654f1d2966d7efdb5c42824749466f1538c3"
+    "sha256": "109623b2d6b6c1eb9d28f33a9cca83376a73774f90cbf03ba76237515507da8e"
   },
   "247": {
     "certificate_id": "ABCRA-2019-247",
@@ -637,7 +637,7 @@
     "verify_url": "https://abcresearchalert.com/2019/3/",
     "doi": "10.18034/ra.v7i1.247",
     "status": "published",
-    "sha256": "f64ebe577d359dc7355da6af38525bad345d4757fcf55cd8d70b7e5b64ac9c6b"
+    "sha256": "f8e131837a76e59885f6d5ac88652d7d97bc26b4ff3d589819dadd60c04f926a"
   },
   "246": {
     "certificate_id": "ABCRA-2019-246",
@@ -645,7 +645,7 @@
     "verify_url": "https://abcresearchalert.com/2019/2/",
     "doi": "10.18034/ra.v7i1.246",
     "status": "published",
-    "sha256": "31dbbe48fa8505fc4a7e30b3315b702283ecc5bcbb69514e998efe6ab928f43e"
+    "sha256": "2c8b6daf13e13ab2831fe2959230cc88b2d4fc38ff965f1cf5e6f362274c8b40"
   },
   "237": {
     "certificate_id": "ABCRA-2019-237",
@@ -653,7 +653,7 @@
     "verify_url": "https://abcresearchalert.com/2019/10/",
     "doi": "10.18034/ra.v7i1.237",
     "status": "published",
-    "sha256": "6c030414b0adf9ee6ad11d3e568436474b2a26af87e24480d7186a378f888d50"
+    "sha256": "750bda1e1c600f8216054373e28ae6dfc8b96a9aa334068febf92703a54797a7"
   },
   "236": {
     "certificate_id": "ABCRA-2019-236",
@@ -661,7 +661,7 @@
     "verify_url": "https://abcresearchalert.com/2019/1/",
     "doi": "10.18034/ra.v7i1.236",
     "status": "published",
-    "sha256": "4fbf22584292779264132afc7a1a833d6bab11d35c9c2ded43853890ae893d66"
+    "sha256": "13e7f4ffd5eaec67fd07cc878ab886a375cb922030f1702a080e686af50f35ab"
   },
   "672": {
     "certificate_id": "ABCRA-2018-672",
@@ -669,7 +669,7 @@
     "verify_url": "https://abcresearchalert.com/2018/21/",
     "doi": "10.18034/ra.v6i3.672",
     "status": "published",
-    "sha256": "473a012a9eefb972e8619de9b9c5eaf6313d9d0dbb17d62b578d8e6e9eb7a54f"
+    "sha256": "d8ff7867dcb199f4f84643ceb32cf997be62a1562cc1165e54ecfbc6f8d223d1"
   },
   "662": {
     "certificate_id": "ABCRA-2018-662",
@@ -677,7 +677,7 @@
     "verify_url": "https://abcresearchalert.com/2018/19/",
     "doi": "10.18034/ra.v6i3.662",
     "status": "published",
-    "sha256": "4b199dc220c468562f1ec66cdfc34802c4791f47621094d3bd54e541f734fb78"
+    "sha256": "2087a471c6cecfe29f3e9632641befd23b1458125325ca32d820b28c845ca537"
   },
   "336": {
     "certificate_id": "ABCRA-2018-336",
@@ -685,7 +685,7 @@
     "verify_url": "https://abcresearchalert.com/2018/20/",
     "doi": "10.18034/ra.v6i3.336",
     "status": "published",
-    "sha256": "cd4e3cfb3d18a22b97779ca97b2780637f3ee68ba09e27e0a24a6f00fcbaadb8"
+    "sha256": "90ab356814d00b3df72bcdc21058b2b85b61c58c6ea17bb6cd320c09cde049e0"
   },
   "335": {
     "certificate_id": "ABCRA-2018-335",
@@ -693,7 +693,7 @@
     "verify_url": "https://abcresearchalert.com/2018/18/",
     "doi": "10.18034/ra.v6i3.335",
     "status": "published",
-    "sha256": "e439d2a76dd414db7c392e5ff8525ec49beb6535f6b6147dafb47a9fc07e62a6"
+    "sha256": "5bcb932e0787332fcf35df05778c1666394576ff28a9e0bc7aa876a54de7a311"
   },
   "334": {
     "certificate_id": "ABCRA-2018-334",
@@ -701,7 +701,7 @@
     "verify_url": "https://abcresearchalert.com/2018/17/",
     "doi": "10.18034/ra.v6i3.334",
     "status": "published",
-    "sha256": "dc3f706d36467f4de4d1422251a172a57cbf7d6de387843fe3efdfdf4d00f783"
+    "sha256": "04db39806939156fa068fd24fe6e692771a46043a5cb45affb8b638727bf47b1"
   },
   "333": {
     "certificate_id": "ABCRA-2018-333",
@@ -709,7 +709,7 @@
     "verify_url": "https://abcresearchalert.com/2018/16/",
     "doi": "10.18034/ra.v6i3.333",
     "status": "published",
-    "sha256": "94379eded9742c71e6f47338a702e92801d9dc5d897ded731358c09b33f127fa"
+    "sha256": "44439e89451d86cc68c8d8fbbb4bdb00489696a13ab650750d1be3eaa4619eee"
   },
   "332": {
     "certificate_id": "ABCRA-2018-332",
@@ -717,7 +717,7 @@
     "verify_url": "https://abcresearchalert.com/2018/15/",
     "doi": "10.18034/ra.v6i3.332",
     "status": "published",
-    "sha256": "5046dcce28359a0cc8172baed618a3230e9031c3bf82c8f6d9c88b1a84f157bc"
+    "sha256": "78357ef8e8fa1c4b3ebf12604cb0c5f049d74bc79beaabf370451d53e9e9d74a"
   },
   "331": {
     "certificate_id": "ABCRA-2018-331",
@@ -725,7 +725,7 @@
     "verify_url": "https://abcresearchalert.com/2018/14/",
     "doi": "10.18034/ra.v6i2.331",
     "status": "published",
-    "sha256": "5e7459782d4361f1b885e5910d9bd25d758ffbc1ae88550f7dc5468c7b6aadd4"
+    "sha256": "da5f01e0a88b5cbaffd8909ccf613895c2e686e01a60d8e2b0d2d8bb4e09f6c5"
   },
   "330": {
     "certificate_id": "ABCRA-2018-330",
@@ -733,7 +733,7 @@
     "verify_url": "https://abcresearchalert.com/2018/13/",
     "doi": "10.18034/ra.v6i2.330",
     "status": "published",
-    "sha256": "e13f369736e78a1c219592622e2f479c5359a5691f05437b952c87ef9929abd1"
+    "sha256": "576642701288e312f52449dc0d5eb179311380089a71f413bc278dd59a0e43ca"
   },
   "329": {
     "certificate_id": "ABCRA-2018-329",
@@ -741,7 +741,7 @@
     "verify_url": "https://abcresearchalert.com/2018/12/",
     "doi": "10.18034/ra.v6i2.329",
     "status": "published",
-    "sha256": "224a27a88f322d90494045d6dd7b05caf30c0acdbe093327c3b531d4fd0ca39e"
+    "sha256": "7126d9ad056ec7700196c3af76e401d541d06057230cb29ec70e4335f2015607"
   },
   "328": {
     "certificate_id": "ABCRA-2018-328",
@@ -749,7 +749,7 @@
     "verify_url": "https://abcresearchalert.com/2018/11/",
     "doi": "10.18034/ra.v6i1.328",
     "status": "published",
-    "sha256": "dc5e5c245820a474297db601e44d7d366d80e66a7d40991cc3771d58cecf16e3"
+    "sha256": "eac02f947a9f3db2fc9c5be8b4dfe652699cee05e5611756349ff08ab38433ec"
   },
   "327": {
     "certificate_id": "ABCRA-2018-327",
@@ -757,7 +757,7 @@
     "verify_url": "https://abcresearchalert.com/2018/10/",
     "doi": "10.18034/ra.v6i1.327",
     "status": "published",
-    "sha256": "1c64efa9bd70d3c26d587f9328c65759caf111eac562a2efce6fa8cebe04250c"
+    "sha256": "3d4f76ce1881c2e0b3f9edb71296881fdd2e69136428ede51401ff59d0fb6807"
   },
   "326": {
     "certificate_id": "ABCRA-2018-326",
@@ -765,7 +765,7 @@
     "verify_url": "https://abcresearchalert.com/2018/9/",
     "doi": "10.18034/ra.v6i1.326",
     "status": "published",
-    "sha256": "7b9141f6f3c1b7695cf2a857a930bcab9d93531491492b952432aaef95626e8c"
+    "sha256": "a61758678ada021a3acbe06b8991e566cd7ce65204730137829fd7c5e1de93f9"
   },
   "325": {
     "certificate_id": "ABCRA-2018-325",
@@ -773,7 +773,7 @@
     "verify_url": "https://abcresearchalert.com/2018/8/",
     "doi": "10.18034/ra.v6i1.325",
     "status": "published",
-    "sha256": "0bfa1248ed53d906d62dd6fa78204b05c972b1a478ede61167ce2882ab84fa1f"
+    "sha256": "70d36a2a1260ee060d7fb440cee79b38cce96d85f26f5e940c568a9c66386419"
   },
   "324": {
     "certificate_id": "ABCRA-2018-324",
@@ -781,7 +781,7 @@
     "verify_url": "https://abcresearchalert.com/2018/7/",
     "doi": "10.18034/ra.v6i1.324",
     "status": "published",
-    "sha256": "4d7b5c607e1f3b72b0ff78808b6013867ed159538c3c2ee3a2227f0a55982206"
+    "sha256": "b321f99a726783087dc5fe80196bdfbfd75735c1aa1be71e6ff561d824ca8a18"
   },
   "323": {
     "certificate_id": "ABCRA-2018-323",
@@ -789,7 +789,7 @@
     "verify_url": "https://abcresearchalert.com/2018/6/",
     "doi": "10.18034/ra.v6i1.323",
     "status": "published",
-    "sha256": "9fef68c5cf2ee2e13e385ca430042fe0fd06d62318dda7f209f796925d38487c"
+    "sha256": "5111e7ac1d835d8764a46bbee339a430ca3524f2ec16d71732c2d635ee231238"
   },
   "322": {
     "certificate_id": "ABCRA-2018-322",
@@ -797,7 +797,7 @@
     "verify_url": "https://abcresearchalert.com/2018/5/",
     "doi": "10.18034/ra.v6i1.322",
     "status": "published",
-    "sha256": "2318e5d294bab2750564456dae87b1df87d71b85fd8b7e4bc5923b2c6fb2b59c"
+    "sha256": "23082d35595d662d0e0011da7854b2be83956e586070aff0ad12837b6c7067bd"
   },
   "321": {
     "certificate_id": "ABCRA-2018-321",
@@ -805,7 +805,7 @@
     "verify_url": "https://abcresearchalert.com/2018/4/",
     "doi": "10.18034/ra.v6i1.321",
     "status": "published",
-    "sha256": "fd2bfc7548ffbe5375be07a8bb83e41a6774892472c770d8344128784c7519f7"
+    "sha256": "3827e2edae19b18636767181c3c76d3e23850f0e8b0147fe4db6d83165737647"
   },
   "320": {
     "certificate_id": "ABCRA-2018-320",
@@ -813,7 +813,7 @@
     "verify_url": "https://abcresearchalert.com/2018/3/",
     "doi": "10.18034/ra.v6i1.320",
     "status": "published",
-    "sha256": "4f18716abb4d2c32bcac141e1d7c978054349f124fa3bfed7bfdd422aa4fca75"
+    "sha256": "52843881ef64dc01dc43c893b896caa75740df3f87275261afc25387cc1a08d0"
   },
   "319": {
     "certificate_id": "ABCRA-2018-319",
@@ -821,7 +821,7 @@
     "verify_url": "https://abcresearchalert.com/2018/2/",
     "doi": "10.18034/ra.v6i1.319",
     "status": "published",
-    "sha256": "0c60b699466c4f5a0c3e42949b33b90285b2b4a38f625dabfe0ddd9c4c4b8bf8"
+    "sha256": "30cf3fd55761d6119e8835a454e0b84ee583db01500ff89ec522b74fa4b160d0"
   },
   "318": {
     "certificate_id": "ABCRA-2018-318",
@@ -829,7 +829,7 @@
     "verify_url": "https://abcresearchalert.com/2018/1/",
     "doi": "10.18034/ra.v6i1.318",
     "status": "published",
-    "sha256": "3eb908c433d118bc68cfae61c332b71fd91a1cda61b731a3024964963f3aed22"
+    "sha256": "b9548f484bd88076af225ea2eeeecd10cf16252b2a41a517bbf1b1b9e107ea44"
   },
   "659": {
     "certificate_id": "ABCRA-2017-659",
@@ -837,7 +837,7 @@
     "verify_url": "https://abcresearchalert.com/2017/13/",
     "doi": "10.18034/ra.v5i3.659",
     "status": "published",
-    "sha256": "5f3bd3a8acbc53b497adfd9d78a795f426f0e340050dbbb346797a8da611b636"
+    "sha256": "710bede14bac7476ccd5cf5cbebe7afe208bf405654e1e47804865928deedf21"
   },
   "655": {
     "certificate_id": "ABCRA-2017-655",
@@ -845,7 +845,7 @@
     "verify_url": "https://abcresearchalert.com/2017/12/",
     "doi": "10.18034/ra.v5i3.655",
     "status": "published",
-    "sha256": "33953016c34553fc3b72b462506837bc9d8af9fc88ab82287b849c762618928f"
+    "sha256": "4dd44d7861efd5f7977ef30dd61c403dd462f8bcb17ca9f82bb90e7571737082"
   },
   "650": {
     "certificate_id": "ABCRA-2017-650",
@@ -853,7 +853,7 @@
     "verify_url": "https://abcresearchalert.com/2017/11/",
     "doi": "10.18034/ra.v5i3.650",
     "status": "published",
-    "sha256": "cd6c4dc6636737941c043be47b1f64a3a1ec968d7b4703d535718140ef59cd43"
+    "sha256": "6e9878583e4c3f6fdbb5369f7da206740b685be04dfcd4a3373898f0b853d48b"
   },
   "590": {
     "certificate_id": "ABCRA-2017-590",
@@ -861,7 +861,7 @@
     "verify_url": "https://abcresearchalert.com/2017/10/",
     "doi": "10.18034/ra.v5i3.590",
     "status": "published",
-    "sha256": "c446bbb08fc7f9951bfa7153b052785c0199de416df538161babaa7424d53387"
+    "sha256": "b30d7710c8e01de7409e58226c52181b3be01119142507eb9211531a8f26d30b"
   },
   "317": {
     "certificate_id": "ABCRA-2017-317",
@@ -869,7 +869,7 @@
     "verify_url": "https://abcresearchalert.com/2017/9/",
     "doi": "10.18034/ra.v5i3.317",
     "status": "published",
-    "sha256": "26ac6787a061bba02a2760642d29ceff6ddd9566287d5e403506dcb999aac8d0"
+    "sha256": "5417a526e6dc92f64469b74768cc30747ff955de0e88fddf548b8607cf423be5"
   },
   "316": {
     "certificate_id": "ABCRA-2017-316",
@@ -877,7 +877,7 @@
     "verify_url": "https://abcresearchalert.com/2017/8/",
     "doi": "10.18034/ra.v5i3.316",
     "status": "published",
-    "sha256": "86e37cb561aafa26e691cd3685611065d8d6d77567e91a2218abd18bd7f6efee"
+    "sha256": "4bfa1572d98df8beea5d0be14dfb04e69ae9730d83ee13f2744d0ba9d7209474"
   },
   "315": {
     "certificate_id": "ABCRA-2017-315",
@@ -885,7 +885,7 @@
     "verify_url": "https://abcresearchalert.com/2017/7/",
     "doi": "10.18034/ra.v5i3.315",
     "status": "published",
-    "sha256": "e2bce29a41f33c383bc1ce55ac4fe65c0001dd963e0a5e0fde58695e8e5dac5f"
+    "sha256": "680e166ba379a115ef372869dbc5eec31482a22057d4cd39e4af0d5acce80e98"
   },
   "314": {
     "certificate_id": "ABCRA-2017-314",
@@ -893,7 +893,7 @@
     "verify_url": "https://abcresearchalert.com/2017/6/",
     "doi": "10.18034/ra.v5i2.314",
     "status": "published",
-    "sha256": "c36559d2e643afae1893c1c04b1ea212ed35d994b46fc28ce64e093d04f47133"
+    "sha256": "b147ce8c4f1565b9530df2d27fff520e21db50f9924dcc27a0cf4e349de5ed52"
   },
   "313": {
     "certificate_id": "ABCRA-2017-313",
@@ -901,7 +901,7 @@
     "verify_url": "https://abcresearchalert.com/2017/5/",
     "doi": "10.18034/ra.v5i2.313",
     "status": "published",
-    "sha256": "02862f64259aca75215d01b070bee5fa7c7a3e09f64b93c1630e913f33a16c2a"
+    "sha256": "f316096f0fdf21e5386f00c5393bde0afd2b8dc96facfafa33fd6b2fae8fb9c3"
   },
   "312": {
     "certificate_id": "ABCRA-2017-312",
@@ -909,7 +909,7 @@
     "verify_url": "https://abcresearchalert.com/2017/4/",
     "doi": "10.18034/ra.v5i2.312",
     "status": "published",
-    "sha256": "fe35e735b8b37fed32a88cc132a98f50772142222c31170fc9de19f929f77b5e"
+    "sha256": "3376cf67b8860c1131cd264b2de674abfb9519b1ff204963830d9ab7a9f5f433"
   },
   "311": {
     "certificate_id": "ABCRA-2017-311",
@@ -917,7 +917,7 @@
     "verify_url": "https://abcresearchalert.com/2017/3/",
     "doi": "10.18034/ra.v5i1.311",
     "status": "published",
-    "sha256": "f115394c310775f129f74dac3e301593839156ecc62ee89ab7f28168554f0ce1"
+    "sha256": "3239d5ecb7d8b069445c46a8949c5b5820cb2833a64f820eacaead0a163a46a6"
   },
   "310": {
     "certificate_id": "ABCRA-2017-310",
@@ -925,7 +925,7 @@
     "verify_url": "https://abcresearchalert.com/2017/2/",
     "doi": "10.18034/ra.v5i1.310",
     "status": "published",
-    "sha256": "6d61b8a485e1de0e41a9a99de58071841c09f9a506531174eb69e571e82f20af"
+    "sha256": "13ec489b2e247f0b1247bde6420e9609ef17fd72b08963ffc7edda918b946122"
   },
   "309": {
     "certificate_id": "ABCRA-2017-309",
@@ -933,7 +933,7 @@
     "verify_url": "https://abcresearchalert.com/2017/1/",
     "doi": "10.18034/ra.v5i1.309",
     "status": "published",
-    "sha256": "31e0fa9f7626652f0025b5634681d2c348aeeb03c9c3e5536a07c3c16f85f1e7"
+    "sha256": "16ca297c1730b1ca4ddb9e73df551c7552ce1a73bc75d6504f413e60ba43c7a1"
   },
   "651": {
     "certificate_id": "ABCRA-2016-651",
@@ -941,7 +941,7 @@
     "verify_url": "https://abcresearchalert.com/2016/10/",
     "doi": "10.18034/ra.v4i3.651",
     "status": "published",
-    "sha256": "8049beeb443938c2ee7baca04792381e9b98b605f968129c9c1a257f5723ae85"
+    "sha256": "ff10dae9158d1caa7617207e28893dd1553dcdad5c6dc6a3927dc3a4157f39c2"
   },
   "308": {
     "certificate_id": "ABCRA-2016-308",
@@ -949,7 +949,7 @@
     "verify_url": "https://abcresearchalert.com/2016/9/",
     "doi": "10.18034/ra.v4i3.308",
     "status": "published",
-    "sha256": "8791d11cf8434ff0735f1ee14cdd6cc314e10e7b606bc41ea676929954abb460"
+    "sha256": "c01f1241db2484e977a2fae2cdb10b400f6821ac2b581d18d5eba79e1d0c55db"
   },
   "307": {
     "certificate_id": "ABCRA-2016-307",
@@ -957,7 +957,7 @@
     "verify_url": "https://abcresearchalert.com/2016/8/",
     "doi": "10.18034/ra.v4i3.307",
     "status": "published",
-    "sha256": "dc1f92c03cd2a418f5b90a94a264ea1195fdbb56b440439d0030365961e60eee"
+    "sha256": "79da9c81f4fd6a0b21cf9c95c343e84735921a2802dfc1d640517f2090097273"
   },
   "306": {
     "certificate_id": "ABCRA-2016-306",
@@ -965,7 +965,7 @@
     "verify_url": "https://abcresearchalert.com/2016/7/",
     "doi": "10.18034/ra.v4i3.306",
     "status": "published",
-    "sha256": "300cce6409ad22d69d251843fbd521e9f9f7c7fcbaa441e6f6633252343614b3"
+    "sha256": "d612faceea80fe890ca85327360d310987600848d26b35f9b550e4067ef08efa"
   },
   "305": {
     "certificate_id": "ABCRA-2016-305",
@@ -973,7 +973,7 @@
     "verify_url": "https://abcresearchalert.com/2016/6/",
     "doi": "10.18034/ra.v4i2.305",
     "status": "published",
-    "sha256": "4c194c815af52be33d874734144b20c27e1439e573be2d98e4636f7d5dd008e0"
+    "sha256": "40ef8349f7b6244c9668efcd789dfe76feeee70509e94306e0238c31fbc50794"
   },
   "304": {
     "certificate_id": "ABCRA-2016-304",
@@ -981,7 +981,7 @@
     "verify_url": "https://abcresearchalert.com/2016/5/",
     "doi": "10.18034/ra.v4i2.304",
     "status": "published",
-    "sha256": "9add9139879ddfdb023cac9e98949b9cdfa94f6aa7fc96fbab75532c0acffdf4"
+    "sha256": "e31cb24d65911618676cd5069436a02295ed8501cc73b0293dd0665a85bf7bf8"
   },
   "303": {
     "certificate_id": "ABCRA-2016-303",
@@ -989,7 +989,7 @@
     "verify_url": "https://abcresearchalert.com/2016/4/",
     "doi": "10.18034/ra.v4i2.303",
     "status": "published",
-    "sha256": "dda46f5f29a4243d601ea53a158fb021912918c600b48eeb0b06d25f0cc06bb9"
+    "sha256": "b8a8ba4ab39bef563454a2a4f94139c10f8b4330dca6278865a1be29a3e06251"
   },
   "302": {
     "certificate_id": "ABCRA-2016-302",
@@ -997,7 +997,7 @@
     "verify_url": "https://abcresearchalert.com/2016/3/",
     "doi": "10.18034/ra.v4i1.302",
     "status": "published",
-    "sha256": "03b601672d9a970d051974e40c721eb44dee016f88160515976aaa2d52e97d34"
+    "sha256": "59dc71e640fcd60107919ed341f3d2c39972146fbc2fb2548f2696951e09c211"
   },
   "301": {
     "certificate_id": "ABCRA-2016-301",
@@ -1005,7 +1005,7 @@
     "verify_url": "https://abcresearchalert.com/2016/2/",
     "doi": "10.18034/ra.v4i1.301",
     "status": "published",
-    "sha256": "2fea6c7d68aa301c1c10951339c8cd62f005190ff39b92ac87119cf60a06e52a"
+    "sha256": "b8ddde21b6720bd75001f1890e13a017aa404414768086af54540af6664d0e12"
   },
   "300": {
     "certificate_id": "ABCRA-2016-300",
@@ -1013,7 +1013,7 @@
     "verify_url": "https://abcresearchalert.com/2016/1/",
     "doi": "10.18034/ra.v4i1.300",
     "status": "published",
-    "sha256": "5d1628274d887f61c291750093a2a1d4e756eb90ef5c40988e79e38128f5dea8"
+    "sha256": "b74ce3a8ca44b4261bfe34cf13250913931fcdebc1f9040fd299cb3ed5bf1ed5"
   },
   "299": {
     "certificate_id": "ABCRA-2015-299",
@@ -1021,7 +1021,7 @@
     "verify_url": "https://abcresearchalert.com/2015/9/",
     "doi": "10.18034/ra.v3i3.299",
     "status": "published",
-    "sha256": "73917fd154ded43398a77eb799f42d6b7cd2629790bb29d947c7fbeb23c017a3"
+    "sha256": "bf8a71c0f6edb877574ead114ac25a1506ec5a2b0ba0b23eaaf011ddceae0164"
   },
   "298": {
     "certificate_id": "ABCRA-2015-298",
@@ -1029,7 +1029,7 @@
     "verify_url": "https://abcresearchalert.com/2015/8/",
     "doi": "10.18034/ra.v3i3.298",
     "status": "published",
-    "sha256": "cbb21f4145f4db715564f16eb981e34753e29a162459ff7ace21995bf692e224"
+    "sha256": "0d41a62b1cbfafea59a1be8b89da6294f54cf7565313f9e886616023b5e3376e"
   },
   "297": {
     "certificate_id": "ABCRA-2015-297",
@@ -1037,7 +1037,7 @@
     "verify_url": "https://abcresearchalert.com/2015/7/",
     "doi": "10.18034/ra.v3i3.297",
     "status": "published",
-    "sha256": "fa08efce8bdf36bded11fcbbf1ea17b513307570c1d47bbd1d9daf511415b088"
+    "sha256": "d61da5044d93b566ea85ba8eda974c96f853373f08d8ca353eefea32cb58b8f9"
   },
   "296": {
     "certificate_id": "ABCRA-2015-296",
@@ -1045,7 +1045,7 @@
     "verify_url": "https://abcresearchalert.com/2015/6/",
     "doi": "10.18034/ra.v3i2.296",
     "status": "published",
-    "sha256": "296bbe04636b6d2192de3d008596fb45ca97d3bed334bf7f6a4d481900dc2e3c"
+    "sha256": "4797648f9a19b18ee534433fdbf9c22def1d9e09bfdcf9003876f89a053f06e8"
   },
   "295": {
     "certificate_id": "ABCRA-2015-295",
@@ -1053,7 +1053,7 @@
     "verify_url": "https://abcresearchalert.com/2015/5/",
     "doi": "10.18034/ra.v3i2.295",
     "status": "published",
-    "sha256": "61af48b470c2aeb89fbfb8163ca9c88125e50767daacb785c8cbfc8f298c01aa"
+    "sha256": "67d9ff7d3ac95506c998d6d8a3d74490247a7baafb0a574b7b0b4006f114f47a"
   },
   "294": {
     "certificate_id": "ABCRA-2015-294",
@@ -1061,7 +1061,7 @@
     "verify_url": "https://abcresearchalert.com/2015/4/",
     "doi": "10.18034/ra.v3i2.294",
     "status": "published",
-    "sha256": "dc3b0226f092d603930469689aed3765f21186d4a5d319b602318041a5436723"
+    "sha256": "bc895c8404211e5c607c2dc276be068aa84a86fe66ca118291be0e8790859593"
   },
   "293": {
     "certificate_id": "ABCRA-2015-293",
@@ -1069,7 +1069,7 @@
     "verify_url": "https://abcresearchalert.com/2015/3/",
     "doi": "10.18034/ra.v3i1.293",
     "status": "published",
-    "sha256": "7ecdb8d3a76403a31af0e48506e964f97e47f69c495b1da4dc667df6e7d42fed"
+    "sha256": "24132f9b6dd27d5a4bc6d82613fe598ecba09217497cdbeab876c5f9c3116f32"
   },
   "292": {
     "certificate_id": "ABCRA-2015-292",
@@ -1077,7 +1077,7 @@
     "verify_url": "https://abcresearchalert.com/2015/2/",
     "doi": "10.18034/ra.v3i1.292",
     "status": "published",
-    "sha256": "713aecf8d767c6830f5e41f80b03757cd28ec112bb066c9f1e94360db56c0dcd"
+    "sha256": "7645924b2e0b17e48d7ed0e6cc289443e5ae9837574b38986986be7ad0abafbd"
   },
   "291": {
     "certificate_id": "ABCRA-2015-291",
@@ -1085,7 +1085,7 @@
     "verify_url": "https://abcresearchalert.com/2015/1/",
     "doi": "10.18034/ra.v3i1.291",
     "status": "published",
-    "sha256": "b00e1f7fc8a87c1b4530119590a942b37d344a1454ca0ad7dc2cd5de945cfe52"
+    "sha256": "4ea48d84460cfe65671f8fe71619646195e5f2f32ee22e371fd2c93e1db8acbc"
   },
   "290": {
     "certificate_id": "ABCRA-2014-290",
@@ -1093,7 +1093,7 @@
     "verify_url": "https://abcresearchalert.com/2014/9/",
     "doi": "10.18034/ra.v2i3.290",
     "status": "published",
-    "sha256": "6ab1fdc59e1bf9ceae841c0da92e2dbec05fd186fa956b3fc2cf74ca77e3bdc4"
+    "sha256": "ec4829571ec9b1873d6bb3c43c8607fea1493c6411e669c44592d76784b72b4e"
   },
   "289": {
     "certificate_id": "ABCRA-2014-289",
@@ -1101,7 +1101,7 @@
     "verify_url": "https://abcresearchalert.com/2014/8/",
     "doi": "10.18034/ra.v2i3.289",
     "status": "published",
-    "sha256": "e3e91fa382bcbc1ae8f6caebe229a6a5dcea23f7a36154cf4b81888b6364697f"
+    "sha256": "b2af2d94f221cebef34eb598bd59fadb12ea061aae236f07200cc0959c3ea7b2"
   },
   "288": {
     "certificate_id": "ABCRA-2014-288",
@@ -1109,7 +1109,7 @@
     "verify_url": "https://abcresearchalert.com/2014/7/",
     "doi": "10.18034/ra.v2i3.288",
     "status": "published",
-    "sha256": "92c03ddeab3edd9004e6b28de3bff88047c748a88c6930eabbf6f384fb6027b3"
+    "sha256": "a750e55f9443e2332382d97a97c4c1ce6007573267ce2745c28df4f69b9c4a8b"
   },
   "287": {
     "certificate_id": "ABCRA-2014-287",
@@ -1117,7 +1117,7 @@
     "verify_url": "https://abcresearchalert.com/2014/6/",
     "doi": "10.18034/ra.v2i2.287",
     "status": "published",
-    "sha256": "bd4f9a01f296c4fc82c2b8511546dcd1acef28e5c1ef52cf62f7be22d2003d5f"
+    "sha256": "91aa301d4f43253dc8b7e8f2e390a62faa7ea80f6d82d3683ab93b2a51b19e09"
   },
   "286": {
     "certificate_id": "ABCRA-2014-286",
@@ -1125,7 +1125,7 @@
     "verify_url": "https://abcresearchalert.com/2014/5/",
     "doi": "10.18034/ra.v2i2.286",
     "status": "published",
-    "sha256": "6bd3ceca65e219614e9b1e9dfcf05d7f5428d637abf8f961cc8c5b7508a2a3ef"
+    "sha256": "733ebd65ae05c108445ed07b1762104348325bdf004a890bb29982dc38e60a24"
   },
   "285": {
     "certificate_id": "ABCRA-2014-285",
@@ -1133,7 +1133,7 @@
     "verify_url": "https://abcresearchalert.com/2014/4/",
     "doi": "10.18034/ra.v2i2.285",
     "status": "published",
-    "sha256": "fb8e9deed94a3c8fc2f61ac7aff27b053fa293a281538d577ed0aa2fd31d9f70"
+    "sha256": "b1b4748101260aba8c25aa1d66c3002104b8b906270c9a11d23e42d713fb23d7"
   },
   "284": {
     "certificate_id": "ABCRA-2014-284",
@@ -1141,7 +1141,7 @@
     "verify_url": "https://abcresearchalert.com/2014/1/",
     "doi": "10.18034/ra.v2i1.284",
     "status": "published",
-    "sha256": "d197a752dc0b76386278d8ebe38f1927583b5712bd1197247b8d044cd7bf640e"
+    "sha256": "d4b48762820d9d56e483ded1991a55d7afc7f99ab94a34f481991721c5e4d1f5"
   },
   "283": {
     "certificate_id": "ABCRA-2014-283",
@@ -1149,7 +1149,7 @@
     "verify_url": "https://abcresearchalert.com/2014/3/",
     "doi": "10.18034/ra.v2i1.283",
     "status": "published",
-    "sha256": "85259306fb5277cba232dcfbec775dcbe806179e810aafd795e5a36d55fc2414"
+    "sha256": "e0815fb103693c8efe5e402f43012828040d2aba5b283a131cf84dc16b732bfd"
   },
   "282": {
     "certificate_id": "ABCRA-2014-282",
@@ -1157,7 +1157,7 @@
     "verify_url": "https://abcresearchalert.com/2014/2/",
     "doi": "10.18034/ra.v2i1.282",
     "status": "published",
-    "sha256": "0bbe245cf714df65e7a92298c3d0033eaa882b5a459b3b647443183f3dcba00c"
+    "sha256": "9c82f284add075fffe1cf29427d9c21687453cdd21fb285244b97693e2ede4fa"
   },
   "281": {
     "certificate_id": "ABCRA-2013-281",
@@ -1165,7 +1165,7 @@
     "verify_url": "https://abcresearchalert.com/2013/9/",
     "doi": "10.18034/ra.v1i3.281",
     "status": "published",
-    "sha256": "21bdd5e53f4b4597c3c8ff736ce60905cc24ce1294f5c02914e048bcbb77614b"
+    "sha256": "c49c2d5c04137f44123057afe2f343b2c5152c49d339bd5f9be84aa22e4eb04b"
   },
   "280": {
     "certificate_id": "ABCRA-2013-280",
@@ -1173,7 +1173,7 @@
     "verify_url": "https://abcresearchalert.com/2013/7/",
     "doi": "10.18034/ra.v1i3.280",
     "status": "published",
-    "sha256": "b610ea11fd4492e54a6c40da6244f0dec957b038ff8713f63bbffa3d6a627025"
+    "sha256": "00958d7e4025f139a2db19139de6cbbfc96d0b277ef65dcfefadcc7c6c13005a"
   },
   "279": {
     "certificate_id": "ABCRA-2013-279",
@@ -1181,7 +1181,7 @@
     "verify_url": "https://abcresearchalert.com/2013/8/",
     "doi": "10.18034/ra.v1i3.279",
     "status": "published",
-    "sha256": "a0cd77a8546d8cd1c152400a941c2ac94f4b48a59356cb22b39ad430bda41364"
+    "sha256": "ed225bb4f24f1d400b7c3bdefd7a791498fbf8b4e23c75a268cf47edf1275d64"
   },
   "278": {
     "certificate_id": "ABCRA-2013-278",
@@ -1189,7 +1189,7 @@
     "verify_url": "https://abcresearchalert.com/2013/5/",
     "doi": "10.18034/ra.v1i2.278",
     "status": "published",
-    "sha256": "49b6038cb1130d195b27d66a51d3d23d17509a6346c7c052506705a45c622ebc"
+    "sha256": "335e7846983aa4fef56a0acc21486b43a0c56ee7c194ef30d9a0c4894373b390"
   },
   "277": {
     "certificate_id": "ABCRA-2013-277",
@@ -1197,7 +1197,7 @@
     "verify_url": "https://abcresearchalert.com/2013/4/",
     "doi": "10.18034/ra.v1i2.277",
     "status": "published",
-    "sha256": "9379dd41a56841c764cfe5b0d4d378efbc59bf7f1a6b38657b7b9fe2549ed9a1"
+    "sha256": "0366f5b74c2ec93233a7d837b6939348923bfffab06437c3c2c2408766966aca"
   },
   "276": {
     "certificate_id": "ABCRA-2013-276",
@@ -1205,7 +1205,7 @@
     "verify_url": "https://abcresearchalert.com/2013/6/",
     "doi": "10.18034/ra.v1i2.276",
     "status": "published",
-    "sha256": "25ec445a04f34582584e42d5fc7a5bb5454654e0ea0245c7b379624e75db50d7"
+    "sha256": "2c92e5ce9c965bc8953d54d5654fd814d932d9b6316832e1b9196f1cb8e00f64"
   },
   "245": {
     "certificate_id": "ABCRA-2013-245",
@@ -1213,7 +1213,7 @@
     "verify_url": "https://abcresearchalert.com/2013/3/",
     "doi": "10.18034/ra.v1i1.245",
     "status": "published",
-    "sha256": "bb2d7d366b971fb4e3c421f874c314e13572d6d194ee55a4efa16de1af719bc1"
+    "sha256": "f6a5ba29f89d2ce4d55941b5d38d337d238dccf401c91d1ba5f5ff137e17fe59"
   },
   "244": {
     "certificate_id": "ABCRA-2013-244",
@@ -1221,7 +1221,7 @@
     "verify_url": "https://abcresearchalert.com/2013/2/",
     "doi": "10.18034/ra.v1i1.244",
     "status": "published",
-    "sha256": "1f4a18897e662019cabc9ee0ee44f3a334220c50743e4e47a28e9efda2614f3a"
+    "sha256": "c18e951a7f72ccd06431b51d810a8453465430ef7bd0d346b08d750cef37898e"
   },
   "243": {
     "certificate_id": "ABCRA-2013-243",
@@ -1229,6 +1229,6 @@
     "verify_url": "https://abcresearchalert.com/2013/1/",
     "doi": "10.18034/ra.v1i1.243",
     "status": "published",
-    "sha256": "7babe7315463738c5366c3dc48ffe2733451a4f0e6bc4233f16c972e084fd7a1"
+    "sha256": "dbb769b913ca338772b22ce9eb8ca984583709f048dd23b2b0b1296cb61409f8"
   }
 }
