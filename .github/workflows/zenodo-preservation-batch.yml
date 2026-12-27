@@ -11,6 +11,7 @@ on:
           - audit
           - publish
           - diagnose
+          - resume669
       limit:
         description: "Maximum new records to attempt (1-152)"
         required: true
