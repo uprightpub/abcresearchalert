@@ -66,8 +66,15 @@ def owned(token):
         if len(x)<100: return records
     raise ValueError("account scan incomplete")
 def main():
-    p=argparse.ArgumentParser();p.add_argument("--operation",choices=["audit","publish"],default="audit");p.add_argument("--limit",type=int,default=1);args=p.parse_args()
+    p=argparse.ArgumentParser();p.add_argument("--operation",choices=["audit","publish","diagnose"],default="audit");p.add_argument("--limit",type=int,default=1);args=p.parse_args()
     if not 1<=args.limit<=152: raise ValueError("invalid batch limit")
+    if args.operation=="diagnose":
+        token=os.environ.get("ZENODO_PUBLISH_TOKEN","").strip()
+        if not token: raise ValueError("missing token")
+        for path in ("/api/records/25675388/draft","/api/records/25675184"):
+            r=api(path,token)
+            print(json.dumps({"path":path,"pids":r.get("pids"),"doi":r.get("doi"),"id":r.get("id"),"publisher":r.get("metadata",{}).get("publisher"),"journal":r.get("custom_fields",{}).get("journal:journal")},ensure_ascii=False))
+        return
     raw=json.loads((SITE/"data/articles.json").read_text());rows=raw if isinstance(raw,list) else raw["articles"]
     counts={}; results=[]; valid=[]
     def log(r,status,**details):

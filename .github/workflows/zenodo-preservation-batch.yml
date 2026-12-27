@@ -10,6 +10,7 @@ on:
         options:
           - audit
           - publish
+          - diagnose
       limit:
         description: "Maximum new records to attempt (1-152)"
         required: true
