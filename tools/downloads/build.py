@@ -79,6 +79,18 @@ for p in root.rglob("*.html"):
         s=etree.SubElement(doc.find("head"),"script",src=rel(p,"assets/download-tracking.js"),defer="defer",attrib={"data-pdf-tracker":"true","data-source":rel(p,"data/download-statistics.json")});s.text=" "
     result='<!doctype html>\n'+html.tostring(doc,encoding="unicode",method="html")
     if raw!=result:p.write_text(result,encoding="utf-8")
+# Publish the notice before enabling client tracking.
+if endpoint:
+    p=root/"privacy/index.html"; doc=html.parse(str(p)).getroot()
+    for old in doc.xpath('//*[@data-download-privacy]'):old.drop_tree()
+    target=doc.xpath('//div[contains(concat(" ",normalize-space(@class)," ")," info-content ")]/div[contains(concat(" ",normalize-space(@class)," ")," panel ")]')
+    assert len(target)==1
+    section=etree.SubElement(target[0],"section",attrib={"data-download-privacy":"true"})
+    etree.SubElement(section,"h2").text="Article download statistics"
+    etree.SubElement(section,"p").text="To understand use of the journal, PDF link requests on this website are counted using a Cloudflare Worker. Request IP address and browser user-agent are processed transiently to create a keyed pseudonymous event identifier and deduplicate requests in 30-minute UTC intervals. The statistics database stores only that identifier, article ID and UTC month; raw IP addresses and user-agent strings are not stored there. No tracking cookies are set by this service."
+    etree.SubElement(section,"p").text="Public statistics are monthly aggregate counts of PDF link requests, not completed downloads or COUNTER-compliant metrics. Direct PDF access, blocked JavaScript and filtered automated requests may not be counted. Historical OJS statistics remain separate. Cloudflare processes requests as infrastructure provider."
+    p.write_text('<!doctype html>\n'+html.tostring(doc,encoding="unicode",method="html"),encoding="utf-8")
+
 report={"articles":len(ids),"historical_totals":sum(s["historical_total"] is not None for s in stats.values()),"articles_with_monthly_data":sum(bool(s["months"]) for s in stats.values()),"verified_month_rows":sum(len(s["months"]) for s in stats.values()),"live_tracking_configured":bool(endpoint)}
 (root/"data/download-statistics-audit.json").write_text(json.dumps(report,indent=2)+"\n")
 print("DOWNLOAD_STATS_AUDIT",json.dumps(report))

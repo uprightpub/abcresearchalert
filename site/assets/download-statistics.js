@@ -25,7 +25,12 @@ async function init(){
  }
  mount.replaceChildren();
  const series=[{key:'ojs',label:'Historical OJS downloads',months:a.months}];
- if(live&&live.months)series.push({key:'live',label:'New site PDF link requests',months:live.months});
+ if(live&&live.article_id===id&&live.months){
+  const months={...live.months}, current=new Date().toISOString().slice(0,7), start=data.live_start.slice(0,7);
+  if(current>=start&&months[current]===undefined)months[current]=0;
+  series.push({key:'live',label:'New site PDF link requests',months});
+  mount.append(make('p','Live tracking since '+data.live_start+' (UTC). Counts are PDF link requests, not completed downloads. The first month may be partial.','stats-note'));
+ }else if(data.live_endpoint&&a.pdf_available){mount.append(make('p','Live statistics temporarily unavailable. Historical counts are unaffected.','stats-note'))}
  const usable=series.filter(s=>Object.keys(s.months).length);
  if(!usable.length){mount.append(make('p','Monthly download data is not yet available. The historical total above is retained without estimating missing months.','stats-note'));return}
  const controls=make('div',undefined,'stats-controls'), source=make('select'), year=make('select'), graph=make('div');

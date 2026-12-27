@@ -79,7 +79,24 @@ for f in root.rglob('*.html'):
  for u in d.xpath('//meta[translate(@http-equiv,"ABCDEFGHIJKLMNOPQRSTUVWXYZ","abcdefghijklmnopqrstuvwxyz")="refresh"]/@content'):
   m=re.search(r'url=(.*)',u,re.I)
   if m:check(local(f,m.group(1).strip()) .exists(),f'{f.relative_to(root)} redirect broken')
-# Canonical main pages only; no aliases in sitemap. Keep preview noindex until verified cutover.
+# Canonical main pages only; no aliases in sitemap. Production indexing is explicit.
+cfg=json.loads(Path('tools/downloads/config.json').read_text())
+production=bool(cfg.get('production_cutover'))
+if production:
+ for f in root.rglob('*.html'):
+  d=doc(f).getroot(); changed=False
+  for node in d.xpath('//*[contains(concat(" ",normalize-space(@class)," ")," preview ")]'):
+   if 'Archive migration preview' in node.text_content():node.drop_tree();changed=True
+  rel=f.parent.relative_to(root).as_posix()
+  expected=base+('' if rel=='.' else rel+'/')
+  canonical=(f.name=='index.html' and rel!='search' and d.xpath('//link[@rel="canonical"]/@href')==[expected] and not d.xpath('//meta[@http-equiv="refresh"]') and not re.fullmatch(r'article/(view|download)/\d+/\d+',rel))
+  if canonical:
+   for node in d.xpath('//meta[@name="robots"]'):
+    if 'noindex' in node.get('content','').lower():node.set('content','index,follow');changed=True
+   check(not any('noindex' in x.lower() for x in d.xpath('//meta[@name="robots"]/@content')),str(f)+' noindex')
+  if changed:f.write_text('<!doctype html>\n'+html.tostring(d,encoding='unicode',method='html'),encoding='utf-8')
+check(not production or bool(cfg.get('live_endpoint')),'Production tracking configuration')
+
 urls=[]
 for f in root.rglob('index.html'):
  d=doc(f); canon=d.xpath('//link[@rel="canonical"]/@href')
@@ -92,7 +109,7 @@ for url in sorted(set(urls)):
  item=etree.SubElement(sitemap,'{http://www.sitemaps.org/schemas/sitemap/0.9}url')
  etree.SubElement(item,'{http://www.sitemaps.org/schemas/sitemap/0.9}loc').text=url
 (root/'sitemap.xml').write_bytes(etree.tostring(sitemap,xml_declaration=True,encoding='UTF-8',pretty_print=True))
-(root/'robots.txt').write_text('User-agent: *\nAllow: /\n',encoding='utf-8')
+(root/'robots.txt').write_text('User-agent: *\nAllow: /\n'+('Sitemap: '+base+'sitemap.xml\n' if production else ''),encoding='utf-8')
 counts['sitemap_urls']=len(urls)
 check(len(urls)>=154+37,'Incomplete sitemap')
 check(all(base+x['short_path'] in urls for x in articles),'Short article URLs missing from sitemap')
@@ -102,7 +119,7 @@ check('Managing Editor' in edit.xpath('//h2/text()'),'Managing Editor heading mi
 check(not re.search(r'Journal Admin(?:istration)?\b',' '.join(edit.xpath('//main//text()'))),'Old editorial role still present')
 home=doc(root/'index.html')
 check([len(x.xpath('.//article')) for x in home.xpath('//*[@role="tabpanel"]')]==[8,8,8],'Homepage article lists')
-report={'status':'pass' if not errors else 'fail','checks':counts,'exceptions':warnings,'errors':errors,'preview_indexing':'noindex until custom domain and HTTPS are verified','doi_source':'Crossref snapshot matched to archived DOI, not a fresh per-DOI resolution test','pdf_source':'SHA256 comparison against original import manifest'}
+report={'status':'pass' if not errors else 'fail','checks':counts,'exceptions':warnings,'errors':errors,'preview_indexing':'production canonical pages indexable; legacy aliases retain noindex' if production else 'noindex until custom domain and HTTPS are verified','doi_source':'Crossref snapshot matched to archived DOI, not a fresh per-DOI resolution test','pdf_source':'SHA256 comparison against original import manifest'}
 (root/'data/final-audit.json').write_text(json.dumps(report,indent=2),encoding='utf-8')
 print(json.dumps(report,indent=2),flush=True)
 if errors:raise SystemExit(1)

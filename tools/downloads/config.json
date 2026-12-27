@@ -1,4 +1,5 @@
 {
-  "live_endpoint": "",
-  "live_start": ""
+  "live_endpoint": "https://abcra-download-statistics.abcreorg.workers.dev",
+  "live_start": "2026-12-27",
+  "production_cutover": true
 }

@@ -53,3 +53,22 @@ jobs:
     steps:
       - uses: actions/deploy-pages@v4
         id: deployment
+  public-audit:
+    needs: deploy
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install lxml
+      - name: Verify live articles, PDF checksums, DOI resolution, CORS and sitemap
+        run: python tools/downloads/live-audit.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: production-technical-audit
+          path: live-audit.json
