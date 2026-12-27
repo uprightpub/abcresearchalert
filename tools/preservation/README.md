@@ -30,7 +30,7 @@ No credentials are stored in this repository.
 ## Status
 
 - LOCKSS: enquiry pending; no acceptance confirmed.
-- Zenodo: authenticated via a draft-only repository secret; one pilot draft verified; public publication and remaining article deposits pending.
+- Zenodo: authenticated via a draft-only repository secret; one pilot draft verified; pilot publicly published and remaining article deposits pending.
 - The inventory's `not_deposited` value means this workflow has not deposited the record;
   it does not assert that no previously existing external copy exists.
 
@@ -49,4 +49,8 @@ The real pilot PDF and metadata passed offline and live API checks. The first au
 - Draft: https://zenodo.org/uploads/25675184 (unpublished; access requires account).
 - Successful workflow: https://github.com/uprightpub/abcresearchalert/actions/runs/52052634770
 - PDF: 596,886 bytes, checksum verified, 10 pages previewed; CC BY-NC 4.0 confirmed in the source PDF and draft. Original publisher, volume, issue, pages, ISSN and copyright verified in preview.
-- Preview displays a separate Zenodo concept DOI that it says may be registered when the first version is published. Do not publish or batch-deposit without resolution of the publisher's DOI preference and rights review. The original DOI has not been changed; no public record has been published by this workflow.
+- Preview displays a separate Zenodo concept DOI that it says may be registered when the first version is published. Do not publish or batch-deposit without resolution of the publisher's DOI preference and rights review. The original DOI has not been changed. The pilot has now been publicly published after explicit approval.
+
+## Published pilot and batch authorization
+
+Article 677 published at https://zenodo.org/records/25675184. Public preview verified the original Crossref DOI, original citation and license; no Zenodo concept DOI is displayed, and new version is disabled. A temporary separately authorized publish token (`ZENODO_PUBLISH_TOKEN`) is used only for ABC Research Alert batch and must be revoked afterwards. The batch validates the source PDF checksum and individual license or supporting PDF license plus journal policy; uncertain records remain for review. It uses each journal-assigned DOI as an external PID and never reserves an alternative DOI. The batch stops on an uncertain create or publish outcome.

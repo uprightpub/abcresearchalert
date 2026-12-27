@@ -1,0 +1,50 @@
+name: Zenodo preservation batch
+on:
+  workflow_dispatch:
+    inputs:
+      operation:
+        description: "Audit without external changes or publish eligible articles"
+        required: true
+        default: audit
+        type: choice
+        options:
+          - audit
+          - publish
+      limit:
+        description: "Maximum new records to attempt (1-152)"
+        required: true
+        default: "1"
+        type: string
+permissions:
+  contents: read
+concurrency:
+  group: zenodo-preservation-pilot
+  cancel-in-progress: false
+jobs:
+  batch:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verify PDF extraction tool
+        run: |
+          if ! command -v pdftotext >/dev/null; then
+            sudo apt-get update
+            sudo apt-get install -y poppler-utils
+          fi
+      - name: Audit or publish eligible records
+        env:
+          OPERATION: ${{ inputs.operation }}
+          MAX_RECORDS: ${{ inputs.limit }}
+          ZENODO_PUBLISH_TOKEN: ${{ secrets.ZENODO_PUBLISH_TOKEN }}
+        run: python3 tools/preservation/zenodo_batch.py --operation "$OPERATION" --limit "$MAX_RECORDS"
+      - name: Save report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: zenodo-batch-report
+          path: zenodo-batch-report.json
+          if-no-files-found: warn
