@@ -29,8 +29,13 @@
         }
       ],
       "license_status": "explicit_cc_by_nc_4_0",
-      "deposit_status": "not_deposited",
-      "reason": null
+      "deposit_status": "verified_unpublished_draft",
+      "reason": null,
+      "zenodo_draft_id": 25675184,
+      "zenodo_draft_url": "https://zenodo.org/uploads/25675184",
+      "verified_date": "2026-12-27",
+      "workflow_run": 52052634770,
+      "publication_status": "paused_pending_concept_doi_review"
     },
     {
       "article_id": "669",

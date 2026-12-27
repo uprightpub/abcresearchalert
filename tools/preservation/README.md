@@ -3,8 +3,7 @@
 Journal: ABC Research Alert (e-ISSN 2413-5224); publisher: Asian Business Consortium.
 Website: https://abcresearchalert.com/; source archive 2013–2025.
 
-This directory is an internal preparation inventory only. It does not indicate acceptance
-by LOCKSS or any deposit/publication at Zenodo. The website and DOI registrations are unchanged.
+This directory tracks preservation preparation and the verified Zenodo pilot draft. It does not indicate acceptance by LOCKSS or public publication at Zenodo. The website and DOI registrations are unchanged.
 
 ## Global LOCKSS Network
 
@@ -31,7 +30,7 @@ No credentials are stored in this repository.
 ## Status
 
 - LOCKSS: enquiry pending; no acceptance confirmed.
-- Zenodo: inventory ready; account authentication and pilot draft pending.
+- Zenodo: authenticated via a draft-only repository secret; one pilot draft verified; public publication and remaining article deposits pending.
 - The inventory's `not_deposited` value means this workflow has not deposited the record;
   it does not assert that no previously existing external copy exists.
 
@@ -42,4 +41,12 @@ No credentials are stored in this repository.
 3. In Actions, select **Zenodo preservation pilot**, run from main with `validate` for an offline check, or `create-draft` to create one unpublished draft (article 677 only).
 4. Inspect the draft, existing DOI, uploaded PDF, authors, rights and metadata before any manual publication. An existing account draft/public record or API error stops the workflow without automatically creating another deposit. A draft may exist after an interrupted upload: inspect it rather than retrying blindly.
 
-The real pilot PDF and metadata passed local offline integrity checks. The network path has not been exercised with a real token. No Zenodo deposit or publication has been performed by this setup. No website content has changed.
+The real pilot PDF and metadata passed offline and live API checks. The first authenticated workflow run succeeded on 2026-12-27. No website content has changed.
+
+## Verified pilot — 2026-12-27
+
+- Article 677: existing Crossref DOI `10.18034/ra.v13i1.677` retained.
+- Draft: https://zenodo.org/uploads/25675184 (unpublished; access requires account).
+- Successful workflow: https://github.com/uprightpub/abcresearchalert/actions/runs/52052634770
+- PDF: 596,886 bytes, checksum verified, 10 pages previewed; CC BY-NC 4.0 confirmed in the source PDF and draft. Original publisher, volume, issue, pages, ISSN and copyright verified in preview.
+- Preview displays a separate Zenodo concept DOI that it says may be registered when the first version is published. Do not publish or batch-deposit without resolution of the publisher's DOI preference and rights review. The original DOI has not been changed; no public record has been published by this workflow.
