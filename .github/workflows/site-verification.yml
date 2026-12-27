@@ -1,0 +1,32 @@
+name: Publish search ownership verification
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'site/BingSiteAuth.xml'
+      - '.github/workflows/site-verification.yml'
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: abc-archive
+  cancel-in-progress: false
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+  deploy:
+    needs: prepare
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+    steps:
+      - uses: actions/deploy-pages@v4
