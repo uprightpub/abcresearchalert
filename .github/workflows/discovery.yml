@@ -1,0 +1,132 @@
+name: ABCRA discovery and preservation
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'tools/discovery/**'
+      - '.github/workflows/discovery.yml'
+      - 'site/data/articles.json'
+  workflow_run:
+    workflows: ["Redesign and deploy ABC Research Alert", "Publish article download statistics", "Publish verified Zenodo preservation links"]
+    types: [completed]
+    branches: [main]
+  schedule:
+    - cron: '37 2 * * *'
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: abc-archive
+  cancel-in-progress: false
+jobs:
+  prepare:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install lxml
+      - name: Add article-specific Scholar links and IndexNow verification
+        run: |
+          key=$(cat tools/discovery/indexnow-key.txt)
+          cp tools/discovery/indexnow-key.txt "site/$key.txt"
+          python tools/discovery/site-links.py
+          python tools/final-audit.py
+      - name: Commit verified navigation
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site
+          if ! git diff --cached --quiet; then
+            git commit -m "Publish article-specific research discovery navigation"
+            git push origin HEAD:main
+          fi
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+  deploy:
+    needs: prepare
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/deploy-pages@v4
+        id: deployment
+  services:
+    needs: deploy
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install requests internetarchive lxml
+      - name: Submit changed URLs, check scholarly indexes and preservation records
+        env:
+          IA_ACCESS_KEY: ${{ secrets.IA_ACCESS_KEY }}
+          IA_SECRET_KEY: ${{ secrets.IA_SECRET_KEY }}
+          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
+          SEMANTIC_SCHOLAR_API_KEY: ${{ secrets.SEMANTIC_SCHOLAR_API_KEY }}
+        run: python tools/discovery/services.py
+      - name: Preserve discovery audit evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: discovery-audit
+          path: site/data/discovery-status.json
+      - name: Publish only verified external record links
+        run: |
+          python tools/discovery/site-links.py
+          python tools/final-audit.py
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site
+          if ! git diff --cached --quiet; then
+            git commit -m "Save discovery audit and verified record links"
+            git push origin HEAD:main
+          fi
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          name: discovery-verified-pages
+          path: site
+  publish-verified:
+    needs: services
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/deploy-pages@v4
+        id: deployment
+        with:
+          artifact_name: discovery-verified-pages
+  public-audit:
+    if: github.event_name != 'schedule'
+    needs: publish-verified
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install lxml
+      - name: Check production URLs, PDF checksums, DOI resolution and tracking service
+        run: python tools/downloads/live-audit.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: production-technical-audit
+          path: live-audit.json
