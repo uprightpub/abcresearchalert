@@ -22,7 +22,7 @@ All 117 new entries from the terminal batch were matched to the inventory, with 
 - Global LOCKSS: enquiry pending; inclusion not confirmed.
 
 ## Website navigation
-The preservation-links workflow uses the verified inventory to add the article-specific **View on Zenodo** link in the Full text sidebar only, below Download Certificate. It checks article ID, DOI, canonical URL, PDF manifest checksum, unique destination, and new-tab link attributes. Unverified articles have no Zenodo button. Original article URLs, PDFs, DOI metadata, and homepage remain unchanged. The Digital Preservation page explains verified coverage and does not claim complete preservation.
+The preservation-links workflow uses the verified inventory to add the article-specific **View on Zenodo** link in the Full text sidebar only, below Download Certificate. It checks article ID, DOI, canonical URL, PDF manifest checksum, unique destination, and new-tab link attributes. Unverified articles have no Zenodo button. Original article URLs, PDFs, and DOI metadata remain unchanged. The homepage sidebar and footer show the verified count and link to the Digital Preservation page, which explains coverage and lists only verified Zenodo records. The Zenodo wordmark is sourced from Zenodo's official logo collection (https://about.zenodo.org/); its use identifies the preservation repository, not an endorsement.
 
 ## Future deposits
 The batch workflow checks original article metadata, PDF integrity, license evidence, existing records, and the explicit original DOI. It fails closed on uncertain outcomes. Do not create a replacement DOI or retry blindly. A new limited publishing token requires explicit authorization; revoke upon completion. Never put credentials in files or logs.

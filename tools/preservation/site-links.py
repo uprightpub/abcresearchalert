@@ -70,15 +70,71 @@ def patch_page(path,a,route,row):
     assert doc.xpath('//a['+has_class("zenodo-button")+']/@href')==([row["zenodo_record_url"]] if row else [])
     write_doc(path,doc)
 
-def update_policy(count):
+def add_style(doc,path):
+    head=doc.find("head")
+    for link in head.xpath('./link[@data-preservation-style]'): link.drop_tree()
+    style=os.path.relpath(ROOT/CSS,path.parent).replace(os.sep,"/")
+    etree.SubElement(head,"link",rel="stylesheet",href=style,attrib={"data-preservation-style":"true"})
+
+def logo(parent,src,href):
+    a=etree.SubElement(parent,"a",href=href,attrib={"class":"zenodo-brand","aria-label":"Browse verified Zenodo preservation records"})
+    etree.SubElement(a,"img",src=src,alt="Zenodo",width="110",height="40",loading="lazy")
+    return a
+
+def update_home(count):
+    path=ROOT/"index.html"; doc=html.parse(str(path)).getroot()
+    add_style(doc,path)
+    for old in doc.xpath('//*[@data-zenodo-home]'): old.drop_tree()
+    rails=doc.xpath('//aside['+has_class("journal-rail")+']')
+    assert len(rails)==1
+    section=etree.SubElement(rails[0],"section",attrib={"class":"rail-section zenodo-home","data-zenodo-home":"sidebar"})
+    etree.SubElement(section,"h2").text="Digital Preservation"
+    archive="preservation/#zenodo-archive"
+    logo(section,"assets/journal/zenodo.svg",archive)
+    etree.SubElement(section,"p").text=f"{count} verified articles are archived in Zenodo for long-term digital preservation."
+    etree.SubElement(section,"a",href=archive,attrib={"class":"zenodo-archive-link"}).text="View Digital Archive ↗"
+    footer=doc.xpath('//footer/div['+has_class("footer-grid")+']/div[1]')
+    assert len(footer)==1
+    block=etree.SubElement(footer[0],"div",attrib={"class":"zenodo-footer","data-zenodo-home":"footer"})
+    etree.SubElement(block,"h3").text="Digital Preservation"
+    logo(block,"assets/journal/zenodo.svg",archive)
+    etree.SubElement(block,"p").text=f"{count} verified articles preserved in Zenodo."
+    etree.SubElement(block,"a",href=archive,attrib={"class":"zenodo-archive-link"}).text="View Digital Archive ↗"
+    assert len(doc.xpath('//*[@data-zenodo-home]'))==2
+    assert len(doc.xpath('//a[@class="discovery-card"]'))==8
+    write_doc(path,doc)
+
+def update_policy(approved,inventory):
+    count=len(approved)
+    audit=inventory["preservation_audit"]
+    total=audit["source_records"]
+    review=audit["license_review_required"]
+    excluded=audit["excluded_missing_pdf_or_doi_or_retracted"]
+    pending=total-count-review-excluded
+    assert pending>=0
     p=ROOT/"preservation/index.html"; d=html.parse(str(p)).getroot()
+    add_style(d,p)
     content=d.xpath('//div['+has_class("info-content")+']/div['+has_class("panel")+']')
     assert len(content)==1
     for n in content[0].xpath('.//*[@data-zenodo-policy]'):n.drop_tree()
-    section=etree.SubElement(content[0],"section",attrib={"data-zenodo-policy":"true"})
-    etree.SubElement(section,"h2").text="Zenodo preservation"
-    etree.SubElement(section,"p").text=f"ABC Research Alert maintains verified preservation copies of {count} archived articles in Zenodo. Each deposited article retains its original Crossref DOI and is available under the verified article license. The View on Zenodo link on the article page provides direct access to its preservation copy."
-    etree.SubElement(section,"p").text="Articles without a Zenodo link have not yet been confirmed for deposit. This does not change the original journal publication or its DOI."
+    section=etree.SubElement(content[0],"section",id="zenodo-archive",attrib={"data-zenodo-policy":"true","class":"zenodo-policy"})
+    etree.SubElement(section,"h2").text="Zenodo Digital Preservation"
+    brand=etree.SubElement(section,"a",href="https://about.zenodo.org/",target="_blank",rel="noopener noreferrer",attrib={"class":"zenodo-brand","aria-label":"About Zenodo (opens in a new tab)"})
+    etree.SubElement(brand,"img",src="../assets/journal/zenodo.svg",alt="Zenodo",width="110",height="40",loading="lazy")
+    etree.SubElement(section,"p").text="ABC Research Alert deposits eligible published articles in Zenodo as an additional preservation copy, supporting long-term access to the scholarly record. The journal remains the original publisher; the preservation record retains the original Crossref DOI and applicable verified article license."
+    etree.SubElement(section,"h3").text="Verified preservation coverage"
+    etree.SubElement(section,"p").text=f"As of {audit['date']}, {count} of {total} archive articles have verified public Zenodo records. {review} require article-specific license review and {excluded} are excluded because of retraction or missing DOI/PDF."
+    if pending:
+        etree.SubElement(section,"p").text=f"{pending} further articles are not yet verified as publicly deposited."
+    etree.SubElement(section,"p").text="The journal verifies article metadata, original DOI, preservation record URL and source PDF integrity before displaying a Zenodo link. Future eligible articles may be deposited after these checks. Articles without a View on Zenodo link are not represented as verified deposits."
+    etree.SubElement(section,"p").text="The View on Zenodo link on each eligible article page opens its public preservation record. The original journal article remains the version of record."
+    details=etree.SubElement(section,"details",attrib={"class":"zenodo-record-list"})
+    etree.SubElement(details,"summary").text=f"Browse verified Zenodo records ({count})"
+    ul=etree.SubElement(details,"ul")
+    for row in sorted(approved.values(),key=lambda r:(r["publication_date"],int(r["article_id"])),reverse=True):
+        li=etree.SubElement(ul,"li")
+        etree.SubElement(li,"a",href=row["zenodo_record_url"],target="_blank",rel="noopener noreferrer").text=row["title"]
+    assert len(details.xpath('.//a'))==count
     write_doc(p,d)
 
 def main():
@@ -93,7 +149,9 @@ def main():
         counts["canonical_articles_with_zenodo_link" if row else "canonical_articles_without_zenodo_link"]+=1
     assert counts["canonical_articles_with_zenodo_link"]==len(approved)
     assert counts["pages_with_verified_zenodo_link"]==2*len(approved)
-    update_policy(len(approved))
+    assert (ROOT/'assets/journal/zenodo.svg').is_file()
+    update_home(len(approved))
+    update_policy(approved,inventory)
     report={"status":"pass","inventory_date":inventory["preservation_audit"]["date"],"counts":dict(counts),
         "unique_doi_mappings":len(approved),"unique_zenodo_records":len(approved),
         "unlinked_license_review":inventory["preservation_audit"]["license_review_required"],
