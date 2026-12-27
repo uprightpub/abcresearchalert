@@ -158,9 +158,16 @@
         }
       ],
       "license_status": "explicit_cc_by_nc_4_0",
-      "deposit_status": "not_deposited",
+      "deposit_status": "published_verified",
       "reason": null,
-      "audit_status": "eligible_pending_publication"
+      "audit_status": "published_verified",
+      "publication_status": "published_verified",
+      "zenodo_record_id": 25675745,
+      "zenodo_record_url": "https://zenodo.org/records/25675745",
+      "verified_date": "2026-12-27",
+      "workflow_run": 52055858793,
+      "license_evidence": "individual-metadata",
+      "verification_method": "Workflow public records API DOI check and unauthenticated public HTML check; original DOI retained."
     },
     {
       "article_id": "667",
@@ -186,9 +193,16 @@
         }
       ],
       "license_status": "explicit_cc_by_nc_4_0",
-      "deposit_status": "not_deposited",
+      "deposit_status": "published_verified",
       "reason": null,
-      "audit_status": "eligible_pending_publication"
+      "audit_status": "published_verified",
+      "publication_status": "published_verified",
+      "zenodo_record_id": 25675749,
+      "zenodo_record_url": "https://zenodo.org/records/25675749",
+      "verified_date": "2026-12-27",
+      "workflow_run": 52055858793,
+      "license_evidence": "individual-metadata",
+      "verification_method": "Workflow public records API DOI check and unauthenticated public HTML check; original DOI retained."
     },
     {
       "article_id": "664",
@@ -212,9 +226,16 @@
         }
       ],
       "license_status": "explicit_cc_by_nc_4_0",
-      "deposit_status": "not_deposited",
+      "deposit_status": "published_verified",
       "reason": null,
-      "audit_status": "eligible_pending_publication"
+      "audit_status": "published_verified",
+      "publication_status": "published_verified",
+      "zenodo_record_id": 25675753,
+      "zenodo_record_url": "https://zenodo.org/records/25675753",
+      "verified_date": "2026-12-27",
+      "workflow_run": 52055858793,
+      "license_evidence": "individual-metadata",
+      "verification_method": "Workflow public records API DOI check and unauthenticated public HTML check; original DOI retained."
     },
     {
       "article_id": "658",
@@ -239,9 +260,16 @@
         }
       ],
       "license_status": "explicit_cc_by_nc_4_0",
-      "deposit_status": "not_deposited",
+      "deposit_status": "published_verified",
       "reason": null,
-      "audit_status": "eligible_pending_publication"
+      "audit_status": "published_verified",
+      "publication_status": "published_verified",
+      "zenodo_record_id": 25675759,
+      "zenodo_record_url": "https://zenodo.org/records/25675759",
+      "verified_date": "2026-12-27",
+      "workflow_run": 52055858793,
+      "license_evidence": "individual-metadata",
+      "verification_method": "Workflow public records API DOI check and unauthenticated public HTML check; original DOI retained."
     },
     {
       "article_id": "657",
@@ -264,9 +292,16 @@
         }
       ],
       "license_status": "explicit_cc_by_nc_4_0",
-      "deposit_status": "not_deposited",
+      "deposit_status": "published_verified",
       "reason": null,
-      "audit_status": "eligible_pending_publication"
+      "audit_status": "published_verified",
+      "publication_status": "published_verified",
+      "zenodo_record_id": 25675763,
+      "zenodo_record_url": "https://zenodo.org/records/25675763",
+      "verified_date": "2026-12-27",
+      "workflow_run": 52055858793,
+      "license_evidence": "individual-metadata",
+      "verification_method": "Workflow public records API DOI check and unauthenticated public HTML check; original DOI retained."
     },
     {
       "article_id": "656",
@@ -290,9 +325,16 @@
         }
       ],
       "license_status": "explicit_cc_by_nc_4_0",
-      "deposit_status": "not_deposited",
+      "deposit_status": "published_verified",
       "reason": null,
-      "audit_status": "eligible_pending_publication"
+      "audit_status": "published_verified",
+      "publication_status": "published_verified",
+      "zenodo_record_id": 25675766,
+      "zenodo_record_url": "https://zenodo.org/records/25675766",
+      "verified_date": "2026-12-27",
+      "workflow_run": 52055858793,
+      "license_evidence": "individual-metadata",
+      "verification_method": "Workflow public records API DOI check and unauthenticated public HTML check; original DOI retained."
     },
     {
       "article_id": "652",
@@ -316,9 +358,16 @@
         }
       ],
       "license_status": "explicit_cc_by_nc_4_0",
-      "deposit_status": "not_deposited",
+      "deposit_status": "published_verified",
       "reason": null,
-      "audit_status": "eligible_pending_publication"
+      "audit_status": "published_verified",
+      "publication_status": "published_verified",
+      "zenodo_record_id": 25675771,
+      "zenodo_record_url": "https://zenodo.org/records/25675771",
+      "verified_date": "2026-12-27",
+      "workflow_run": 52055858793,
+      "license_evidence": "individual-metadata",
+      "verification_method": "Workflow public records API DOI check and unauthenticated public HTML check; original DOI retained."
     },
     {
       "article_id": "647",
@@ -341,9 +390,16 @@
         }
       ],
       "license_status": "explicit_cc_by_nc_4_0",
-      "deposit_status": "not_deposited",
+      "deposit_status": "published_verified",
       "reason": null,
-      "audit_status": "eligible_pending_publication"
+      "audit_status": "published_verified",
+      "publication_status": "published_verified",
+      "zenodo_record_id": 25675780,
+      "zenodo_record_url": "https://zenodo.org/records/25675780",
+      "verified_date": "2026-12-27",
+      "workflow_run": 52055858793,
+      "license_evidence": "individual-metadata",
+      "verification_method": "Workflow public records API DOI check and unauthenticated public HTML check; original DOI retained."
     },
     {
       "article_id": "646",
@@ -367,9 +423,16 @@
         }
       ],
       "license_status": "explicit_cc_by_nc_4_0",
-      "deposit_status": "not_deposited",
+      "deposit_status": "published_verified",
       "reason": null,
-      "audit_status": "eligible_pending_publication"
+      "audit_status": "published_verified",
+      "publication_status": "published_verified",
+      "zenodo_record_id": 25675785,
+      "zenodo_record_url": "https://zenodo.org/records/25675785",
+      "verified_date": "2026-12-27",
+      "workflow_run": 52055858793,
+      "license_evidence": "individual-metadata",
+      "verification_method": "Workflow public records API DOI check and unauthenticated public HTML check; original DOI retained."
     },
     {
       "article_id": "653",
@@ -394,9 +457,16 @@
         }
       ],
       "license_status": "explicit_cc_by_nc_4_0",
-      "deposit_status": "not_deposited",
+      "deposit_status": "published_verified",
       "reason": null,
-      "audit_status": "eligible_pending_publication"
+      "audit_status": "published_verified",
+      "publication_status": "published_verified",
+      "zenodo_record_id": 25675787,
+      "zenodo_record_url": "https://zenodo.org/records/25675787",
+      "verified_date": "2026-12-27",
+      "workflow_run": 52055858793,
+      "license_evidence": "individual-metadata",
+      "verification_method": "Workflow public records API DOI check and unauthenticated public HTML check; original DOI retained."
     },
     {
       "article_id": "644",
@@ -421,9 +491,16 @@
         }
       ],
       "license_status": "journal_policy_review",
-      "deposit_status": "not_deposited",
+      "deposit_status": "published_verified",
       "reason": null,
-      "audit_status": "eligible_pending_publication"
+      "audit_status": "published_verified",
+      "publication_status": "published_verified",
+      "zenodo_record_id": 25675791,
+      "zenodo_record_url": "https://zenodo.org/records/25675791",
+      "verified_date": "2026-12-27",
+      "workflow_run": 52055858793,
+      "license_evidence": "pdf-and-journal-policy",
+      "verification_method": "Workflow public records API DOI check and unauthenticated public HTML check; original DOI retained."
     },
     {
       "article_id": "643",
@@ -453,9 +530,16 @@
         }
       ],
       "license_status": "journal_policy_review",
-      "deposit_status": "not_deposited",
+      "deposit_status": "published_verified",
       "reason": null,
-      "audit_status": "eligible_pending_publication"
+      "audit_status": "published_verified",
+      "publication_status": "published_verified",
+      "zenodo_record_id": 25675799,
+      "zenodo_record_url": "https://zenodo.org/records/25675799",
+      "verified_date": "2026-12-27",
+      "workflow_run": 52055858793,
+      "license_evidence": "pdf-and-journal-policy",
+      "verification_method": "Workflow public records API DOI check and unauthenticated public HTML check; original DOI retained."
     },
     {
       "article_id": "640",
@@ -478,9 +562,16 @@
         }
       ],
       "license_status": "journal_policy_review",
-      "deposit_status": "not_deposited",
+      "deposit_status": "published_verified",
       "reason": null,
-      "audit_status": "eligible_pending_publication"
+      "audit_status": "published_verified",
+      "publication_status": "published_verified",
+      "zenodo_record_id": 25675802,
+      "zenodo_record_url": "https://zenodo.org/records/25675802",
+      "verified_date": "2026-12-27",
+      "workflow_run": 52055858793,
+      "license_evidence": "pdf-and-journal-policy",
+      "verification_method": "Workflow public records API DOI check and unauthenticated public HTML check; original DOI retained."
     },
     {
       "article_id": "639",
@@ -504,9 +595,16 @@
         }
       ],
       "license_status": "journal_policy_review",
-      "deposit_status": "not_deposited",
+      "deposit_status": "published_verified",
       "reason": null,
-      "audit_status": "eligible_pending_publication"
+      "audit_status": "published_verified",
+      "publication_status": "published_verified",
+      "zenodo_record_id": 25675806,
+      "zenodo_record_url": "https://zenodo.org/records/25675806",
+      "verified_date": "2026-12-27",
+      "workflow_run": 52055858793,
+      "license_evidence": "pdf-and-journal-policy",
+      "verification_method": "Workflow public records API DOI check and unauthenticated public HTML check; original DOI retained."
     },
     {
       "article_id": "638",
@@ -533,9 +631,16 @@
         }
       ],
       "license_status": "journal_policy_review",
-      "deposit_status": "not_deposited",
+      "deposit_status": "published_verified",
       "reason": null,
-      "audit_status": "eligible_pending_publication"
+      "audit_status": "published_verified",
+      "publication_status": "published_verified",
+      "zenodo_record_id": 25675810,
+      "zenodo_record_url": "https://zenodo.org/records/25675810",
+      "verified_date": "2026-12-27",
+      "workflow_run": 52055858793,
+      "license_evidence": "pdf-and-journal-policy",
+      "verification_method": "Workflow public records API DOI check and unauthenticated public HTML check; original DOI retained."
     },
     {
       "article_id": "631",
@@ -560,9 +665,16 @@
         }
       ],
       "license_status": "journal_policy_review",
-      "deposit_status": "not_deposited",
+      "deposit_status": "published_verified",
       "reason": null,
-      "audit_status": "eligible_pending_publication"
+      "audit_status": "published_verified",
+      "publication_status": "published_verified",
+      "zenodo_record_id": 25675816,
+      "zenodo_record_url": "https://zenodo.org/records/25675816",
+      "verified_date": "2026-12-27",
+      "workflow_run": 52055858793,
+      "license_evidence": "pdf-and-journal-policy",
+      "verification_method": "Workflow public records API DOI check and unauthenticated public HTML check; original DOI retained."
     },
     {
       "article_id": "630",
@@ -609,9 +721,16 @@
         }
       ],
       "license_status": "journal_policy_review",
-      "deposit_status": "not_deposited",
+      "deposit_status": "published_verified",
       "reason": null,
-      "audit_status": "eligible_pending_publication"
+      "audit_status": "published_verified",
+      "publication_status": "published_verified",
+      "zenodo_record_id": 25675821,
+      "zenodo_record_url": "https://zenodo.org/records/25675821",
+      "verified_date": "2026-12-27",
+      "workflow_run": 52055858793,
+      "license_evidence": "pdf-and-journal-policy",
+      "verification_method": "Workflow public records API DOI check and unauthenticated public HTML check; original DOI retained."
     },
     {
       "article_id": "626",
@@ -636,9 +755,16 @@
         }
       ],
       "license_status": "journal_policy_review",
-      "deposit_status": "not_deposited",
+      "deposit_status": "published_verified",
       "reason": null,
-      "audit_status": "eligible_pending_publication"
+      "audit_status": "published_verified",
+      "publication_status": "published_verified",
+      "zenodo_record_id": 25675826,
+      "zenodo_record_url": "https://zenodo.org/records/25675826",
+      "verified_date": "2026-12-27",
+      "workflow_run": 52055858793,
+      "license_evidence": "pdf-and-journal-policy",
+      "verification_method": "Workflow public records API DOI check and unauthenticated public HTML check; original DOI retained."
     },
     {
       "article_id": "618",
@@ -663,9 +789,16 @@
         }
       ],
       "license_status": "journal_policy_review",
-      "deposit_status": "not_deposited",
+      "deposit_status": "published_verified",
       "reason": null,
-      "audit_status": "eligible_pending_publication"
+      "audit_status": "published_verified",
+      "publication_status": "published_verified",
+      "zenodo_record_id": 25675831,
+      "zenodo_record_url": "https://zenodo.org/records/25675831",
+      "verified_date": "2026-12-27",
+      "workflow_run": 52055858793,
+      "license_evidence": "pdf-and-journal-policy",
+      "verification_method": "Workflow public records API DOI check and unauthenticated public HTML check; original DOI retained."
     },
     {
       "article_id": "613",
@@ -691,9 +824,16 @@
         }
       ],
       "license_status": "journal_policy_review",
-      "deposit_status": "not_deposited",
+      "deposit_status": "published_verified",
       "reason": null,
-      "audit_status": "eligible_pending_publication"
+      "audit_status": "published_verified",
+      "publication_status": "published_verified",
+      "zenodo_record_id": 25675835,
+      "zenodo_record_url": "https://zenodo.org/records/25675835",
+      "verified_date": "2026-12-27",
+      "workflow_run": 52055858793,
+      "license_evidence": "pdf-and-journal-policy",
+      "verification_method": "Workflow public records API DOI check and unauthenticated public HTML check; original DOI retained."
     },
     {
       "article_id": "612",
@@ -718,9 +858,16 @@
         }
       ],
       "license_status": "journal_policy_review",
-      "deposit_status": "not_deposited",
+      "deposit_status": "published_verified",
       "reason": null,
-      "audit_status": "eligible_pending_publication"
+      "audit_status": "published_verified",
+      "publication_status": "published_verified",
+      "zenodo_record_id": 25675840,
+      "zenodo_record_url": "https://zenodo.org/records/25675840",
+      "verified_date": "2026-12-27",
+      "workflow_run": 52055858793,
+      "license_evidence": "pdf-and-journal-policy",
+      "verification_method": "Workflow public records API DOI check and unauthenticated public HTML check; original DOI retained."
     },
     {
       "article_id": "611",
@@ -745,9 +892,16 @@
         }
       ],
       "license_status": "journal_policy_review",
-      "deposit_status": "not_deposited",
+      "deposit_status": "published_verified",
       "reason": null,
-      "audit_status": "eligible_pending_publication"
+      "audit_status": "published_verified",
+      "publication_status": "published_verified",
+      "zenodo_record_id": 25675844,
+      "zenodo_record_url": "https://zenodo.org/records/25675844",
+      "verified_date": "2026-12-27",
+      "workflow_run": 52055858793,
+      "license_evidence": "pdf-and-journal-policy",
+      "verification_method": "Workflow public records API DOI check and unauthenticated public HTML check; original DOI retained."
     },
     {
       "article_id": "610",
@@ -773,9 +927,16 @@
         }
       ],
       "license_status": "journal_policy_review",
-      "deposit_status": "not_deposited",
+      "deposit_status": "published_verified",
       "reason": null,
-      "audit_status": "eligible_pending_publication"
+      "audit_status": "published_verified",
+      "publication_status": "published_verified",
+      "zenodo_record_id": 25675848,
+      "zenodo_record_url": "https://zenodo.org/records/25675848",
+      "verified_date": "2026-12-27",
+      "workflow_run": 52055858793,
+      "license_evidence": "pdf-and-journal-policy",
+      "verification_method": "Workflow public records API DOI check and unauthenticated public HTML check; original DOI retained."
     },
     {
       "article_id": "608",
@@ -801,9 +962,16 @@
         }
       ],
       "license_status": "journal_policy_review",
-      "deposit_status": "not_deposited",
+      "deposit_status": "published_verified",
       "reason": null,
-      "audit_status": "eligible_pending_publication"
+      "audit_status": "published_verified",
+      "publication_status": "published_verified",
+      "zenodo_record_id": 25675850,
+      "zenodo_record_url": "https://zenodo.org/records/25675850",
+      "verified_date": "2026-12-27",
+      "workflow_run": 52055858793,
+      "license_evidence": "pdf-and-journal-policy",
+      "verification_method": "Workflow public records API DOI check and unauthenticated public HTML check; original DOI retained."
     },
     {
       "article_id": "604",
@@ -826,9 +994,16 @@
         }
       ],
       "license_status": "journal_policy_review",
-      "deposit_status": "not_deposited",
+      "deposit_status": "published_verified",
       "reason": null,
-      "audit_status": "eligible_pending_publication"
+      "audit_status": "published_verified",
+      "publication_status": "published_verified",
+      "zenodo_record_id": 25675853,
+      "zenodo_record_url": "https://zenodo.org/records/25675853",
+      "verified_date": "2026-12-27",
+      "workflow_run": 52055858793,
+      "license_evidence": "pdf-and-journal-policy",
+      "verification_method": "Workflow public records API DOI check and unauthenticated public HTML check; original DOI retained."
     },
     {
       "article_id": "600",
@@ -852,9 +1027,16 @@
         }
       ],
       "license_status": "journal_policy_review",
-      "deposit_status": "not_deposited",
+      "deposit_status": "published_verified",
       "reason": null,
-      "audit_status": "eligible_pending_publication"
+      "audit_status": "published_verified",
+      "publication_status": "published_verified",
+      "zenodo_record_id": 25675855,
+      "zenodo_record_url": "https://zenodo.org/records/25675855",
+      "verified_date": "2026-12-27",
+      "workflow_run": 52055858793,
+      "license_evidence": "pdf-and-journal-policy",
+      "verification_method": "Workflow public records API DOI check and unauthenticated public HTML check; original DOI retained."
     },
     {
       "article_id": "588",
@@ -878,9 +1060,16 @@
         }
       ],
       "license_status": "journal_policy_review",
-      "deposit_status": "not_deposited",
+      "deposit_status": "published_verified",
       "reason": null,
-      "audit_status": "eligible_pending_publication"
+      "audit_status": "published_verified",
+      "publication_status": "published_verified",
+      "zenodo_record_id": 25675861,
+      "zenodo_record_url": "https://zenodo.org/records/25675861",
+      "verified_date": "2026-12-27",
+      "workflow_run": 52055858793,
+      "license_evidence": "pdf-and-journal-policy",
+      "verification_method": "Workflow public records API DOI check and unauthenticated public HTML check; original DOI retained."
     },
     {
       "article_id": "584",
@@ -904,9 +1093,16 @@
         }
       ],
       "license_status": "journal_policy_review",
-      "deposit_status": "not_deposited",
+      "deposit_status": "published_verified",
       "reason": null,
-      "audit_status": "eligible_pending_publication"
+      "audit_status": "published_verified",
+      "publication_status": "published_verified",
+      "zenodo_record_id": 25675865,
+      "zenodo_record_url": "https://zenodo.org/records/25675865",
+      "verified_date": "2026-12-27",
+      "workflow_run": 52055858793,
+      "license_evidence": "pdf-and-journal-policy",
+      "verification_method": "Workflow public records API DOI check and unauthenticated public HTML check; original DOI retained."
     },
     {
       "article_id": "581",
@@ -931,9 +1127,16 @@
         }
       ],
       "license_status": "journal_policy_review",
-      "deposit_status": "not_deposited",
+      "deposit_status": "published_verified",
       "reason": null,
-      "audit_status": "eligible_pending_publication"
+      "audit_status": "published_verified",
+      "publication_status": "published_verified",
+      "zenodo_record_id": 25675871,
+      "zenodo_record_url": "https://zenodo.org/records/25675871",
+      "verified_date": "2026-12-27",
+      "workflow_run": 52055858793,
+      "license_evidence": "pdf-and-journal-policy",
+      "verification_method": "Workflow public records API DOI check and unauthenticated public HTML check; original DOI retained."
     },
     {
       "article_id": "573",
@@ -956,9 +1159,16 @@
         }
       ],
       "license_status": "journal_policy_review",
-      "deposit_status": "not_deposited",
+      "deposit_status": "published_verified",
       "reason": null,
-      "audit_status": "eligible_pending_publication"
+      "audit_status": "published_verified",
+      "publication_status": "published_verified",
+      "zenodo_record_id": 25675873,
+      "zenodo_record_url": "https://zenodo.org/records/25675873",
+      "verified_date": "2026-12-27",
+      "workflow_run": 52055858793,
+      "license_evidence": "pdf-and-journal-policy",
+      "verification_method": "Workflow public records API DOI check and unauthenticated public HTML check; original DOI retained."
     },
     {
       "article_id": "567",
@@ -982,9 +1192,16 @@
         }
       ],
       "license_status": "journal_policy_review",
-      "deposit_status": "not_deposited",
+      "deposit_status": "published_verified",
       "reason": null,
-      "audit_status": "eligible_pending_publication"
+      "audit_status": "published_verified",
+      "publication_status": "published_verified",
+      "zenodo_record_id": 25675875,
+      "zenodo_record_url": "https://zenodo.org/records/25675875",
+      "verified_date": "2026-12-27",
+      "workflow_run": 52055858793,
+      "license_evidence": "pdf-and-journal-policy",
+      "verification_method": "Workflow public records API DOI check and unauthenticated public HTML check; original DOI retained."
     },
     {
       "article_id": "563",
@@ -1007,9 +1224,16 @@
         }
       ],
       "license_status": "journal_policy_review",
-      "deposit_status": "not_deposited",
+      "deposit_status": "published_verified",
       "reason": null,
-      "audit_status": "eligible_pending_publication"
+      "audit_status": "published_verified",
+      "publication_status": "published_verified",
+      "zenodo_record_id": 25675879,
+      "zenodo_record_url": "https://zenodo.org/records/25675879",
+      "verified_date": "2026-12-27",
+      "workflow_run": 52055858793,
+      "license_evidence": "pdf-and-journal-policy",
+      "verification_method": "Workflow public records API DOI check and unauthenticated public HTML check; original DOI retained."
     },
     {
       "article_id": "561",
@@ -1033,9 +1257,16 @@
         }
       ],
       "license_status": "journal_policy_review",
-      "deposit_status": "not_deposited",
+      "deposit_status": "published_verified",
       "reason": null,
-      "audit_status": "eligible_pending_publication"
+      "audit_status": "published_verified",
+      "publication_status": "published_verified",
+      "zenodo_record_id": 25675882,
+      "zenodo_record_url": "https://zenodo.org/records/25675882",
+      "verified_date": "2026-12-27",
+      "workflow_run": 52055858793,
+      "license_evidence": "pdf-and-journal-policy",
+      "verification_method": "Workflow public records API DOI check and unauthenticated public HTML check; original DOI retained."
     },
     {
       "article_id": "557",
@@ -1060,9 +1291,16 @@
         }
       ],
       "license_status": "journal_policy_review",
-      "deposit_status": "not_deposited",
+      "deposit_status": "published_verified",
       "reason": null,
-      "audit_status": "eligible_pending_publication"
+      "audit_status": "published_verified",
+      "publication_status": "published_verified",
+      "zenodo_record_id": 25675888,
+      "zenodo_record_url": "https://zenodo.org/records/25675888",
+      "verified_date": "2026-12-27",
+      "workflow_run": 52055858793,
+      "license_evidence": "pdf-and-journal-policy",
+      "verification_method": "Workflow public records API DOI check and unauthenticated public HTML check; original DOI retained."
     },
     {
       "article_id": "544",
@@ -1088,9 +1326,16 @@
         }
       ],
       "license_status": "journal_policy_review",
-      "deposit_status": "not_deposited",
+      "deposit_status": "published_verified",
       "reason": null,
-      "audit_status": "eligible_pending_publication"
+      "audit_status": "published_verified",
+      "publication_status": "published_verified",
+      "zenodo_record_id": 25675890,
+      "zenodo_record_url": "https://zenodo.org/records/25675890",
+      "verified_date": "2026-12-27",
+      "workflow_run": 52055858793,
+      "license_evidence": "pdf-and-journal-policy",
+      "verification_method": "Workflow public records API DOI check and unauthenticated public HTML check; original DOI retained."
     },
     {
       "article_id": "525",
@@ -1116,9 +1361,16 @@
         }
       ],
       "license_status": "journal_policy_review",
-      "deposit_status": "not_deposited",
+      "deposit_status": "published_verified",
       "reason": null,
-      "audit_status": "eligible_pending_publication"
+      "audit_status": "published_verified",
+      "publication_status": "published_verified",
+      "zenodo_record_id": 25675892,
+      "zenodo_record_url": "https://zenodo.org/records/25675892",
+      "verified_date": "2026-12-27",
+      "workflow_run": 52055858793,
+      "license_evidence": "pdf-and-journal-policy",
+      "verification_method": "Workflow public records API DOI check and unauthenticated public HTML check; original DOI retained."
     },
     {
       "article_id": "513",
@@ -1144,9 +1396,16 @@
         }
       ],
       "license_status": "journal_policy_review",
-      "deposit_status": "not_deposited",
+      "deposit_status": "published_verified",
       "reason": null,
-      "audit_status": "eligible_pending_publication"
+      "audit_status": "published_verified",
+      "publication_status": "published_verified",
+      "zenodo_record_id": 25675899,
+      "zenodo_record_url": "https://zenodo.org/records/25675899",
+      "verified_date": "2026-12-27",
+      "workflow_run": 52055858793,
+      "license_evidence": "pdf-and-journal-policy",
+      "verification_method": "Workflow public records API DOI check and unauthenticated public HTML check; original DOI retained."
     },
     {
       "article_id": "504",
@@ -1169,9 +1428,16 @@
         }
       ],
       "license_status": "journal_policy_review",
-      "deposit_status": "not_deposited",
+      "deposit_status": "published_verified",
       "reason": null,
-      "audit_status": "eligible_pending_publication"
+      "audit_status": "published_verified",
+      "publication_status": "published_verified",
+      "zenodo_record_id": 25675901,
+      "zenodo_record_url": "https://zenodo.org/records/25675901",
+      "verified_date": "2026-12-27",
+      "workflow_run": 52055858793,
+      "license_evidence": "pdf-and-journal-policy",
+      "verification_method": "Workflow public records API DOI check and unauthenticated public HTML check; original DOI retained."
     },
     {
       "article_id": "661",
@@ -1194,9 +1460,16 @@
         }
       ],
       "license_status": "explicit_cc_by_nc_4_0",
-      "deposit_status": "not_deposited",
+      "deposit_status": "published_verified",
       "reason": null,
-      "audit_status": "eligible_pending_publication"
+      "audit_status": "published_verified",
+      "publication_status": "published_verified",
+      "zenodo_record_id": 25675903,
+      "zenodo_record_url": "https://zenodo.org/records/25675903",
+      "verified_date": "2026-12-27",
+      "workflow_run": 52055858793,
+      "license_evidence": "individual-metadata",
+      "verification_method": "Workflow public records API DOI check and unauthenticated public HTML check; original DOI retained."
     },
     {
       "article_id": "497",
@@ -1220,9 +1493,16 @@
         }
       ],
       "license_status": "journal_policy_review",
-      "deposit_status": "not_deposited",
+      "deposit_status": "published_verified",
       "reason": null,
-      "audit_status": "eligible_pending_publication"
+      "audit_status": "published_verified",
+      "publication_status": "published_verified",
+      "zenodo_record_id": 25675907,
+      "zenodo_record_url": "https://zenodo.org/records/25675907",
+      "verified_date": "2026-12-27",
+      "workflow_run": 52055858793,
+      "license_evidence": "pdf-and-journal-policy",
+      "verification_method": "Workflow public records API DOI check and unauthenticated public HTML check; original DOI retained."
     },
     {
       "article_id": "496",
@@ -1245,9 +1525,16 @@
         }
       ],
       "license_status": "journal_policy_review",
-      "deposit_status": "not_deposited",
+      "deposit_status": "published_verified",
       "reason": null,
-      "audit_status": "eligible_pending_publication"
+      "audit_status": "published_verified",
+      "publication_status": "published_verified",
+      "zenodo_record_id": 25675910,
+      "zenodo_record_url": "https://zenodo.org/records/25675910",
+      "verified_date": "2026-12-27",
+      "workflow_run": 52055858793,
+      "license_evidence": "pdf-and-journal-policy",
+      "verification_method": "Workflow public records API DOI check and unauthenticated public HTML check; original DOI retained."
     },
     {
       "article_id": "489",
@@ -1273,9 +1560,16 @@
         }
       ],
       "license_status": "journal_policy_review",
-      "deposit_status": "not_deposited",
+      "deposit_status": "published_verified",
       "reason": null,
-      "audit_status": "eligible_pending_publication"
+      "audit_status": "published_verified",
+      "publication_status": "published_verified",
+      "zenodo_record_id": 25675916,
+      "zenodo_record_url": "https://zenodo.org/records/25675916",
+      "verified_date": "2026-12-27",
+      "workflow_run": 52055858793,
+      "license_evidence": "pdf-and-journal-policy",
+      "verification_method": "Workflow public records API DOI check and unauthenticated public HTML check; original DOI retained."
     },
     {
       "article_id": "488",
@@ -1300,9 +1594,16 @@
         }
       ],
       "license_status": "journal_policy_review",
-      "deposit_status": "not_deposited",
+      "deposit_status": "published_verified",
       "reason": null,
-      "audit_status": "eligible_pending_publication"
+      "audit_status": "published_verified",
+      "publication_status": "published_verified",
+      "zenodo_record_id": 25675925,
+      "zenodo_record_url": "https://zenodo.org/records/25675925",
+      "verified_date": "2026-12-27",
+      "workflow_run": 52055858793,
+      "license_evidence": "pdf-and-journal-policy",
+      "verification_method": "Workflow public records API DOI check and unauthenticated public HTML check; original DOI retained."
     },
     {
       "article_id": "485",
@@ -1325,9 +1626,16 @@
         }
       ],
       "license_status": "journal_policy_review",
-      "deposit_status": "not_deposited",
+      "deposit_status": "published_verified",
       "reason": null,
-      "audit_status": "eligible_pending_publication"
+      "audit_status": "published_verified",
+      "publication_status": "published_verified",
+      "zenodo_record_id": 25675930,
+      "zenodo_record_url": "https://zenodo.org/records/25675930",
+      "verified_date": "2026-12-27",
+      "workflow_run": 52055858793,
+      "license_evidence": "pdf-and-journal-policy",
+      "verification_method": "Workflow public records API DOI check and unauthenticated public HTML check; original DOI retained."
     },
     {
       "article_id": "482",
@@ -1350,9 +1658,16 @@
         }
       ],
       "license_status": "journal_policy_review",
-      "deposit_status": "not_deposited",
+      "deposit_status": "published_verified",
       "reason": null,
-      "audit_status": "eligible_pending_publication"
+      "audit_status": "published_verified",
+      "publication_status": "published_verified",
+      "zenodo_record_id": 25675936,
+      "zenodo_record_url": "https://zenodo.org/records/25675936",
+      "verified_date": "2026-12-27",
+      "workflow_run": 52055858793,
+      "license_evidence": "pdf-and-journal-policy",
+      "verification_method": "Workflow public records API DOI check and unauthenticated public HTML check; original DOI retained."
     },
     {
       "article_id": "477",
@@ -1379,9 +1694,16 @@
         }
       ],
       "license_status": "journal_policy_review",
-      "deposit_status": "not_deposited",
+      "deposit_status": "published_verified",
       "reason": null,
-      "audit_status": "eligible_pending_publication"
+      "audit_status": "published_verified",
+      "publication_status": "published_verified",
+      "zenodo_record_id": 25675940,
+      "zenodo_record_url": "https://zenodo.org/records/25675940",
+      "verified_date": "2026-12-27",
+      "workflow_run": 52055858793,
+      "license_evidence": "pdf-and-journal-policy",
+      "verification_method": "Workflow public records API DOI check and unauthenticated public HTML check; original DOI retained."
     },
     {
       "article_id": "469",
@@ -1407,9 +1729,16 @@
         }
       ],
       "license_status": "journal_policy_review",
-      "deposit_status": "not_deposited",
+      "deposit_status": "published_verified",
       "reason": null,
-      "audit_status": "eligible_pending_publication"
+      "audit_status": "published_verified",
+      "publication_status": "published_verified",
+      "zenodo_record_id": 25675944,
+      "zenodo_record_url": "https://zenodo.org/records/25675944",
+      "verified_date": "2026-12-27",
+      "workflow_run": 52055858793,
+      "license_evidence": "pdf-and-journal-policy",
+      "verification_method": "Workflow public records API DOI check and unauthenticated public HTML check; original DOI retained."
     },
     {
       "article_id": "455",
@@ -1433,9 +1762,16 @@
         }
       ],
       "license_status": "journal_policy_review",
-      "deposit_status": "not_deposited",
+      "deposit_status": "published_verified",
       "reason": null,
-      "audit_status": "eligible_pending_publication"
+      "audit_status": "published_verified",
+      "publication_status": "published_verified",
+      "zenodo_record_id": 25675948,
+      "zenodo_record_url": "https://zenodo.org/records/25675948",
+      "verified_date": "2026-12-27",
+      "workflow_run": 52055858793,
+      "license_evidence": "pdf-and-journal-policy",
+      "verification_method": "Workflow public records API DOI check and unauthenticated public HTML check; original DOI retained."
     },
     {
       "article_id": "451",
@@ -1459,9 +1795,16 @@
         }
       ],
       "license_status": "journal_policy_review",
-      "deposit_status": "not_deposited",
+      "deposit_status": "published_verified",
       "reason": null,
-      "audit_status": "eligible_pending_publication"
+      "audit_status": "published_verified",
+      "publication_status": "published_verified",
+      "zenodo_record_id": 25675955,
+      "zenodo_record_url": "https://zenodo.org/records/25675955",
+      "verified_date": "2026-12-27",
+      "workflow_run": 52055858793,
+      "license_evidence": "pdf-and-journal-policy",
+      "verification_method": "Workflow public records API DOI check and unauthenticated public HTML check; original DOI retained."
     },
     {
       "article_id": "449",
@@ -1489,9 +1832,16 @@
         }
       ],
       "license_status": "journal_policy_review",
-      "deposit_status": "not_deposited",
+      "deposit_status": "published_verified",
       "reason": null,
-      "audit_status": "eligible_pending_publication"
+      "audit_status": "published_verified",
+      "publication_status": "published_verified",
+      "zenodo_record_id": 25675965,
+      "zenodo_record_url": "https://zenodo.org/records/25675965",
+      "verified_date": "2026-12-27",
+      "workflow_run": 52055858793,
+      "license_evidence": "pdf-and-journal-policy",
+      "verification_method": "Workflow public records API DOI check and unauthenticated public HTML check; original DOI retained."
     },
     {
       "article_id": "448",
@@ -1515,9 +1865,16 @@
         }
       ],
       "license_status": "journal_policy_review",
-      "deposit_status": "not_deposited",
+      "deposit_status": "published_verified",
       "reason": null,
-      "audit_status": "eligible_pending_publication"
+      "audit_status": "published_verified",
+      "publication_status": "published_verified",
+      "zenodo_record_id": 25675967,
+      "zenodo_record_url": "https://zenodo.org/records/25675967",
+      "verified_date": "2026-12-27",
+      "workflow_run": 52055858793,
+      "license_evidence": "pdf-and-journal-policy",
+      "verification_method": "Workflow public records API DOI check and unauthenticated public HTML check; original DOI retained."
     },
     {
       "article_id": "447",
@@ -1543,9 +1900,16 @@
         }
       ],
       "license_status": "journal_policy_review",
-      "deposit_status": "not_deposited",
+      "deposit_status": "published_verified",
       "reason": null,
-      "audit_status": "eligible_pending_publication"
+      "audit_status": "published_verified",
+      "publication_status": "published_verified",
+      "zenodo_record_id": 25675974,
+      "zenodo_record_url": "https://zenodo.org/records/25675974",
+      "verified_date": "2026-12-27",
+      "workflow_run": 52055858793,
+      "license_evidence": "pdf-and-journal-policy",
+      "verification_method": "Workflow public records API DOI check and unauthenticated public HTML check; original DOI retained."
     },
     {
       "article_id": "663",
@@ -1595,9 +1959,16 @@
         }
       ],
       "license_status": "explicit_cc_by_nc_4_0",
-      "deposit_status": "not_deposited",
+      "deposit_status": "published_verified",
       "reason": null,
-      "audit_status": "eligible_pending_publication"
+      "audit_status": "published_verified",
+      "publication_status": "published_verified",
+      "zenodo_record_id": 25675980,
+      "zenodo_record_url": "https://zenodo.org/records/25675980",
+      "verified_date": "2026-12-27",
+      "workflow_run": 52055858793,
+      "license_evidence": "individual-metadata",
+      "verification_method": "Workflow public records API DOI check and unauthenticated public HTML check; original DOI retained."
     },
     {
       "article_id": "654",
@@ -1622,9 +1993,16 @@
         }
       ],
       "license_status": "explicit_cc_by_nc_4_0",
-      "deposit_status": "not_deposited",
+      "deposit_status": "published_verified",
       "reason": null,
-      "audit_status": "eligible_pending_publication"
+      "audit_status": "published_verified",
+      "publication_status": "published_verified",
+      "zenodo_record_id": 25675983,
+      "zenodo_record_url": "https://zenodo.org/records/25675983",
+      "verified_date": "2026-12-27",
+      "workflow_run": 52055858793,
+      "license_evidence": "individual-metadata",
+      "verification_method": "Workflow public records API DOI check and unauthenticated public HTML check; original DOI retained."
     },
     {
       "article_id": "602",
@@ -1701,9 +2079,16 @@
         }
       ],
       "license_status": "explicit_cc_by_nc_4_0",
-      "deposit_status": "not_deposited",
+      "deposit_status": "published_verified",
       "reason": null,
-      "audit_status": "eligible_pending_publication"
+      "audit_status": "published_verified",
+      "publication_status": "published_verified",
+      "zenodo_record_id": 25675989,
+      "zenodo_record_url": "https://zenodo.org/records/25675989",
+      "verified_date": "2026-12-27",
+      "workflow_run": 52055858793,
+      "license_evidence": "individual-metadata",
+      "verification_method": "Workflow public records API DOI check and unauthenticated public HTML check; original DOI retained."
     },
     {
       "article_id": "269",
@@ -1728,9 +2113,16 @@
         }
       ],
       "license_status": "explicit_cc_by_nc_4_0",
-      "deposit_status": "not_deposited",
+      "deposit_status": "published_verified",
       "reason": null,
-      "audit_status": "eligible_pending_publication"
+      "audit_status": "published_verified",
+      "publication_status": "published_verified",
+      "zenodo_record_id": 25675993,
+      "zenodo_record_url": "https://zenodo.org/records/25675993",
+      "verified_date": "2026-12-27",
+      "workflow_run": 52055858793,
+      "license_evidence": "individual-metadata",
+      "verification_method": "Workflow public records API DOI check and unauthenticated public HTML check; original DOI retained."
     },
     {
       "article_id": "268",
@@ -1758,9 +2150,16 @@
         }
       ],
       "license_status": "explicit_cc_by_nc_4_0",
-      "deposit_status": "not_deposited",
+      "deposit_status": "published_verified",
       "reason": null,
-      "audit_status": "eligible_pending_publication"
+      "audit_status": "published_verified",
+      "publication_status": "published_verified",
+      "zenodo_record_id": 25675997,
+      "zenodo_record_url": "https://zenodo.org/records/25675997",
+      "verified_date": "2026-12-27",
+      "workflow_run": 52055858793,
+      "license_evidence": "individual-metadata",
+      "verification_method": "Workflow public records API DOI check and unauthenticated public HTML check; original DOI retained."
     },
     {
       "article_id": "266",
@@ -1783,9 +2182,16 @@
         }
       ],
       "license_status": "explicit_cc_by_nc_4_0",
-      "deposit_status": "not_deposited",
+      "deposit_status": "published_verified",
       "reason": null,
-      "audit_status": "eligible_pending_publication"
+      "audit_status": "published_verified",
+      "publication_status": "published_verified",
+      "zenodo_record_id": 25676003,
+      "zenodo_record_url": "https://zenodo.org/records/25676003",
+      "verified_date": "2026-12-27",
+      "workflow_run": 52055858793,
+      "license_evidence": "individual-metadata",
+      "verification_method": "Workflow public records API DOI check and unauthenticated public HTML check; original DOI retained."
     },
     {
       "article_id": "265",
@@ -1808,9 +2214,16 @@
         }
       ],
       "license_status": "explicit_cc_by_nc_4_0",
-      "deposit_status": "not_deposited",
+      "deposit_status": "published_verified",
       "reason": null,
-      "audit_status": "eligible_pending_publication"
+      "audit_status": "published_verified",
+      "publication_status": "published_verified",
+      "zenodo_record_id": 25676009,
+      "zenodo_record_url": "https://zenodo.org/records/25676009",
+      "verified_date": "2026-12-27",
+      "workflow_run": 52055858793,
+      "license_evidence": "individual-metadata",
+      "verification_method": "Workflow public records API DOI check and unauthenticated public HTML check; original DOI retained."
     },
     {
       "article_id": "264",
@@ -1838,9 +2251,16 @@
         }
       ],
       "license_status": "explicit_cc_by_nc_4_0",
-      "deposit_status": "not_deposited",
+      "deposit_status": "published_verified",
       "reason": null,
-      "audit_status": "eligible_pending_publication"
+      "audit_status": "published_verified",
+      "publication_status": "published_verified",
+      "zenodo_record_id": 25676011,
+      "zenodo_record_url": "https://zenodo.org/records/25676011",
+      "verified_date": "2026-12-27",
+      "workflow_run": 52055858793,
+      "license_evidence": "individual-metadata",
+      "verification_method": "Workflow public records API DOI check and unauthenticated public HTML check; original DOI retained."
     },
     {
       "article_id": "262",
@@ -1863,9 +2283,16 @@
         }
       ],
       "license_status": "explicit_cc_by_nc_4_0",
-      "deposit_status": "not_deposited",
+      "deposit_status": "published_verified",
       "reason": null,
-      "audit_status": "eligible_pending_publication"
+      "audit_status": "published_verified",
+      "publication_status": "published_verified",
+      "zenodo_record_id": 25676013,
+      "zenodo_record_url": "https://zenodo.org/records/25676013",
+      "verified_date": "2026-12-27",
+      "workflow_run": 52055858793,
+      "license_evidence": "individual-metadata",
+      "verification_method": "Workflow public records API DOI check and unauthenticated public HTML check; original DOI retained."
     },
     {
       "article_id": "261",
@@ -1888,9 +2315,16 @@
         }
       ],
       "license_status": "journal_policy_review",
-      "deposit_status": "not_deposited",
+      "deposit_status": "published_verified",
       "reason": null,
-      "audit_status": "eligible_pending_publication"
+      "audit_status": "published_verified",
+      "publication_status": "published_verified",
+      "zenodo_record_id": 25676015,
+      "zenodo_record_url": "https://zenodo.org/records/25676015",
+      "verified_date": "2026-12-27",
+      "workflow_run": 52055858793,
+      "license_evidence": "pdf-and-journal-policy",
+      "verification_method": "Workflow public records API DOI check and unauthenticated public HTML check; original DOI retained."
     },
     {
       "article_id": "260",
@@ -1913,9 +2347,16 @@
         }
       ],
       "license_status": "journal_policy_review",
-      "deposit_status": "not_deposited",
+      "deposit_status": "published_verified",
       "reason": null,
-      "audit_status": "eligible_pending_publication"
+      "audit_status": "published_verified",
+      "publication_status": "published_verified",
+      "zenodo_record_id": 25676020,
+      "zenodo_record_url": "https://zenodo.org/records/25676020",
+      "verified_date": "2026-12-27",
+      "workflow_run": 52055858793,
+      "license_evidence": "pdf-and-journal-policy",
+      "verification_method": "Workflow public records API DOI check and unauthenticated public HTML check; original DOI retained."
     },
     {
       "article_id": "259",
@@ -1940,9 +2381,16 @@
         }
       ],
       "license_status": "journal_policy_review",
-      "deposit_status": "not_deposited",
+      "deposit_status": "published_verified",
       "reason": null,
-      "audit_status": "eligible_pending_publication"
+      "audit_status": "published_verified",
+      "publication_status": "published_verified",
+      "zenodo_record_id": 25676024,
+      "zenodo_record_url": "https://zenodo.org/records/25676024",
+      "verified_date": "2026-12-27",
+      "workflow_run": 52055858793,
+      "license_evidence": "pdf-and-journal-policy",
+      "verification_method": "Workflow public records API DOI check and unauthenticated public HTML check; original DOI retained."
     },
     {
       "article_id": "258",
@@ -1965,9 +2413,16 @@
         }
       ],
       "license_status": "journal_policy_review",
-      "deposit_status": "not_deposited",
+      "deposit_status": "published_verified",
       "reason": null,
-      "audit_status": "eligible_pending_publication"
+      "audit_status": "published_verified",
+      "publication_status": "published_verified",
+      "zenodo_record_id": 25676031,
+      "zenodo_record_url": "https://zenodo.org/records/25676031",
+      "verified_date": "2026-12-27",
+      "workflow_run": 52055858793,
+      "license_evidence": "pdf-and-journal-policy",
+      "verification_method": "Workflow public records API DOI check and unauthenticated public HTML check; original DOI retained."
     },
     {
       "article_id": "257",
@@ -1991,9 +2446,16 @@
         }
       ],
       "license_status": "journal_policy_review",
-      "deposit_status": "not_deposited",
+      "deposit_status": "published_verified",
       "reason": null,
-      "audit_status": "eligible_pending_publication"
+      "audit_status": "published_verified",
+      "publication_status": "published_verified",
+      "zenodo_record_id": 25676037,
+      "zenodo_record_url": "https://zenodo.org/records/25676037",
+      "verified_date": "2026-12-27",
+      "workflow_run": 52055858793,
+      "license_evidence": "pdf-and-journal-policy",
+      "verification_method": "Workflow public records API DOI check and unauthenticated public HTML check; original DOI retained."
     },
     {
       "article_id": "256",
@@ -2018,9 +2480,16 @@
         }
       ],
       "license_status": "journal_policy_review",
-      "deposit_status": "not_deposited",
+      "deposit_status": "published_verified",
       "reason": null,
-      "audit_status": "eligible_pending_publication"
+      "audit_status": "published_verified",
+      "publication_status": "published_verified",
+      "zenodo_record_id": 25676040,
+      "zenodo_record_url": "https://zenodo.org/records/25676040",
+      "verified_date": "2026-12-27",
+      "workflow_run": 52055858793,
+      "license_evidence": "pdf-and-journal-policy",
+      "verification_method": "Workflow public records API DOI check and unauthenticated public HTML check; original DOI retained."
     },
     {
       "article_id": "255",
@@ -2043,9 +2512,16 @@
         }
       ],
       "license_status": "journal_policy_review",
-      "deposit_status": "not_deposited",
+      "deposit_status": "published_verified",
       "reason": null,
-      "audit_status": "eligible_pending_publication"
+      "audit_status": "published_verified",
+      "publication_status": "published_verified",
+      "zenodo_record_id": 25676044,
+      "zenodo_record_url": "https://zenodo.org/records/25676044",
+      "verified_date": "2026-12-27",
+      "workflow_run": 52055858793,
+      "license_evidence": "pdf-and-journal-policy",
+      "verification_method": "Workflow public records API DOI check and unauthenticated public HTML check; original DOI retained."
     },
     {
       "article_id": "254",
@@ -2070,9 +2546,16 @@
         }
       ],
       "license_status": "journal_policy_review",
-      "deposit_status": "not_deposited",
+      "deposit_status": "published_verified",
       "reason": null,
-      "audit_status": "eligible_pending_publication"
+      "audit_status": "published_verified",
+      "publication_status": "published_verified",
+      "zenodo_record_id": 25676047,
+      "zenodo_record_url": "https://zenodo.org/records/25676047",
+      "verified_date": "2026-12-27",
+      "workflow_run": 52055858793,
+      "license_evidence": "pdf-and-journal-policy",
+      "verification_method": "Workflow public records API DOI check and unauthenticated public HTML check; original DOI retained."
     },
     {
       "article_id": "250",
@@ -2095,9 +2578,16 @@
         }
       ],
       "license_status": "explicit_cc_by_nc_4_0",
-      "deposit_status": "not_deposited",
+      "deposit_status": "published_verified",
       "reason": null,
-      "audit_status": "eligible_pending_publication"
+      "audit_status": "published_verified",
+      "publication_status": "published_verified",
+      "zenodo_record_id": 25676051,
+      "zenodo_record_url": "https://zenodo.org/records/25676051",
+      "verified_date": "2026-12-27",
+      "workflow_run": 52055858793,
+      "license_evidence": "individual-metadata",
+      "verification_method": "Workflow public records API DOI check and unauthenticated public HTML check; original DOI retained."
     },
     {
       "article_id": "249",
@@ -2121,9 +2611,16 @@
         }
       ],
       "license_status": "explicit_cc_by_nc_4_0",
-      "deposit_status": "not_deposited",
+      "deposit_status": "published_verified",
       "reason": null,
-      "audit_status": "eligible_pending_publication"
+      "audit_status": "published_verified",
+      "publication_status": "published_verified",
+      "zenodo_record_id": 25676059,
+      "zenodo_record_url": "https://zenodo.org/records/25676059",
+      "verified_date": "2026-12-27",
+      "workflow_run": 52055858793,
+      "license_evidence": "individual-metadata",
+      "verification_method": "Workflow public records API DOI check and unauthenticated public HTML check; original DOI retained."
     },
     {
       "article_id": "247",
@@ -2147,9 +2644,16 @@
         }
       ],
       "license_status": "explicit_cc_by_nc_4_0",
-      "deposit_status": "not_deposited",
+      "deposit_status": "published_verified",
       "reason": null,
-      "audit_status": "eligible_pending_publication"
+      "audit_status": "published_verified",
+      "publication_status": "published_verified",
+      "zenodo_record_id": 25676066,
+      "zenodo_record_url": "https://zenodo.org/records/25676066",
+      "verified_date": "2026-12-27",
+      "workflow_run": 52055858793,
+      "license_evidence": "individual-metadata",
+      "verification_method": "Workflow public records API DOI check and unauthenticated public HTML check; original DOI retained."
     },
     {
       "article_id": "246",
@@ -2173,9 +2677,16 @@
         }
       ],
       "license_status": "explicit_cc_by_nc_4_0",
-      "deposit_status": "not_deposited",
+      "deposit_status": "published_verified",
       "reason": null,
-      "audit_status": "eligible_pending_publication"
+      "audit_status": "published_verified",
+      "publication_status": "published_verified",
+      "zenodo_record_id": 25676073,
+      "zenodo_record_url": "https://zenodo.org/records/25676073",
+      "verified_date": "2026-12-27",
+      "workflow_run": 52055858793,
+      "license_evidence": "individual-metadata",
+      "verification_method": "Workflow public records API DOI check and unauthenticated public HTML check; original DOI retained."
     },
     {
       "article_id": "237",
@@ -2198,9 +2709,16 @@
         }
       ],
       "license_status": "explicit_cc_by_nc_4_0",
-      "deposit_status": "not_deposited",
+      "deposit_status": "published_verified",
       "reason": null,
-      "audit_status": "eligible_pending_publication"
+      "audit_status": "published_verified",
+      "publication_status": "published_verified",
+      "zenodo_record_id": 25676081,
+      "zenodo_record_url": "https://zenodo.org/records/25676081",
+      "verified_date": "2026-12-27",
+      "workflow_run": 52055858793,
+      "license_evidence": "individual-metadata",
+      "verification_method": "Workflow public records API DOI check and unauthenticated public HTML check; original DOI retained."
     },
     {
       "article_id": "236",
@@ -2224,9 +2742,16 @@
         }
       ],
       "license_status": "explicit_cc_by_nc_4_0",
-      "deposit_status": "not_deposited",
+      "deposit_status": "published_verified",
       "reason": null,
-      "audit_status": "eligible_pending_publication"
+      "audit_status": "published_verified",
+      "publication_status": "published_verified",
+      "zenodo_record_id": 25676083,
+      "zenodo_record_url": "https://zenodo.org/records/25676083",
+      "verified_date": "2026-12-27",
+      "workflow_run": 52055858793,
+      "license_evidence": "individual-metadata",
+      "verification_method": "Workflow public records API DOI check and unauthenticated public HTML check; original DOI retained."
     },
     {
       "article_id": "672",
@@ -2257,9 +2782,16 @@
         }
       ],
       "license_status": "explicit_cc_by_nc_4_0",
-      "deposit_status": "not_deposited",
+      "deposit_status": "published_verified",
       "reason": null,
-      "audit_status": "eligible_pending_publication"
+      "audit_status": "published_verified",
+      "publication_status": "published_verified",
+      "zenodo_record_id": 25676087,
+      "zenodo_record_url": "https://zenodo.org/records/25676087",
+      "verified_date": "2026-12-27",
+      "workflow_run": 52055858793,
+      "license_evidence": "individual-metadata",
+      "verification_method": "Workflow public records API DOI check and unauthenticated public HTML check; original DOI retained."
     },
     {
       "article_id": "662",
@@ -2286,9 +2818,16 @@
         }
       ],
       "license_status": "explicit_cc_by_nc_4_0",
-      "deposit_status": "not_deposited",
+      "deposit_status": "published_verified",
       "reason": null,
-      "audit_status": "eligible_pending_publication"
+      "audit_status": "published_verified",
+      "publication_status": "published_verified",
+      "zenodo_record_id": 25676093,
+      "zenodo_record_url": "https://zenodo.org/records/25676093",
+      "verified_date": "2026-12-27",
+      "workflow_run": 52055858793,
+      "license_evidence": "individual-metadata",
+      "verification_method": "Workflow public records API DOI check and unauthenticated public HTML check; original DOI retained."
     },
     {
       "article_id": "336",
@@ -2343,9 +2882,16 @@
         }
       ],
       "license_status": "journal_policy_review",
-      "deposit_status": "not_deposited",
+      "deposit_status": "published_verified",
       "reason": null,
-      "audit_status": "eligible_pending_publication"
+      "audit_status": "published_verified",
+      "publication_status": "published_verified",
+      "zenodo_record_id": 25676097,
+      "zenodo_record_url": "https://zenodo.org/records/25676097",
+      "verified_date": "2026-12-27",
+      "workflow_run": 52055858793,
+      "license_evidence": "pdf-and-journal-policy",
+      "verification_method": "Workflow public records API DOI check and unauthenticated public HTML check; original DOI retained."
     },
     {
       "article_id": "334",
@@ -2371,9 +2917,16 @@
         }
       ],
       "license_status": "journal_policy_review",
-      "deposit_status": "not_deposited",
+      "deposit_status": "published_verified",
       "reason": null,
-      "audit_status": "eligible_pending_publication"
+      "audit_status": "published_verified",
+      "publication_status": "published_verified",
+      "zenodo_record_id": 25676099,
+      "zenodo_record_url": "https://zenodo.org/records/25676099",
+      "verified_date": "2026-12-27",
+      "workflow_run": 52055858793,
+      "license_evidence": "pdf-and-journal-policy",
+      "verification_method": "Workflow public records API DOI check and unauthenticated public HTML check; original DOI retained."
     },
     {
       "article_id": "333",
@@ -2409,9 +2962,16 @@
         }
       ],
       "license_status": "journal_policy_review",
-      "deposit_status": "not_deposited",
+      "deposit_status": "published_verified",
       "reason": null,
-      "audit_status": "eligible_pending_publication"
+      "audit_status": "published_verified",
+      "publication_status": "published_verified",
+      "zenodo_record_id": 25676101,
+      "zenodo_record_url": "https://zenodo.org/records/25676101",
+      "verified_date": "2026-12-27",
+      "workflow_run": 52055858793,
+      "license_evidence": "pdf-and-journal-policy",
+      "verification_method": "Workflow public records API DOI check and unauthenticated public HTML check; original DOI retained."
     },
     {
       "article_id": "332",
@@ -2434,9 +2994,16 @@
         }
       ],
       "license_status": "journal_policy_review",
-      "deposit_status": "not_deposited",
+      "deposit_status": "published_verified",
       "reason": null,
-      "audit_status": "eligible_pending_publication"
+      "audit_status": "published_verified",
+      "publication_status": "published_verified",
+      "zenodo_record_id": 25676107,
+      "zenodo_record_url": "https://zenodo.org/records/25676107",
+      "verified_date": "2026-12-27",
+      "workflow_run": 52055858793,
+      "license_evidence": "pdf-and-journal-policy",
+      "verification_method": "Workflow public records API DOI check and unauthenticated public HTML check; original DOI retained."
     },
     {
       "article_id": "331",
@@ -2459,9 +3026,16 @@
         }
       ],
       "license_status": "journal_policy_review",
-      "deposit_status": "not_deposited",
+      "deposit_status": "published_verified",
       "reason": null,
-      "audit_status": "eligible_pending_publication"
+      "audit_status": "published_verified",
+      "publication_status": "published_verified",
+      "zenodo_record_id": 25676110,
+      "zenodo_record_url": "https://zenodo.org/records/25676110",
+      "verified_date": "2026-12-27",
+      "workflow_run": 52055858793,
+      "license_evidence": "pdf-and-journal-policy",
+      "verification_method": "Workflow public records API DOI check and unauthenticated public HTML check; original DOI retained."
     },
     {
       "article_id": "330",
@@ -2485,9 +3059,16 @@
         }
       ],
       "license_status": "journal_policy_review",
-      "deposit_status": "not_deposited",
+      "deposit_status": "published_verified",
       "reason": null,
-      "audit_status": "eligible_pending_publication"
+      "audit_status": "published_verified",
+      "publication_status": "published_verified",
+      "zenodo_record_id": 25676115,
+      "zenodo_record_url": "https://zenodo.org/records/25676115",
+      "verified_date": "2026-12-27",
+      "workflow_run": 52055858793,
+      "license_evidence": "pdf-and-journal-policy",
+      "verification_method": "Workflow public records API DOI check and unauthenticated public HTML check; original DOI retained."
     },
     {
       "article_id": "329",
@@ -2510,9 +3091,16 @@
         }
       ],
       "license_status": "journal_policy_review",
-      "deposit_status": "not_deposited",
+      "deposit_status": "published_verified",
       "reason": null,
-      "audit_status": "eligible_pending_publication"
+      "audit_status": "published_verified",
+      "publication_status": "published_verified",
+      "zenodo_record_id": 25676121,
+      "zenodo_record_url": "https://zenodo.org/records/25676121",
+      "verified_date": "2026-12-27",
+      "workflow_run": 52055858793,
+      "license_evidence": "pdf-and-journal-policy",
+      "verification_method": "Workflow public records API DOI check and unauthenticated public HTML check; original DOI retained."
     },
     {
       "article_id": "328",
@@ -2562,9 +3150,16 @@
         }
       ],
       "license_status": "journal_policy_review",
-      "deposit_status": "not_deposited",
+      "deposit_status": "published_verified",
       "reason": null,
-      "audit_status": "eligible_pending_publication"
+      "audit_status": "published_verified",
+      "publication_status": "published_verified",
+      "zenodo_record_id": 25676125,
+      "zenodo_record_url": "https://zenodo.org/records/25676125",
+      "verified_date": "2026-12-27",
+      "workflow_run": 52055858793,
+      "license_evidence": "pdf-and-journal-policy",
+      "verification_method": "Workflow public records API DOI check and unauthenticated public HTML check; original DOI retained."
     },
     {
       "article_id": "326",
@@ -2589,9 +3184,16 @@
         }
       ],
       "license_status": "journal_policy_review",
-      "deposit_status": "not_deposited",
+      "deposit_status": "published_verified",
       "reason": null,
-      "audit_status": "eligible_pending_publication"
+      "audit_status": "published_verified",
+      "publication_status": "published_verified",
+      "zenodo_record_id": 25676127,
+      "zenodo_record_url": "https://zenodo.org/records/25676127",
+      "verified_date": "2026-12-27",
+      "workflow_run": 52055858793,
+      "license_evidence": "pdf-and-journal-policy",
+      "verification_method": "Workflow public records API DOI check and unauthenticated public HTML check; original DOI retained."
     },
     {
       "article_id": "325",
@@ -2616,9 +3218,16 @@
         }
       ],
       "license_status": "journal_policy_review",
-      "deposit_status": "not_deposited",
+      "deposit_status": "published_verified",
       "reason": null,
-      "audit_status": "eligible_pending_publication"
+      "audit_status": "published_verified",
+      "publication_status": "published_verified",
+      "zenodo_record_id": 25676130,
+      "zenodo_record_url": "https://zenodo.org/records/25676130",
+      "verified_date": "2026-12-27",
+      "workflow_run": 52055858793,
+      "license_evidence": "pdf-and-journal-policy",
+      "verification_method": "Workflow public records API DOI check and unauthenticated public HTML check; original DOI retained."
     },
     {
       "article_id": "324",
@@ -2643,9 +3252,16 @@
         }
       ],
       "license_status": "journal_policy_review",
-      "deposit_status": "not_deposited",
+      "deposit_status": "published_verified",
       "reason": null,
-      "audit_status": "eligible_pending_publication"
+      "audit_status": "published_verified",
+      "publication_status": "published_verified",
+      "zenodo_record_id": 25676132,
+      "zenodo_record_url": "https://zenodo.org/records/25676132",
+      "verified_date": "2026-12-27",
+      "workflow_run": 52055858793,
+      "license_evidence": "pdf-and-journal-policy",
+      "verification_method": "Workflow public records API DOI check and unauthenticated public HTML check; original DOI retained."
     },
     {
       "article_id": "323",
@@ -2668,9 +3284,16 @@
         }
       ],
       "license_status": "journal_policy_review",
-      "deposit_status": "not_deposited",
+      "deposit_status": "published_verified",
       "reason": null,
-      "audit_status": "eligible_pending_publication"
+      "audit_status": "published_verified",
+      "publication_status": "published_verified",
+      "zenodo_record_id": 25676142,
+      "zenodo_record_url": "https://zenodo.org/records/25676142",
+      "verified_date": "2026-12-27",
+      "workflow_run": 52055858793,
+      "license_evidence": "pdf-and-journal-policy",
+      "verification_method": "Workflow public records API DOI check and unauthenticated public HTML check; original DOI retained."
     },
     {
       "article_id": "322",
@@ -2694,9 +3317,16 @@
         }
       ],
       "license_status": "journal_policy_review",
-      "deposit_status": "not_deposited",
+      "deposit_status": "published_verified",
       "reason": null,
-      "audit_status": "eligible_pending_publication"
+      "audit_status": "published_verified",
+      "publication_status": "published_verified",
+      "zenodo_record_id": 25676144,
+      "zenodo_record_url": "https://zenodo.org/records/25676144",
+      "verified_date": "2026-12-27",
+      "workflow_run": 52055858793,
+      "license_evidence": "pdf-and-journal-policy",
+      "verification_method": "Workflow public records API DOI check and unauthenticated public HTML check; original DOI retained."
     },
     {
       "article_id": "321",
@@ -2721,9 +3351,16 @@
         }
       ],
       "license_status": "journal_policy_review",
-      "deposit_status": "not_deposited",
+      "deposit_status": "published_verified",
       "reason": null,
-      "audit_status": "eligible_pending_publication"
+      "audit_status": "published_verified",
+      "publication_status": "published_verified",
+      "zenodo_record_id": 25676150,
+      "zenodo_record_url": "https://zenodo.org/records/25676150",
+      "verified_date": "2026-12-27",
+      "workflow_run": 52055858793,
+      "license_evidence": "pdf-and-journal-policy",
+      "verification_method": "Workflow public records API DOI check and unauthenticated public HTML check; original DOI retained."
     },
     {
       "article_id": "320",
@@ -2746,9 +3383,16 @@
         }
       ],
       "license_status": "journal_policy_review",
-      "deposit_status": "not_deposited",
+      "deposit_status": "published_verified",
       "reason": null,
-      "audit_status": "eligible_pending_publication"
+      "audit_status": "published_verified",
+      "publication_status": "published_verified",
+      "zenodo_record_id": 25676156,
+      "zenodo_record_url": "https://zenodo.org/records/25676156",
+      "verified_date": "2026-12-27",
+      "workflow_run": 52055858793,
+      "license_evidence": "pdf-and-journal-policy",
+      "verification_method": "Workflow public records API DOI check and unauthenticated public HTML check; original DOI retained."
     },
     {
       "article_id": "319",
@@ -2771,9 +3415,16 @@
         }
       ],
       "license_status": "journal_policy_review",
-      "deposit_status": "not_deposited",
+      "deposit_status": "published_verified",
       "reason": null,
-      "audit_status": "eligible_pending_publication"
+      "audit_status": "published_verified",
+      "publication_status": "published_verified",
+      "zenodo_record_id": 25676160,
+      "zenodo_record_url": "https://zenodo.org/records/25676160",
+      "verified_date": "2026-12-27",
+      "workflow_run": 52055858793,
+      "license_evidence": "pdf-and-journal-policy",
+      "verification_method": "Workflow public records API DOI check and unauthenticated public HTML check; original DOI retained."
     },
     {
       "article_id": "318",
@@ -2799,9 +3450,16 @@
         }
       ],
       "license_status": "journal_policy_review",
-      "deposit_status": "not_deposited",
+      "deposit_status": "published_verified",
       "reason": null,
-      "audit_status": "eligible_pending_publication"
+      "audit_status": "published_verified",
+      "publication_status": "published_verified",
+      "zenodo_record_id": 25676162,
+      "zenodo_record_url": "https://zenodo.org/records/25676162",
+      "verified_date": "2026-12-27",
+      "workflow_run": 52055858793,
+      "license_evidence": "pdf-and-journal-policy",
+      "verification_method": "Workflow public records API DOI check and unauthenticated public HTML check; original DOI retained."
     },
     {
       "article_id": "659",
@@ -2826,9 +3484,16 @@
         }
       ],
       "license_status": "explicit_cc_by_nc_4_0",
-      "deposit_status": "not_deposited",
+      "deposit_status": "published_verified",
       "reason": null,
-      "audit_status": "eligible_pending_publication"
+      "audit_status": "published_verified",
+      "publication_status": "published_verified",
+      "zenodo_record_id": 25676166,
+      "zenodo_record_url": "https://zenodo.org/records/25676166",
+      "verified_date": "2026-12-27",
+      "workflow_run": 52055858793,
+      "license_evidence": "individual-metadata",
+      "verification_method": "Workflow public records API DOI check and unauthenticated public HTML check; original DOI retained."
     },
     {
       "article_id": "655",
@@ -2851,9 +3516,16 @@
         }
       ],
       "license_status": "explicit_cc_by_nc_4_0",
-      "deposit_status": "not_deposited",
+      "deposit_status": "published_verified",
       "reason": null,
-      "audit_status": "eligible_pending_publication"
+      "audit_status": "published_verified",
+      "publication_status": "published_verified",
+      "zenodo_record_id": 25676170,
+      "zenodo_record_url": "https://zenodo.org/records/25676170",
+      "verified_date": "2026-12-27",
+      "workflow_run": 52055858793,
+      "license_evidence": "individual-metadata",
+      "verification_method": "Workflow public records API DOI check and unauthenticated public HTML check; original DOI retained."
     },
     {
       "article_id": "650",
@@ -2876,9 +3548,16 @@
         }
       ],
       "license_status": "explicit_cc_by_nc_4_0",
-      "deposit_status": "not_deposited",
+      "deposit_status": "published_verified",
       "reason": null,
-      "audit_status": "eligible_pending_publication"
+      "audit_status": "published_verified",
+      "publication_status": "published_verified",
+      "zenodo_record_id": 25676176,
+      "zenodo_record_url": "https://zenodo.org/records/25676176",
+      "verified_date": "2026-12-27",
+      "workflow_run": 52055858793,
+      "license_evidence": "individual-metadata",
+      "verification_method": "Workflow public records API DOI check and unauthenticated public HTML check; original DOI retained."
     },
     {
       "article_id": "590",
@@ -2901,9 +3580,16 @@
         }
       ],
       "license_status": "journal_policy_review",
-      "deposit_status": "not_deposited",
+      "deposit_status": "published_verified",
       "reason": null,
-      "audit_status": "eligible_pending_publication"
+      "audit_status": "published_verified",
+      "publication_status": "published_verified",
+      "zenodo_record_id": 25676179,
+      "zenodo_record_url": "https://zenodo.org/records/25676179",
+      "verified_date": "2026-12-27",
+      "workflow_run": 52055858793,
+      "license_evidence": "pdf-and-journal-policy",
+      "verification_method": "Workflow public records API DOI check and unauthenticated public HTML check; original DOI retained."
     },
     {
       "article_id": "317",
@@ -2927,9 +3613,16 @@
         }
       ],
       "license_status": "journal_policy_review",
-      "deposit_status": "not_deposited",
+      "deposit_status": "published_verified",
       "reason": null,
-      "audit_status": "eligible_pending_publication"
+      "audit_status": "published_verified",
+      "publication_status": "published_verified",
+      "zenodo_record_id": 25676185,
+      "zenodo_record_url": "https://zenodo.org/records/25676185",
+      "verified_date": "2026-12-27",
+      "workflow_run": 52055858793,
+      "license_evidence": "pdf-and-journal-policy",
+      "verification_method": "Workflow public records API DOI check and unauthenticated public HTML check; original DOI retained."
     },
     {
       "article_id": "316",
@@ -2952,9 +3645,16 @@
         }
       ],
       "license_status": "journal_policy_review",
-      "deposit_status": "not_deposited",
+      "deposit_status": "published_verified",
       "reason": null,
-      "audit_status": "eligible_pending_publication"
+      "audit_status": "published_verified",
+      "publication_status": "published_verified",
+      "zenodo_record_id": 25676192,
+      "zenodo_record_url": "https://zenodo.org/records/25676192",
+      "verified_date": "2026-12-27",
+      "workflow_run": 52055858793,
+      "license_evidence": "pdf-and-journal-policy",
+      "verification_method": "Workflow public records API DOI check and unauthenticated public HTML check; original DOI retained."
     },
     {
       "article_id": "315",
@@ -2979,9 +3679,16 @@
         }
       ],
       "license_status": "journal_policy_review",
-      "deposit_status": "not_deposited",
+      "deposit_status": "published_verified",
       "reason": null,
-      "audit_status": "eligible_pending_publication"
+      "audit_status": "published_verified",
+      "publication_status": "published_verified",
+      "zenodo_record_id": 25676198,
+      "zenodo_record_url": "https://zenodo.org/records/25676198",
+      "verified_date": "2026-12-27",
+      "workflow_run": 52055858793,
+      "license_evidence": "pdf-and-journal-policy",
+      "verification_method": "Workflow public records API DOI check and unauthenticated public HTML check; original DOI retained."
     },
     {
       "article_id": "314",
@@ -3004,9 +3711,16 @@
         }
       ],
       "license_status": "journal_policy_review",
-      "deposit_status": "not_deposited",
+      "deposit_status": "published_verified",
       "reason": null,
-      "audit_status": "eligible_pending_publication"
+      "audit_status": "published_verified",
+      "publication_status": "published_verified",
+      "zenodo_record_id": 25676202,
+      "zenodo_record_url": "https://zenodo.org/records/25676202",
+      "verified_date": "2026-12-27",
+      "workflow_run": 52055858793,
+      "license_evidence": "pdf-and-journal-policy",
+      "verification_method": "Workflow public records API DOI check and unauthenticated public HTML check; original DOI retained."
     },
     {
       "article_id": "313",
@@ -3031,9 +3745,16 @@
         }
       ],
       "license_status": "journal_policy_review",
-      "deposit_status": "not_deposited",
+      "deposit_status": "published_verified",
       "reason": null,
-      "audit_status": "eligible_pending_publication"
+      "audit_status": "published_verified",
+      "publication_status": "published_verified",
+      "zenodo_record_id": 25676204,
+      "zenodo_record_url": "https://zenodo.org/records/25676204",
+      "verified_date": "2026-12-27",
+      "workflow_run": 52055858793,
+      "license_evidence": "pdf-and-journal-policy",
+      "verification_method": "Workflow public records API DOI check and unauthenticated public HTML check; original DOI retained."
     },
     {
       "article_id": "312",
@@ -3058,9 +3779,16 @@
         }
       ],
       "license_status": "journal_policy_review",
-      "deposit_status": "not_deposited",
+      "deposit_status": "published_verified",
       "reason": null,
-      "audit_status": "eligible_pending_publication"
+      "audit_status": "published_verified",
+      "publication_status": "published_verified",
+      "zenodo_record_id": 25676209,
+      "zenodo_record_url": "https://zenodo.org/records/25676209",
+      "verified_date": "2026-12-27",
+      "workflow_run": 52055858793,
+      "license_evidence": "pdf-and-journal-policy",
+      "verification_method": "Workflow public records API DOI check and unauthenticated public HTML check; original DOI retained."
     },
     {
       "article_id": "311",
@@ -3135,9 +3863,16 @@
         }
       ],
       "license_status": "journal_policy_review",
-      "deposit_status": "not_deposited",
+      "deposit_status": "published_verified",
       "reason": null,
-      "audit_status": "eligible_pending_publication"
+      "audit_status": "published_verified",
+      "publication_status": "published_verified",
+      "zenodo_record_id": 25676214,
+      "zenodo_record_url": "https://zenodo.org/records/25676214",
+      "verified_date": "2026-12-27",
+      "workflow_run": 52055858793,
+      "license_evidence": "pdf-and-journal-policy",
+      "verification_method": "Workflow public records API DOI check and unauthenticated public HTML check; original DOI retained."
     },
     {
       "article_id": "651",
@@ -3160,9 +3895,16 @@
         }
       ],
       "license_status": "explicit_cc_by_nc_4_0",
-      "deposit_status": "not_deposited",
+      "deposit_status": "published_verified",
       "reason": null,
-      "audit_status": "eligible_pending_publication"
+      "audit_status": "published_verified",
+      "publication_status": "published_verified",
+      "zenodo_record_id": 25676219,
+      "zenodo_record_url": "https://zenodo.org/records/25676219",
+      "verified_date": "2026-12-27",
+      "workflow_run": 52055858793,
+      "license_evidence": "individual-metadata",
+      "verification_method": "Workflow public records API DOI check and unauthenticated public HTML check; original DOI retained."
     },
     {
       "article_id": "308",
@@ -3213,9 +3955,16 @@
         }
       ],
       "license_status": "journal_policy_review",
-      "deposit_status": "not_deposited",
+      "deposit_status": "published_verified",
       "reason": null,
-      "audit_status": "eligible_pending_publication"
+      "audit_status": "published_verified",
+      "publication_status": "published_verified",
+      "zenodo_record_id": 25676221,
+      "zenodo_record_url": "https://zenodo.org/records/25676221",
+      "verified_date": "2026-12-27",
+      "workflow_run": 52055858793,
+      "license_evidence": "pdf-and-journal-policy",
+      "verification_method": "Workflow public records API DOI check and unauthenticated public HTML check; original DOI retained."
     },
     {
       "article_id": "306",
@@ -3238,9 +3987,16 @@
         }
       ],
       "license_status": "journal_policy_review",
-      "deposit_status": "not_deposited",
+      "deposit_status": "published_verified",
       "reason": null,
-      "audit_status": "eligible_pending_publication"
+      "audit_status": "published_verified",
+      "publication_status": "published_verified",
+      "zenodo_record_id": 25676231,
+      "zenodo_record_url": "https://zenodo.org/records/25676231",
+      "verified_date": "2026-12-27",
+      "workflow_run": 52055858793,
+      "license_evidence": "pdf-and-journal-policy",
+      "verification_method": "Workflow public records API DOI check and unauthenticated public HTML check; original DOI retained."
     },
     {
       "article_id": "305",
@@ -3907,9 +4663,16 @@
         }
       ],
       "license_status": "explicit_cc_by_nc_4_0",
-      "deposit_status": "not_deposited",
+      "deposit_status": "published_verified",
       "reason": null,
-      "audit_status": "eligible_pending_publication"
+      "audit_status": "published_verified",
+      "publication_status": "published_verified",
+      "zenodo_record_id": 25676234,
+      "zenodo_record_url": "https://zenodo.org/records/25676234",
+      "verified_date": "2026-12-27",
+      "workflow_run": 52055858793,
+      "license_evidence": "individual-metadata",
+      "verification_method": "Workflow public records API DOI check and unauthenticated public HTML check; original DOI retained."
     },
     {
       "article_id": "280",
@@ -3933,9 +4696,16 @@
         }
       ],
       "license_status": "explicit_cc_by_nc_4_0",
-      "deposit_status": "not_deposited",
+      "deposit_status": "published_verified",
       "reason": null,
-      "audit_status": "eligible_pending_publication"
+      "audit_status": "published_verified",
+      "publication_status": "published_verified",
+      "zenodo_record_id": 25676238,
+      "zenodo_record_url": "https://zenodo.org/records/25676238",
+      "verified_date": "2026-12-27",
+      "workflow_run": 52055858793,
+      "license_evidence": "individual-metadata",
+      "verification_method": "Workflow public records API DOI check and unauthenticated public HTML check; original DOI retained."
     },
     {
       "article_id": "279",
@@ -3958,9 +4728,16 @@
         }
       ],
       "license_status": "explicit_cc_by_nc_4_0",
-      "deposit_status": "not_deposited",
+      "deposit_status": "published_verified",
       "reason": null,
-      "audit_status": "eligible_pending_publication"
+      "audit_status": "published_verified",
+      "publication_status": "published_verified",
+      "zenodo_record_id": 25676243,
+      "zenodo_record_url": "https://zenodo.org/records/25676243",
+      "verified_date": "2026-12-27",
+      "workflow_run": 52055858793,
+      "license_evidence": "individual-metadata",
+      "verification_method": "Workflow public records API DOI check and unauthenticated public HTML check; original DOI retained."
     },
     {
       "article_id": "278",
@@ -3983,9 +4760,16 @@
         }
       ],
       "license_status": "explicit_cc_by_nc_4_0",
-      "deposit_status": "not_deposited",
+      "deposit_status": "published_verified",
       "reason": null,
-      "audit_status": "eligible_pending_publication"
+      "audit_status": "published_verified",
+      "publication_status": "published_verified",
+      "zenodo_record_id": 25676249,
+      "zenodo_record_url": "https://zenodo.org/records/25676249",
+      "verified_date": "2026-12-27",
+      "workflow_run": 52055858793,
+      "license_evidence": "individual-metadata",
+      "verification_method": "Workflow public records API DOI check and unauthenticated public HTML check; original DOI retained."
     },
     {
       "article_id": "277",
@@ -4008,9 +4792,16 @@
         }
       ],
       "license_status": "explicit_cc_by_nc_4_0",
-      "deposit_status": "not_deposited",
+      "deposit_status": "published_verified",
       "reason": null,
-      "audit_status": "eligible_pending_publication"
+      "audit_status": "published_verified",
+      "publication_status": "published_verified",
+      "zenodo_record_id": 25676253,
+      "zenodo_record_url": "https://zenodo.org/records/25676253",
+      "verified_date": "2026-12-27",
+      "workflow_run": 52055858793,
+      "license_evidence": "individual-metadata",
+      "verification_method": "Workflow public records API DOI check and unauthenticated public HTML check; original DOI retained."
     },
     {
       "article_id": "276",
@@ -4033,9 +4824,16 @@
         }
       ],
       "license_status": "explicit_cc_by_nc_4_0",
-      "deposit_status": "not_deposited",
+      "deposit_status": "published_verified",
       "reason": null,
-      "audit_status": "eligible_pending_publication"
+      "audit_status": "published_verified",
+      "publication_status": "published_verified",
+      "zenodo_record_id": 25676256,
+      "zenodo_record_url": "https://zenodo.org/records/25676256",
+      "verified_date": "2026-12-27",
+      "workflow_run": 52055858793,
+      "license_evidence": "individual-metadata",
+      "verification_method": "Workflow public records API DOI check and unauthenticated public HTML check; original DOI retained."
     },
     {
       "article_id": "245",
@@ -4058,9 +4856,16 @@
         }
       ],
       "license_status": "explicit_cc_by_nc_4_0",
-      "deposit_status": "not_deposited",
+      "deposit_status": "published_verified",
       "reason": null,
-      "audit_status": "eligible_pending_publication"
+      "audit_status": "published_verified",
+      "publication_status": "published_verified",
+      "zenodo_record_id": 25676260,
+      "zenodo_record_url": "https://zenodo.org/records/25676260",
+      "verified_date": "2026-12-27",
+      "workflow_run": 52055858793,
+      "license_evidence": "individual-metadata",
+      "verification_method": "Workflow public records API DOI check and unauthenticated public HTML check; original DOI retained."
     },
     {
       "article_id": "244",
@@ -4083,9 +4888,16 @@
         }
       ],
       "license_status": "explicit_cc_by_nc_4_0",
-      "deposit_status": "not_deposited",
+      "deposit_status": "published_verified",
       "reason": null,
-      "audit_status": "eligible_pending_publication"
+      "audit_status": "published_verified",
+      "publication_status": "published_verified",
+      "zenodo_record_id": 25676265,
+      "zenodo_record_url": "https://zenodo.org/records/25676265",
+      "verified_date": "2026-12-27",
+      "workflow_run": 52055858793,
+      "license_evidence": "individual-metadata",
+      "verification_method": "Workflow public records API DOI check and unauthenticated public HTML check; original DOI retained."
     },
     {
       "article_id": "243",
@@ -4109,23 +4921,48 @@
         }
       ],
       "license_status": "explicit_cc_by_nc_4_0",
-      "deposit_status": "not_deposited",
+      "deposit_status": "published_verified",
       "reason": null,
-      "audit_status": "eligible_pending_publication"
+      "audit_status": "published_verified",
+      "publication_status": "published_verified",
+      "zenodo_record_id": 25676271,
+      "zenodo_record_url": "https://zenodo.org/records/25676271",
+      "verified_date": "2026-12-27",
+      "workflow_run": 52055858793,
+      "license_evidence": "individual-metadata",
+      "verification_method": "Workflow public records API DOI check and unauthenticated public HTML check; original DOI retained."
     }
   ],
   "preservation_audit": {
     "date": "2026-12-27",
     "source_records": 154,
-    "published_verified": 4,
-    "eligible_pending_publication": 117,
+    "published_verified": 121,
+    "eligible_pending_publication": 0,
     "license_review_required": 31,
     "excluded_missing_pdf_or_doi_or_retracted": 2,
     "failed_batch_run": 52053878667,
     "diagnostic_run": 52054314299,
     "verified_upload_run": 52054493983,
-    "temporary_publishing_token": "new authorized temporary token active for this batch only; revoke when terminal",
+    "temporary_publishing_token": "Revoked after terminal run; absence verified in Zenodo application settings on 2026-12-27.",
     "active_batch_run": 52055858793,
-    "active_batch_status": "dispatched; awaiting verified outcome"
+    "active_batch_status": "completed successfully; terminal report verified",
+    "completed_batch_run": 52055858793,
+    "batch_job_id": 160957398295,
+    "batch_completed_at": "2026-12-27T04:39:01Z",
+    "batch_counts": {
+      "published": 117,
+      "previously_verified": 3,
+      "already_published": 1,
+      "failed": 0,
+      "review_required": 33,
+      "license_review_required": 31,
+      "excluded": 2
+    },
+    "new_publication_license_evidence": {
+      "individual-metadata": 41,
+      "pdf-and-journal-policy": 76
+    },
+    "batch_report_url": "https://github.com/uprightpub/abcresearchalert/actions/runs/52055858793/artifacts/17954664964",
+    "verification_method": "The workflow records published only after matching the original DOI in the public records API, confirming submitted legacy metadata, and fetching the public HTML without authentication to check original DOI, publisher, ISSN, PDF filename and CC BY-NC 4.0 license. Earlier four verified records retained."
   }
 }
