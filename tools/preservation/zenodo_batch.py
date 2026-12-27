@@ -65,10 +65,90 @@ def owned(token):
         records.extend(x)
         if len(x)<100: return records
     raise ValueError("account scan incomplete")
+
+def enrich(meta, copyright):
+    # The original DOI is supplied through the documented legacy DOI field.
+    # Include publisher/ISSN in plain metadata as well as dedicated fields.
+    m=dict(meta)
+    m["publisher"]="Asian Business Consortium"
+    m["journal_issn"]="2413-5224"
+    if copyright: m["copyright"]=copyright
+    m["description"] += "<p>Original publisher: Asian Business Consortium. Journal ISSN: 2413-5224.</p>"
+    return m
+def rdm_payload(meta, copyright):
+    creators=[]
+    for c in meta["creators"]:
+        n=c["name"].split(", ",1)
+        person={"type":"personal","family_name":n[0]}
+        if len(n)>1: person["given_name"]=n[1]
+        creator={"person_or_org":person}
+        if c.get("affiliation"): creator["affiliations"]=[{"name":c["affiliation"]}]
+        creators.append(creator)
+    m={"resource_type":{"id":"publication-article"},"title":meta["title"],"creators":creators,
+       "publication_date":meta["publication_date"],"description":meta["description"],
+       "publisher":"Asian Business Consortium","rights":[{"id":"cc-by-nc-4.0"}]}
+    if copyright: m["copyright"]=copyright
+    if meta.get("keywords"): m["subjects"]=[{"subject":k} for k in meta["keywords"] if k]
+    return {"metadata":m,"access":{"record":"public","files":"public"},"files":{"enabled":True},
+            "pids":{"doi":{"identifier":meta["doi"],"provider":"external"}},
+            "custom_fields":{"journal:journal":{"title":"ABC Research Alert","issn":"2413-5224",
+               "volume":meta["journal_volume"],"issue":meta["journal_issue"],"pages":meta["journal_pages"]}}}
+def audit_fields(x):
+    m=x.get("metadata") or {}
+    p=x.get("pids") or {}
+    return {"id":x.get("id"),"doi":m.get("doi") or x.get("doi") or (p.get("doi") or {}).get("identifier"),
+        "provider":(p.get("doi") or {}).get("provider"),"publisher":m.get("publisher"),
+        "issn":m.get("journal_issn") or (x.get("custom_fields",{}).get("journal:journal") or {}).get("issn"),
+        "copyright":bool(m.get("copyright")),"submitted":x.get("submitted"),"keys":sorted(x.keys())}
+def verify_doi(x, doi):
+    fields=audit_fields(x)
+    if fields["doi"]!=doi or fields["provider"] not in (None,"external"):
+        raise ValueError("external DOI mismatch")
+def create_test(rows, token):
+    r=next(r for r in rows if str(r["id"])=="676")
+    meta,data,copyright,evidence=prepare(r)
+    doi=meta["doi"]
+    for item in owned(token):
+        m=item.get("metadata",{})
+        if str(m.get("doi",item.get("doi",""))).casefold()==doi.casefold() or normalized(m.get("title",""))==normalized(meta["title"]):
+            raise ValueError("Existing account deposit found: "+str(item.get("id")))
+    found=api("/api/records?"+urllib.parse.urlencode({"q":'doi:"'+doi+'"',"size":100}),token)
+    if not isinstance(found.get("hits",{}).get("hits"),list) or found["hits"]["hits"]:
+        raise ValueError("Existing public record or search not verified")
+    obj=api("/api/deposit/depositions",token,"POST",{"metadata":enrich(meta,copyright)})
+    ident=obj.get("id")
+    if not isinstance(ident,int): raise ValueError("unexpected draft ID")
+    print("TEST_DRAFT_ID",ident,flush=True)
+    legacy_path="/api/deposit/depositions/"+str(ident)
+    path="/api/records/"+str(ident)+"/draft"
+    current=api(legacy_path,token)
+    verify_doi(current,doi)
+    if current.get("submitted") is not False: raise ValueError("draft submitted unexpectedly")
+    print("LEGACY_BEFORE",json.dumps(audit_fields(current)),flush=True)
+    print("RDM_BEFORE",json.dumps(audit_fields(api(path,token))),flush=True)
+    try:
+        response=api(path,token,"PUT",rdm_payload(meta,copyright))
+        print("RDM_UPDATE",json.dumps(audit_fields(response)),flush=True)
+    except RuntimeError as e: print("RDM_UPDATE_FAILED",str(e),flush=True)
+    current=api(legacy_path,token); verify_doi(current,doi)
+    latest=api(path,token);verify_doi(latest,doi)
+    print("LEGACY_AFTER",json.dumps(audit_fields(current)),flush=True)
+    print("RDM_AFTER",json.dumps(audit_fields(latest)),flush=True)
+    bucket=current.get("links",{}).get("bucket") or obj.get("links",{}).get("bucket")
+    if not isinstance(bucket,str): raise ValueError("missing bucket")
+    result=api(bucket.rstrip("/")+"/ABCRA-676.pdf",token,"PUT",data,"application/octet-stream")
+    if result.get("size")!=len(data) or result.get("checksum")!="md5:"+hashlib.md5(data).hexdigest(): raise ValueError("upload checksum mismatch")
+    print("TEST_UPLOADED",json.dumps({"id":ident,"doi":doi,"bytes":len(data)}),flush=True)
+
 def main():
-    p=argparse.ArgumentParser();p.add_argument("--operation",choices=["audit","publish"],default="audit");p.add_argument("--limit",type=int,default=1);args=p.parse_args()
+    p=argparse.ArgumentParser();p.add_argument("--operation",choices=["audit","publish","test-draft"],default="audit");p.add_argument("--limit",type=int,default=1);args=p.parse_args()
     if not 1<=args.limit<=152: raise ValueError("invalid batch limit")
     raw=json.loads((SITE/"data/articles.json").read_text());rows=raw if isinstance(raw,list) else raw["articles"]
+    if args.operation=="test-draft":
+        token=os.environ.get("ZENODO_ACCESS_TOKEN","").strip()
+        if not token: raise ValueError("missing draft-only API token")
+        create_test(rows,token)
+        return
     counts={}; results=[]; valid=[]
     def log(r,status,**details):
         rec={"id":str(r["id"]),"doi":r.get("doi"),"status":status,**details}
