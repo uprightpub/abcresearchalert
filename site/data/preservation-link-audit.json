@@ -1,0 +1,16 @@
+{
+  "status": "pass",
+  "inventory_date": "2026-12-27",
+  "counts": {
+    "article_pages_checked": 308,
+    "pages_with_verified_zenodo_link": 242,
+    "canonical_articles_with_zenodo_link": 121,
+    "canonical_articles_without_zenodo_link": 33
+  },
+  "unique_doi_mappings": 121,
+  "unique_zenodo_records": 121,
+  "unlinked_license_review": 31,
+  "unlinked_excluded": 2,
+  "source_publication_doi_and_canonical_unchanged": true,
+  "verification": "Verified publication inventory matched to article metadata and source PDF checksum manifest; all canonical pages and legacy routes checked; only confirmed links shown; all links open in new tab."
+}

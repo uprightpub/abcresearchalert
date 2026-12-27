@@ -1,3 +1,2 @@
 User-agent: *
 Allow: /
-Sitemap: https://abcresearchalert.com/sitemap.xml
