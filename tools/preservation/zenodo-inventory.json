@@ -65,8 +65,13 @@
         }
       ],
       "license_status": "explicit_cc_by_nc_4_0",
-      "deposit_status": "not_deposited",
-      "reason": null
+      "deposit_status": "published_verified",
+      "reason": null,
+      "publication_status": "published_verified",
+      "zenodo_record_id": 25675388,
+      "zenodo_record_url": "https://zenodo.org/records/25675388",
+      "verified_date": "2026-12-27",
+      "workflow_run": 52054493983
     },
     {
       "article_id": "676",
@@ -90,7 +95,8 @@
       ],
       "license_status": "explicit_cc_by_nc_4_0",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "eligible_pending_publication"
     },
     {
       "article_id": "673",
@@ -114,7 +120,8 @@
       ],
       "license_status": "explicit_cc_by_nc_4_0",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "eligible_pending_publication"
     },
     {
       "article_id": "668",
@@ -142,7 +149,8 @@
       ],
       "license_status": "explicit_cc_by_nc_4_0",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "eligible_pending_publication"
     },
     {
       "article_id": "667",
@@ -169,7 +177,8 @@
       ],
       "license_status": "explicit_cc_by_nc_4_0",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "eligible_pending_publication"
     },
     {
       "article_id": "664",
@@ -194,7 +203,8 @@
       ],
       "license_status": "explicit_cc_by_nc_4_0",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "eligible_pending_publication"
     },
     {
       "article_id": "658",
@@ -220,7 +230,8 @@
       ],
       "license_status": "explicit_cc_by_nc_4_0",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "eligible_pending_publication"
     },
     {
       "article_id": "657",
@@ -244,7 +255,8 @@
       ],
       "license_status": "explicit_cc_by_nc_4_0",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "eligible_pending_publication"
     },
     {
       "article_id": "656",
@@ -269,7 +281,8 @@
       ],
       "license_status": "explicit_cc_by_nc_4_0",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "eligible_pending_publication"
     },
     {
       "article_id": "652",
@@ -294,7 +307,8 @@
       ],
       "license_status": "explicit_cc_by_nc_4_0",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "eligible_pending_publication"
     },
     {
       "article_id": "647",
@@ -318,7 +332,8 @@
       ],
       "license_status": "explicit_cc_by_nc_4_0",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "eligible_pending_publication"
     },
     {
       "article_id": "646",
@@ -343,7 +358,8 @@
       ],
       "license_status": "explicit_cc_by_nc_4_0",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "eligible_pending_publication"
     },
     {
       "article_id": "653",
@@ -369,7 +385,8 @@
       ],
       "license_status": "explicit_cc_by_nc_4_0",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "eligible_pending_publication"
     },
     {
       "article_id": "644",
@@ -395,7 +412,8 @@
       ],
       "license_status": "journal_policy_review",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "eligible_pending_publication"
     },
     {
       "article_id": "643",
@@ -426,7 +444,8 @@
       ],
       "license_status": "journal_policy_review",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "eligible_pending_publication"
     },
     {
       "article_id": "640",
@@ -450,7 +469,8 @@
       ],
       "license_status": "journal_policy_review",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "eligible_pending_publication"
     },
     {
       "article_id": "639",
@@ -475,7 +495,8 @@
       ],
       "license_status": "journal_policy_review",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "eligible_pending_publication"
     },
     {
       "article_id": "638",
@@ -503,7 +524,8 @@
       ],
       "license_status": "journal_policy_review",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "eligible_pending_publication"
     },
     {
       "article_id": "631",
@@ -529,7 +551,8 @@
       ],
       "license_status": "journal_policy_review",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "eligible_pending_publication"
     },
     {
       "article_id": "630",
@@ -549,7 +572,9 @@
       "pdfs": [],
       "license_status": "excluded",
       "deposit_status": "not_deposited",
-      "reason": "Retracted"
+      "reason": "Retracted",
+      "audit_status": "review_required",
+      "audit_reason": "retracted or missing original DOI/PDF"
     },
     {
       "article_id": "629",
@@ -575,7 +600,8 @@
       ],
       "license_status": "journal_policy_review",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "eligible_pending_publication"
     },
     {
       "article_id": "626",
@@ -601,7 +627,8 @@
       ],
       "license_status": "journal_policy_review",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "eligible_pending_publication"
     },
     {
       "article_id": "618",
@@ -627,7 +654,8 @@
       ],
       "license_status": "journal_policy_review",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "eligible_pending_publication"
     },
     {
       "article_id": "613",
@@ -654,7 +682,8 @@
       ],
       "license_status": "journal_policy_review",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "eligible_pending_publication"
     },
     {
       "article_id": "612",
@@ -680,7 +709,8 @@
       ],
       "license_status": "journal_policy_review",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "eligible_pending_publication"
     },
     {
       "article_id": "611",
@@ -706,7 +736,8 @@
       ],
       "license_status": "journal_policy_review",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "eligible_pending_publication"
     },
     {
       "article_id": "610",
@@ -733,7 +764,8 @@
       ],
       "license_status": "journal_policy_review",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "eligible_pending_publication"
     },
     {
       "article_id": "608",
@@ -760,7 +792,8 @@
       ],
       "license_status": "journal_policy_review",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "eligible_pending_publication"
     },
     {
       "article_id": "604",
@@ -784,7 +817,8 @@
       ],
       "license_status": "journal_policy_review",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "eligible_pending_publication"
     },
     {
       "article_id": "600",
@@ -809,7 +843,8 @@
       ],
       "license_status": "journal_policy_review",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "eligible_pending_publication"
     },
     {
       "article_id": "588",
@@ -834,7 +869,8 @@
       ],
       "license_status": "journal_policy_review",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "eligible_pending_publication"
     },
     {
       "article_id": "584",
@@ -859,7 +895,8 @@
       ],
       "license_status": "journal_policy_review",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "eligible_pending_publication"
     },
     {
       "article_id": "581",
@@ -885,7 +922,8 @@
       ],
       "license_status": "journal_policy_review",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "eligible_pending_publication"
     },
     {
       "article_id": "573",
@@ -909,7 +947,8 @@
       ],
       "license_status": "journal_policy_review",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "eligible_pending_publication"
     },
     {
       "article_id": "567",
@@ -934,7 +973,8 @@
       ],
       "license_status": "journal_policy_review",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "eligible_pending_publication"
     },
     {
       "article_id": "563",
@@ -958,7 +998,8 @@
       ],
       "license_status": "journal_policy_review",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "eligible_pending_publication"
     },
     {
       "article_id": "561",
@@ -983,7 +1024,8 @@
       ],
       "license_status": "journal_policy_review",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "eligible_pending_publication"
     },
     {
       "article_id": "557",
@@ -1009,7 +1051,8 @@
       ],
       "license_status": "journal_policy_review",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "eligible_pending_publication"
     },
     {
       "article_id": "544",
@@ -1036,7 +1079,8 @@
       ],
       "license_status": "journal_policy_review",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "eligible_pending_publication"
     },
     {
       "article_id": "525",
@@ -1063,7 +1107,8 @@
       ],
       "license_status": "journal_policy_review",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "eligible_pending_publication"
     },
     {
       "article_id": "513",
@@ -1090,7 +1135,8 @@
       ],
       "license_status": "journal_policy_review",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "eligible_pending_publication"
     },
     {
       "article_id": "504",
@@ -1114,7 +1160,8 @@
       ],
       "license_status": "journal_policy_review",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "eligible_pending_publication"
     },
     {
       "article_id": "661",
@@ -1138,7 +1185,8 @@
       ],
       "license_status": "explicit_cc_by_nc_4_0",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "eligible_pending_publication"
     },
     {
       "article_id": "497",
@@ -1163,7 +1211,8 @@
       ],
       "license_status": "journal_policy_review",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "eligible_pending_publication"
     },
     {
       "article_id": "496",
@@ -1187,7 +1236,8 @@
       ],
       "license_status": "journal_policy_review",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "eligible_pending_publication"
     },
     {
       "article_id": "489",
@@ -1214,7 +1264,8 @@
       ],
       "license_status": "journal_policy_review",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "eligible_pending_publication"
     },
     {
       "article_id": "488",
@@ -1240,7 +1291,8 @@
       ],
       "license_status": "journal_policy_review",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "eligible_pending_publication"
     },
     {
       "article_id": "485",
@@ -1264,7 +1316,8 @@
       ],
       "license_status": "journal_policy_review",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "eligible_pending_publication"
     },
     {
       "article_id": "482",
@@ -1288,7 +1341,8 @@
       ],
       "license_status": "journal_policy_review",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "eligible_pending_publication"
     },
     {
       "article_id": "477",
@@ -1316,7 +1370,8 @@
       ],
       "license_status": "journal_policy_review",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "eligible_pending_publication"
     },
     {
       "article_id": "469",
@@ -1343,7 +1398,8 @@
       ],
       "license_status": "journal_policy_review",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "eligible_pending_publication"
     },
     {
       "article_id": "455",
@@ -1368,7 +1424,8 @@
       ],
       "license_status": "journal_policy_review",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "eligible_pending_publication"
     },
     {
       "article_id": "451",
@@ -1393,7 +1450,8 @@
       ],
       "license_status": "journal_policy_review",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "eligible_pending_publication"
     },
     {
       "article_id": "449",
@@ -1422,7 +1480,8 @@
       ],
       "license_status": "journal_policy_review",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "eligible_pending_publication"
     },
     {
       "article_id": "448",
@@ -1447,7 +1506,8 @@
       ],
       "license_status": "journal_policy_review",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "eligible_pending_publication"
     },
     {
       "article_id": "447",
@@ -1474,7 +1534,8 @@
       ],
       "license_status": "journal_policy_review",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "eligible_pending_publication"
     },
     {
       "article_id": "663",
@@ -1499,7 +1560,9 @@
       "pdfs": [],
       "license_status": "excluded",
       "deposit_status": "not_deposited",
-      "reason": "Missing PDF"
+      "reason": "Missing PDF",
+      "audit_status": "review_required",
+      "audit_reason": "retracted or missing original DOI/PDF"
     },
     {
       "article_id": "660",
@@ -1523,7 +1586,8 @@
       ],
       "license_status": "explicit_cc_by_nc_4_0",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "eligible_pending_publication"
     },
     {
       "article_id": "654",
@@ -1549,7 +1613,8 @@
       ],
       "license_status": "explicit_cc_by_nc_4_0",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "eligible_pending_publication"
     },
     {
       "article_id": "602",
@@ -1575,7 +1640,9 @@
       ],
       "license_status": "journal_policy_review",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "review_required",
+      "audit_reason": "individual license not established by PDF and source policy"
     },
     {
       "article_id": "546",
@@ -1599,7 +1666,9 @@
       ],
       "license_status": "journal_policy_review",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "review_required",
+      "audit_reason": "individual license not established by PDF and source policy"
     },
     {
       "article_id": "270",
@@ -1623,7 +1692,8 @@
       ],
       "license_status": "explicit_cc_by_nc_4_0",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "eligible_pending_publication"
     },
     {
       "article_id": "269",
@@ -1649,7 +1719,8 @@
       ],
       "license_status": "explicit_cc_by_nc_4_0",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "eligible_pending_publication"
     },
     {
       "article_id": "268",
@@ -1678,7 +1749,8 @@
       ],
       "license_status": "explicit_cc_by_nc_4_0",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "eligible_pending_publication"
     },
     {
       "article_id": "266",
@@ -1702,7 +1774,8 @@
       ],
       "license_status": "explicit_cc_by_nc_4_0",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "eligible_pending_publication"
     },
     {
       "article_id": "265",
@@ -1726,7 +1799,8 @@
       ],
       "license_status": "explicit_cc_by_nc_4_0",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "eligible_pending_publication"
     },
     {
       "article_id": "264",
@@ -1755,7 +1829,8 @@
       ],
       "license_status": "explicit_cc_by_nc_4_0",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "eligible_pending_publication"
     },
     {
       "article_id": "262",
@@ -1779,7 +1854,8 @@
       ],
       "license_status": "explicit_cc_by_nc_4_0",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "eligible_pending_publication"
     },
     {
       "article_id": "261",
@@ -1803,7 +1879,8 @@
       ],
       "license_status": "journal_policy_review",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "eligible_pending_publication"
     },
     {
       "article_id": "260",
@@ -1827,7 +1904,8 @@
       ],
       "license_status": "journal_policy_review",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "eligible_pending_publication"
     },
     {
       "article_id": "259",
@@ -1853,7 +1931,8 @@
       ],
       "license_status": "journal_policy_review",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "eligible_pending_publication"
     },
     {
       "article_id": "258",
@@ -1877,7 +1956,8 @@
       ],
       "license_status": "journal_policy_review",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "eligible_pending_publication"
     },
     {
       "article_id": "257",
@@ -1902,7 +1982,8 @@
       ],
       "license_status": "journal_policy_review",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "eligible_pending_publication"
     },
     {
       "article_id": "256",
@@ -1928,7 +2009,8 @@
       ],
       "license_status": "journal_policy_review",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "eligible_pending_publication"
     },
     {
       "article_id": "255",
@@ -1952,7 +2034,8 @@
       ],
       "license_status": "journal_policy_review",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "eligible_pending_publication"
     },
     {
       "article_id": "254",
@@ -1978,7 +2061,8 @@
       ],
       "license_status": "journal_policy_review",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "eligible_pending_publication"
     },
     {
       "article_id": "250",
@@ -2002,7 +2086,8 @@
       ],
       "license_status": "explicit_cc_by_nc_4_0",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "eligible_pending_publication"
     },
     {
       "article_id": "249",
@@ -2027,7 +2112,8 @@
       ],
       "license_status": "explicit_cc_by_nc_4_0",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "eligible_pending_publication"
     },
     {
       "article_id": "247",
@@ -2052,7 +2138,8 @@
       ],
       "license_status": "explicit_cc_by_nc_4_0",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "eligible_pending_publication"
     },
     {
       "article_id": "246",
@@ -2077,7 +2164,8 @@
       ],
       "license_status": "explicit_cc_by_nc_4_0",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "eligible_pending_publication"
     },
     {
       "article_id": "237",
@@ -2101,7 +2189,8 @@
       ],
       "license_status": "explicit_cc_by_nc_4_0",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "eligible_pending_publication"
     },
     {
       "article_id": "236",
@@ -2126,7 +2215,8 @@
       ],
       "license_status": "explicit_cc_by_nc_4_0",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "eligible_pending_publication"
     },
     {
       "article_id": "672",
@@ -2158,7 +2248,8 @@
       ],
       "license_status": "explicit_cc_by_nc_4_0",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "eligible_pending_publication"
     },
     {
       "article_id": "662",
@@ -2186,7 +2277,8 @@
       ],
       "license_status": "explicit_cc_by_nc_4_0",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "eligible_pending_publication"
     },
     {
       "article_id": "336",
@@ -2210,7 +2302,9 @@
       ],
       "license_status": "journal_policy_review",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "review_required",
+      "audit_reason": "individual license not established by PDF and source policy"
     },
     {
       "article_id": "335",
@@ -2240,7 +2334,8 @@
       ],
       "license_status": "journal_policy_review",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "eligible_pending_publication"
     },
     {
       "article_id": "334",
@@ -2267,7 +2362,8 @@
       ],
       "license_status": "journal_policy_review",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "eligible_pending_publication"
     },
     {
       "article_id": "333",
@@ -2304,7 +2400,8 @@
       ],
       "license_status": "journal_policy_review",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "eligible_pending_publication"
     },
     {
       "article_id": "332",
@@ -2328,7 +2425,8 @@
       ],
       "license_status": "journal_policy_review",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "eligible_pending_publication"
     },
     {
       "article_id": "331",
@@ -2352,7 +2450,8 @@
       ],
       "license_status": "journal_policy_review",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "eligible_pending_publication"
     },
     {
       "article_id": "330",
@@ -2377,7 +2476,8 @@
       ],
       "license_status": "journal_policy_review",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "eligible_pending_publication"
     },
     {
       "article_id": "329",
@@ -2401,7 +2501,8 @@
       ],
       "license_status": "journal_policy_review",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "eligible_pending_publication"
     },
     {
       "article_id": "328",
@@ -2425,7 +2526,9 @@
       ],
       "license_status": "journal_policy_review",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "review_required",
+      "audit_reason": "individual license not established by PDF and source policy"
     },
     {
       "article_id": "327",
@@ -2450,7 +2553,8 @@
       ],
       "license_status": "journal_policy_review",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "eligible_pending_publication"
     },
     {
       "article_id": "326",
@@ -2476,7 +2580,8 @@
       ],
       "license_status": "journal_policy_review",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "eligible_pending_publication"
     },
     {
       "article_id": "325",
@@ -2502,7 +2607,8 @@
       ],
       "license_status": "journal_policy_review",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "eligible_pending_publication"
     },
     {
       "article_id": "324",
@@ -2528,7 +2634,8 @@
       ],
       "license_status": "journal_policy_review",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "eligible_pending_publication"
     },
     {
       "article_id": "323",
@@ -2552,7 +2659,8 @@
       ],
       "license_status": "journal_policy_review",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "eligible_pending_publication"
     },
     {
       "article_id": "322",
@@ -2577,7 +2685,8 @@
       ],
       "license_status": "journal_policy_review",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "eligible_pending_publication"
     },
     {
       "article_id": "321",
@@ -2603,7 +2712,8 @@
       ],
       "license_status": "journal_policy_review",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "eligible_pending_publication"
     },
     {
       "article_id": "320",
@@ -2627,7 +2737,8 @@
       ],
       "license_status": "journal_policy_review",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "eligible_pending_publication"
     },
     {
       "article_id": "319",
@@ -2651,7 +2762,8 @@
       ],
       "license_status": "journal_policy_review",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "eligible_pending_publication"
     },
     {
       "article_id": "318",
@@ -2678,7 +2790,8 @@
       ],
       "license_status": "journal_policy_review",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "eligible_pending_publication"
     },
     {
       "article_id": "659",
@@ -2704,7 +2817,8 @@
       ],
       "license_status": "explicit_cc_by_nc_4_0",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "eligible_pending_publication"
     },
     {
       "article_id": "655",
@@ -2728,7 +2842,8 @@
       ],
       "license_status": "explicit_cc_by_nc_4_0",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "eligible_pending_publication"
     },
     {
       "article_id": "650",
@@ -2752,7 +2867,8 @@
       ],
       "license_status": "explicit_cc_by_nc_4_0",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "eligible_pending_publication"
     },
     {
       "article_id": "590",
@@ -2776,7 +2892,8 @@
       ],
       "license_status": "journal_policy_review",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "eligible_pending_publication"
     },
     {
       "article_id": "317",
@@ -2801,7 +2918,8 @@
       ],
       "license_status": "journal_policy_review",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "eligible_pending_publication"
     },
     {
       "article_id": "316",
@@ -2825,7 +2943,8 @@
       ],
       "license_status": "journal_policy_review",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "eligible_pending_publication"
     },
     {
       "article_id": "315",
@@ -2851,7 +2970,8 @@
       ],
       "license_status": "journal_policy_review",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "eligible_pending_publication"
     },
     {
       "article_id": "314",
@@ -2875,7 +2995,8 @@
       ],
       "license_status": "journal_policy_review",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "eligible_pending_publication"
     },
     {
       "article_id": "313",
@@ -2901,7 +3022,8 @@
       ],
       "license_status": "journal_policy_review",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "eligible_pending_publication"
     },
     {
       "article_id": "312",
@@ -2927,7 +3049,8 @@
       ],
       "license_status": "journal_policy_review",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "eligible_pending_publication"
     },
     {
       "article_id": "311",
@@ -2951,7 +3074,9 @@
       ],
       "license_status": "journal_policy_review",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "review_required",
+      "audit_reason": "individual license not established by PDF and source policy"
     },
     {
       "article_id": "310",
@@ -2975,7 +3100,9 @@
       ],
       "license_status": "journal_policy_review",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "review_required",
+      "audit_reason": "individual license not established by PDF and source policy"
     },
     {
       "article_id": "309",
@@ -2999,7 +3126,8 @@
       ],
       "license_status": "journal_policy_review",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "eligible_pending_publication"
     },
     {
       "article_id": "651",
@@ -3023,7 +3151,8 @@
       ],
       "license_status": "explicit_cc_by_nc_4_0",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "eligible_pending_publication"
     },
     {
       "article_id": "308",
@@ -3047,7 +3176,9 @@
       ],
       "license_status": "journal_policy_review",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "review_required",
+      "audit_reason": "individual license not established by PDF and source policy"
     },
     {
       "article_id": "307",
@@ -3073,7 +3204,8 @@
       ],
       "license_status": "journal_policy_review",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "eligible_pending_publication"
     },
     {
       "article_id": "306",
@@ -3097,7 +3229,8 @@
       ],
       "license_status": "journal_policy_review",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "eligible_pending_publication"
     },
     {
       "article_id": "305",
@@ -3121,7 +3254,9 @@
       ],
       "license_status": "journal_policy_review",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "review_required",
+      "audit_reason": "individual license not established by PDF and source policy"
     },
     {
       "article_id": "304",
@@ -3145,7 +3280,9 @@
       ],
       "license_status": "journal_policy_review",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "review_required",
+      "audit_reason": "individual license not established by PDF and source policy"
     },
     {
       "article_id": "303",
@@ -3170,7 +3307,9 @@
       ],
       "license_status": "journal_policy_review",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "review_required",
+      "audit_reason": "individual license not established by PDF and source policy"
     },
     {
       "article_id": "302",
@@ -3194,7 +3333,9 @@
       ],
       "license_status": "journal_policy_review",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "review_required",
+      "audit_reason": "individual license not established by PDF and source policy"
     },
     {
       "article_id": "301",
@@ -3218,7 +3359,9 @@
       ],
       "license_status": "journal_policy_review",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "review_required",
+      "audit_reason": "individual license not established by PDF and source policy"
     },
     {
       "article_id": "300",
@@ -3242,7 +3385,9 @@
       ],
       "license_status": "journal_policy_review",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "review_required",
+      "audit_reason": "individual license not established by PDF and source policy"
     },
     {
       "article_id": "299",
@@ -3271,7 +3416,9 @@
       ],
       "license_status": "journal_policy_review",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "review_required",
+      "audit_reason": "individual license not established by PDF and source policy"
     },
     {
       "article_id": "298",
@@ -3295,7 +3442,9 @@
       ],
       "license_status": "journal_policy_review",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "review_required",
+      "audit_reason": "individual license not established by PDF and source policy"
     },
     {
       "article_id": "297",
@@ -3319,7 +3468,9 @@
       ],
       "license_status": "journal_policy_review",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "review_required",
+      "audit_reason": "individual license not established by PDF and source policy"
     },
     {
       "article_id": "296",
@@ -3344,7 +3495,9 @@
       ],
       "license_status": "journal_policy_review",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "review_required",
+      "audit_reason": "individual license not established by PDF and source policy"
     },
     {
       "article_id": "295",
@@ -3368,7 +3521,9 @@
       ],
       "license_status": "journal_policy_review",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "review_required",
+      "audit_reason": "individual license not established by PDF and source policy"
     },
     {
       "article_id": "294",
@@ -3393,7 +3548,9 @@
       ],
       "license_status": "journal_policy_review",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "review_required",
+      "audit_reason": "individual license not established by PDF and source policy"
     },
     {
       "article_id": "293",
@@ -3417,7 +3574,9 @@
       ],
       "license_status": "journal_policy_review",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "review_required",
+      "audit_reason": "individual license not established by PDF and source policy"
     },
     {
       "article_id": "292",
@@ -3442,7 +3601,9 @@
       ],
       "license_status": "journal_policy_review",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "review_required",
+      "audit_reason": "individual license not established by PDF and source policy"
     },
     {
       "article_id": "291",
@@ -3470,7 +3631,9 @@
       ],
       "license_status": "journal_policy_review",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "review_required",
+      "audit_reason": "individual license not established by PDF and source policy"
     },
     {
       "article_id": "290",
@@ -3494,7 +3657,9 @@
       ],
       "license_status": "journal_policy_review",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "review_required",
+      "audit_reason": "individual license not established by PDF and source policy"
     },
     {
       "article_id": "289",
@@ -3518,7 +3683,9 @@
       ],
       "license_status": "journal_policy_review",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "review_required",
+      "audit_reason": "individual license not established by PDF and source policy"
     },
     {
       "article_id": "288",
@@ -3542,7 +3709,9 @@
       ],
       "license_status": "journal_policy_review",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "review_required",
+      "audit_reason": "individual license not established by PDF and source policy"
     },
     {
       "article_id": "287",
@@ -3568,7 +3737,9 @@
       ],
       "license_status": "journal_policy_review",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "review_required",
+      "audit_reason": "individual license not established by PDF and source policy"
     },
     {
       "article_id": "286",
@@ -3592,7 +3763,9 @@
       ],
       "license_status": "journal_policy_review",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "review_required",
+      "audit_reason": "individual license not established by PDF and source policy"
     },
     {
       "article_id": "285",
@@ -3616,7 +3789,9 @@
       ],
       "license_status": "journal_policy_review",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "review_required",
+      "audit_reason": "individual license not established by PDF and source policy"
     },
     {
       "article_id": "284",
@@ -3641,7 +3816,9 @@
       ],
       "license_status": "journal_policy_review",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "review_required",
+      "audit_reason": "individual license not established by PDF and source policy"
     },
     {
       "article_id": "283",
@@ -3668,7 +3845,9 @@
       ],
       "license_status": "journal_policy_review",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "review_required",
+      "audit_reason": "individual license not established by PDF and source policy"
     },
     {
       "article_id": "282",
@@ -3693,7 +3872,9 @@
       ],
       "license_status": "journal_policy_review",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "review_required",
+      "audit_reason": "individual license not established by PDF and source policy"
     },
     {
       "article_id": "281",
@@ -3717,7 +3898,8 @@
       ],
       "license_status": "explicit_cc_by_nc_4_0",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "eligible_pending_publication"
     },
     {
       "article_id": "280",
@@ -3742,7 +3924,8 @@
       ],
       "license_status": "explicit_cc_by_nc_4_0",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "eligible_pending_publication"
     },
     {
       "article_id": "279",
@@ -3766,7 +3949,8 @@
       ],
       "license_status": "explicit_cc_by_nc_4_0",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "eligible_pending_publication"
     },
     {
       "article_id": "278",
@@ -3790,7 +3974,8 @@
       ],
       "license_status": "explicit_cc_by_nc_4_0",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "eligible_pending_publication"
     },
     {
       "article_id": "277",
@@ -3814,7 +3999,8 @@
       ],
       "license_status": "explicit_cc_by_nc_4_0",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "eligible_pending_publication"
     },
     {
       "article_id": "276",
@@ -3838,7 +4024,8 @@
       ],
       "license_status": "explicit_cc_by_nc_4_0",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "eligible_pending_publication"
     },
     {
       "article_id": "245",
@@ -3862,7 +4049,8 @@
       ],
       "license_status": "explicit_cc_by_nc_4_0",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "eligible_pending_publication"
     },
     {
       "article_id": "244",
@@ -3886,7 +4074,8 @@
       ],
       "license_status": "explicit_cc_by_nc_4_0",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "eligible_pending_publication"
     },
     {
       "article_id": "243",
@@ -3911,7 +4100,20 @@
       ],
       "license_status": "explicit_cc_by_nc_4_0",
       "deposit_status": "not_deposited",
-      "reason": null
+      "reason": null,
+      "audit_status": "eligible_pending_publication"
     }
-  ]
+  ],
+  "preservation_audit": {
+    "date": "2026-12-27",
+    "source_records": 154,
+    "published_verified": 2,
+    "eligible_pending_publication": 119,
+    "license_review_required": 31,
+    "excluded_missing_pdf_or_doi_or_retracted": 2,
+    "failed_batch_run": 52053878667,
+    "diagnostic_run": 52054314299,
+    "verified_upload_run": 52054493983,
+    "temporary_publishing_token": "revoked in Zenodo; GitHub secret entry remains visible after delete attempts and no longer grants access"
+  }
 }

@@ -66,30 +66,8 @@ def owned(token):
         if len(x)<100: return records
     raise ValueError("account scan incomplete")
 def main():
-    p=argparse.ArgumentParser();p.add_argument("--operation",choices=["audit","publish","diagnose","resume669"],default="audit");p.add_argument("--limit",type=int,default=1);args=p.parse_args()
+    p=argparse.ArgumentParser();p.add_argument("--operation",choices=["audit","publish"],default="audit");p.add_argument("--limit",type=int,default=1);args=p.parse_args()
     if not 1<=args.limit<=152: raise ValueError("invalid batch limit")
-    if args.operation=="resume669":
-        token=os.environ.get("ZENODO_PUBLISH_TOKEN","").strip()
-        raw=json.loads((SITE/"data/articles.json").read_text()); rows=raw if isinstance(raw,list) else raw["articles"]
-        r=next(r for r in rows if str(r["id"])=="669"); meta,data,copyright,evidence=prepare(r); doi=meta["doi"]; ident=25675388
-        path="/api/deposit/depositions/"+str(ident); current=api(path,token)
-        if current.get("submitted") is not False or current.get("metadata",{}).get("doi")!=doi or normalized(current.get("metadata",{}).get("title",""))!=normalized(meta["title"]): raise ValueError("known draft mismatch")
-        check=api("/api/records/"+str(ident)+"/draft",token)
-        if check.get("doi")!=doi and check.get("pids",{}).get("doi",{}).get("identifier")!=doi: raise ValueError("draft DOI mismatch")
-        if current.get("files"): raise ValueError("draft already contains files; inspect manually")
-        bucket=current.get("links",{}).get("bucket")
-        if not isinstance(bucket,str): raise ValueError("missing draft bucket")
-        file_result=api(bucket.rstrip("/")+"/ABCRA-669.pdf",token,"PUT",data,"application/octet-stream")
-        if file_result.get("size")!=len(data) or file_result.get("checksum")!="md5:"+hashlib.md5(data).hexdigest(): raise ValueError("upload checksum mismatch")
-        print(json.dumps({"status":"uploaded_verified_draft","record_id":ident,"doi":doi,"bytes":len(data)}),flush=True)
-        return
-    if args.operation=="diagnose":
-        token=os.environ.get("ZENODO_PUBLISH_TOKEN","").strip()
-        if not token: raise ValueError("missing token")
-        for path in ("/api/records/25675388/draft","/api/records/25675184"):
-            r=api(path,token)
-            print(json.dumps({"path":path,"pids":r.get("pids"),"doi":r.get("doi"),"id":r.get("id"),"publisher":r.get("metadata",{}).get("publisher"),"journal":r.get("custom_fields",{}).get("journal:journal")},ensure_ascii=False))
-        return
     raw=json.loads((SITE/"data/articles.json").read_text());rows=raw if isinstance(raw,list) else raw["articles"]
     counts={}; results=[]; valid=[]
     def log(r,status,**details):
