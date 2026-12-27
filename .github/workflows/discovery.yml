@@ -37,6 +37,7 @@ jobs:
           key=$(cat tools/discovery/indexnow-key.txt)
           cp tools/discovery/indexnow-key.txt "site/$key.txt"
           python tools/discovery/site-links.py
+          python tools/discovery/seo.py
           python tools/final-audit.py
       - name: Commit verified navigation
         run: |
@@ -87,6 +88,7 @@ jobs:
       - name: Publish only verified external record links
         run: |
           python tools/discovery/site-links.py
+          python tools/discovery/seo.py
           python tools/final-audit.py
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
