@@ -1,0 +1,35 @@
+/* Scoped to the Full text article sidebar; leaves all other buttons unchanged. */
+.full-text-title + a.button,
+.full-text-title ~ .certificate-download > a.button,
+.full-text-title ~ .zenodo-preservation > a.button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  box-sizing: border-box;
+  min-height: 43px;
+  padding: 10px 12px;
+  margin: 0;
+  text-align: center;
+  line-height: 1.25;
+  border-radius: 4px;
+}
+.full-text-title + a.button { margin-bottom: 8px; }
+.full-text-title ~ .certificate-download,
+.full-text-title ~ .zenodo-preservation { margin: 0 0 8px; }
+.full-text-title ~ .zenodo-preservation > a.zenodo-button {
+  background: #d8efff;
+  border-color: #79b9e8;
+  color: #124e7a;
+  box-shadow: 0 1px 2px rgba(18,78,122,.08);
+}
+.full-text-title ~ .zenodo-preservation > a.zenodo-button:hover {
+  background: #bce4ff;
+  border-color: #4d9fd9;
+  color: #103e61;
+  text-decoration: none;
+}
+.full-text-title ~ .zenodo-preservation > a.zenodo-button:focus-visible {
+  outline: 2px solid #124e7a;
+  outline-offset: 2px;
+}
