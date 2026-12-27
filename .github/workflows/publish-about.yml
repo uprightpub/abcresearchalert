@@ -1,0 +1,52 @@
+name: Publish About page
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'site/about/index.html'
+      - 'site/assets/journal/journal-identity-banner.webp'
+      - '.github/workflows/publish-about.yml'
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: abc-archive
+  cancel-in-progress: false
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Verify journal identity banner
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import re
+          root = Path('site')
+          page = (root/'about/index.html').read_text(encoding='utf-8')
+          banner = root/'assets/journal/journal-identity-banner.webp'
+          assert page.count('class="journal-identity-banner"') == 1
+          assert page.index('class="journal-identity-banner"') > page.index('<h1>About the Journal</h1>')
+          assert page.index('class="journal-identity-banner"') < page.index('Journal Aims')
+          assert 'src="../assets/journal/journal-identity-banner.webp"' in page
+          assert 'journal-identity-banner.webp' not in (root/'index.html').read_text(encoding='utf-8')
+          b=banner.read_bytes()
+          assert b[:4]==b'RIFF' and b[8:12]==b'WEBP'
+          print('About-only banner and homepage exclusion verified.')
+          PY
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+  deploy:
+    needs: verify
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/deploy-pages@v4
+        id: deployment
