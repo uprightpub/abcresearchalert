@@ -34,7 +34,7 @@ endpoint=config["live_endpoint"]
 if endpoint:
     assert re.fullmatch(r"https://[a-z0-9.-]+(?:/[a-z0-9/_-]+)?",endpoint)
     assert re.fullmatch(r"\d{4}-\d{2}-\d{2}",config["live_start"])
-data={"historical_as_of":aggregate["as_of"],"historical_source":"Legacy OJS download snapshot","live_endpoint":endpoint,"live_start":config["live_start"],"articles":stats}
+data={"historical_as_of":aggregate["as_of"],"historical_source":"Legacy OJS database: monthly PDF galley metrics","live_endpoint":endpoint,"live_start":config["live_start"],"articles":stats}
 (root/"data/download-statistics.json").write_text(json.dumps(data,ensure_ascii=False,separators=(",",":"))+"\n",encoding="utf-8")
 # Add the graph panel after the abstract/keywords, before references and citation.
 def rel(p,target):
@@ -52,15 +52,15 @@ def patch(p,aid):
     cursor=h[0]
     while cursor.getnext() is not None and cursor.getnext().tag not in ("div","section","h2","h3"):
         cursor=cursor.getnext()
-    box=etree.Element("section",attrib={"class":"panel download-statistics","data-download-statistics":"panel","data-article-id":aid,"data-source":rel(p,"data/download-statistics.json")+("?v=20261227-live1" if endpoint else "")})
+    box=etree.Element("section",attrib={"class":"panel download-statistics","data-download-statistics":"panel","data-article-id":aid,"data-source":rel(p,"data/download-statistics.json")+("?v=20261227-history2" if endpoint else "")})
     etree.SubElement(box,"h2").text="Article Downloads"
     total=stats[aid]["historical_total"]
     etree.SubElement(box,"p",attrib={"class":"stats-total"}).text=(f"{total:,} historical downloads" if total is not None else "Historical download total unavailable")
-    etree.SubElement(box,"p",attrib={"class":"stats-source"}).text=f"Source: legacy OJS snapshot, {aggregate['as_of']}."
+    etree.SubElement(box,"p",attrib={"class":"stats-source"}).text=f"Source: legacy OJS database (PDF galley metrics), through {aggregate['as_of']}."
     etree.SubElement(box,"div",attrib={"class":"stats-chart","aria-live":"polite"}).text=("Monthly download data will appear when the verified OJS report is imported." if not stats[aid]["months"] else "Loading verified monthly statistics…")
     cursor.addnext(box)
     etree.SubElement(head,"link",rel="stylesheet",href=rel(p,"assets/download-statistics.css"),attrib={"data-download-statistics":"css"})
-    script=etree.SubElement(head,"script",src=rel(p,"assets/download-statistics.js")+("?v=20261227-live1" if endpoint else ""),defer="defer",attrib={"data-download-statistics":"js"});script.text=" "
+    script=etree.SubElement(head,"script",src=rel(p,"assets/download-statistics.js")+("?v=20261227-history2" if endpoint else ""),defer="defer",attrib={"data-download-statistics":"js"});script.text=" "
     result='<!doctype html>\n'+html.tostring(doc,encoding="unicode",method="html")
     if p.read_text(encoding="utf-8")!=result:p.write_text(result,encoding="utf-8")
     assert len(doc.xpath('//*[@data-download-statistics="panel"]'))==1
@@ -76,7 +76,7 @@ for p in root.rglob("*.html"):
     if not links and not existing:continue
     for old in existing:old.drop_tree()
     if links:
-        s=etree.SubElement(doc.find("head"),"script",src=rel(p,"assets/download-tracking.js")+("?v=20261227-live1" if endpoint else ""),defer="defer",attrib={"data-pdf-tracker":"true","data-source":rel(p,"data/download-statistics.json")+("?v=20261227-live1" if endpoint else "")});s.text=" "
+        s=etree.SubElement(doc.find("head"),"script",src=rel(p,"assets/download-tracking.js")+("?v=20261227-history2" if endpoint else ""),defer="defer",attrib={"data-pdf-tracker":"true","data-source":rel(p,"data/download-statistics.json")+("?v=20261227-history2" if endpoint else "")});s.text=" "
     result='<!doctype html>\n'+html.tostring(doc,encoding="unicode",method="html")
     if raw!=result:p.write_text(result,encoding="utf-8")
 # Publish the notice before enabling client tracking.
