@@ -94,9 +94,14 @@
         }
       ],
       "license_status": "explicit_cc_by_nc_4_0",
-      "deposit_status": "not_deposited",
+      "deposit_status": "published_verified",
       "reason": null,
-      "audit_status": "eligible_pending_publication"
+      "audit_status": "published_verified",
+      "publication_status": "published_verified",
+      "zenodo_record_id": 25675637,
+      "zenodo_record_url": "https://zenodo.org/records/25675637",
+      "verified_date": "2026-12-27",
+      "workflow_run": 52055155020
     },
     {
       "article_id": "673",
@@ -119,9 +124,14 @@
         }
       ],
       "license_status": "explicit_cc_by_nc_4_0",
-      "deposit_status": "not_deposited",
+      "deposit_status": "published_verified",
       "reason": null,
-      "audit_status": "eligible_pending_publication"
+      "audit_status": "published_verified",
+      "publication_status": "published_verified",
+      "zenodo_record_id": 25675725,
+      "zenodo_record_url": "https://zenodo.org/records/25675725",
+      "verified_date": "2026-12-27",
+      "workflow_run": 52055614427
     },
     {
       "article_id": "668",
@@ -4107,13 +4117,15 @@
   "preservation_audit": {
     "date": "2026-12-27",
     "source_records": 154,
-    "published_verified": 2,
-    "eligible_pending_publication": 119,
+    "published_verified": 4,
+    "eligible_pending_publication": 117,
     "license_review_required": 31,
     "excluded_missing_pdf_or_doi_or_retracted": 2,
     "failed_batch_run": 52053878667,
     "diagnostic_run": 52054314299,
     "verified_upload_run": 52054493983,
-    "temporary_publishing_token": "revoked in Zenodo; GitHub secret entry remains visible after delete attempts and no longer grants access"
+    "temporary_publishing_token": "new authorized temporary token active for this batch only; revoke when terminal",
+    "active_batch_run": 52055858793,
+    "active_batch_status": "dispatched; awaiting verified outcome"
   }
 }

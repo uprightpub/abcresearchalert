@@ -30,3 +30,12 @@ The pilot workflow is manual and uses the existing draft-only repository secret 
 - Article 669 upload: https://github.com/uprightpub/abcresearchalert/actions/runs/52054493983
 
 Future work: resolve the API metadata discrepancy, verify rights for legacy articles, prevent duplicates, and obtain separate limited authorization for publishing. Never discard an uncertain draft or repeat a publication blindly.
+
+## Follow-up — 2026-12-27
+
+The explicit RDM metadata mapping was tested on article 676 and confirmed in Zenodo's interface. The automated one-record test for article 673 passed API and public HTML verification. Both retain their original Crossref DOI.
+
+- Article 676: https://zenodo.org/records/25675637 (10.18034/ra.v12i1.676)
+- Article 673: https://zenodo.org/records/25675725 (10.18034/ra.v12i1.673)
+- Corrected test: https://github.com/uprightpub/abcresearchalert/actions/runs/52055614427
+- Remaining eligible batch (117): https://github.com/uprightpub/abcresearchalert/actions/runs/52055858793. Dispatched, not yet marked published. The workflow uses a user-authorized temporary token, which must be revoked when terminal. 31 records require license review; 2 excluded. Check actual report before claiming preservation or revocation.
