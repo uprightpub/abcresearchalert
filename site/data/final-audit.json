@@ -26,7 +26,7 @@
     }
   ],
   "errors": [],
-  "preview_indexing": "noindex until custom domain and HTTPS are verified",
+  "preview_indexing": "production canonical pages indexable; legacy aliases retain noindex",
   "doi_source": "Crossref snapshot matched to archived DOI, not a fresh per-DOI resolution test",
   "pdf_source": "SHA256 comparison against original import manifest"
 }
