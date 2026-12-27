@@ -1,0 +1,84 @@
+name: Build and deploy article search
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'tools/search/**'
+      - '.github/workflows/article-search.yml'
+      - 'site/data/articles.json'
+      - 'site/data/article-routes.json'
+      - 'site/index.html'
+  workflow_run:
+    workflows: ["Redesign and deploy ABC Research Alert"]
+    types: [completed]
+    branches: [main]
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: abc-archive
+  cancel-in-progress: false
+jobs:
+  build:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: pip install lxml
+      - name: Build search from archived metadata
+        run: python tools/search/build.py
+      - name: Test search and validate all index destinations
+        run: |
+          node --test tools/search/test.cjs
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          from lxml import html
+          from urllib.parse import urlparse
+          root=Path('site')
+          rows=json.loads((root/'data/search-index.json').read_text())
+          source=json.loads((root/'data/articles.json').read_text())
+          assert len(rows)==len(source)
+          for row in rows:
+            doc=html.parse(str(root/row['path']/'index.html'))
+            assert doc.xpath('//link[@rel="canonical"]/@href')==['https://abcresearchalert.com/'+row['path']]
+          for page in ['index.html','archives/index.html','search/index.html']:
+            p=root/page
+            doc=html.parse(str(p))
+            assert len(doc.xpath('//form[@role="search"]'))==1
+            for url in doc.xpath('//form/@action|//a[@class="article-search-nav"]/@href|//script[contains(@src,"article-search")]/@src|//link[@data-article-search-style]/@href'):
+              if urlparse(url).scheme: continue
+              assert (p.parent/url).exists(), (page,url)
+          print(f'All {len(rows)} search URLs and page controls verified.')
+          PY
+      - name: Commit generated search pages and index
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site
+          if ! git diff --cached --quiet; then
+            git commit -m "Publish article search index and navigation"
+            git push origin HEAD:main
+          fi
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/deploy-pages@v4
+        id: deployment

@@ -85,7 +85,7 @@ for f in root.rglob('index.html'):
  d=doc(f); canon=d.xpath('//link[@rel="canonical"]/@href')
  rel=f.parent.relative_to(root).as_posix()
  expected=base+('' if rel=='.' else rel+'/')
- if canon==[expected] and not d.xpath('//meta[@http-equiv="refresh"]') and not re.fullmatch(r'article/(view|download)/\d+/\d+',rel):
+ if rel!='search' and canon==[expected] and not d.xpath('//meta[@http-equiv="refresh"]') and not re.fullmatch(r'article/(view|download)/\d+/\d+',rel):
   urls.append(expected)
 sitemap=etree.Element('{http://www.sitemaps.org/schemas/sitemap/0.9}urlset',nsmap={None:'http://www.sitemaps.org/schemas/sitemap/0.9'})
 for url in sorted(set(urls)):
