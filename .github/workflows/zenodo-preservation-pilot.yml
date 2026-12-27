@@ -1,0 +1,33 @@
+name: Zenodo preservation pilot
+on:
+  workflow_dispatch:
+    inputs:
+      operation:
+        description: "Validate offline or create one unpublished pilot draft"
+        required: true
+        default: validate
+        type: choice
+        options:
+          - validate
+          - create-draft
+permissions:
+  contents: read
+concurrency:
+  group: zenodo-preservation-pilot
+  cancel-in-progress: false
+jobs:
+  pilot:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Validate source article and PDF (no network)
+        run: python3 tools/preservation/zenodo_pilot.py
+      - name: Create private draft with existing DOI
+        if: inputs.operation == 'create-draft'
+        env:
+          ZENODO_ACCESS_TOKEN: ${{ secrets.ZENODO_ACCESS_TOKEN }}
+        run: python3 tools/preservation/zenodo_pilot.py --draft

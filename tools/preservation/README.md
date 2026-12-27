@@ -34,3 +34,12 @@ No credentials are stored in this repository.
 - Zenodo: inventory ready; account authentication and pilot draft pending.
 - The inventory's `not_deposited` value means this workflow has not deposited the record;
   it does not assert that no previously existing external copy exists.
+
+## Pilot workflow (manual, draft only)
+
+1. Sign in to the intended Zenodo account at https://zenodo.org/account/settings/applications/ and create a personal access token with `deposit:write` only. No publishing permission is needed.
+2. Save the token as the repository Actions secret `ZENODO_ACCESS_TOKEN` at https://github.com/uprightpub/abcresearchalert/settings/secrets/actions. Never put a token in a commit, issue, chat, or workflow input.
+3. In Actions, select **Zenodo preservation pilot**, run from main with `validate` for an offline check, or `create-draft` to create one unpublished draft (article 677 only).
+4. Inspect the draft, existing DOI, uploaded PDF, authors, rights and metadata before any manual publication. An existing account draft/public record or API error stops the workflow without automatically creating another deposit. A draft may exist after an interrupted upload: inspect it rather than retrying blindly.
+
+The real pilot PDF and metadata passed local offline integrity checks. The network path has not been exercised with a real token. No Zenodo deposit or publication has been performed by this setup. No website content has changed.
