@@ -1,0 +1,3909 @@
+{
+  "journal": "ABC Research Alert",
+  "issn": "2413-5224",
+  "source_commit": "8c8f4e58707c596bdfe4d6c31503d4c3df5843c9",
+  "counts": {
+    "explicit_cc_by_nc_4_0": 45,
+    "journal_policy_review": 107,
+    "excluded": 2
+  },
+  "records": [
+    {
+      "article_id": "677",
+      "title": "Financial Health of Bangladesh’s State-Owned Commercial Banks: An Empirical Study on Profitability and Solvency",
+      "doi": "10.18034/ra.v13i1.677",
+      "article_url": "https://abcresearchalert.com/2025/1/",
+      "publication_date": "2025/04/30",
+      "volume": 13,
+      "issue": 1,
+      "authors": [
+        "Md. Shahinoor Rahman"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/677/1206.pdf",
+          "source": "https://abcresearchalert.com/article/download/677/1206",
+          "galley": "1206",
+          "size": 596886,
+          "sha256": "0fbf9d0fae622777aa9401b2c1b31eef89f4591a68100589beed980b6053c310"
+        }
+      ],
+      "license_status": "explicit_cc_by_nc_4_0",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "669",
+      "title": "Assessing the Role of Social Media Marketing on Consumer Behavior",
+      "doi": "10.18034/ra.v12i2.669",
+      "article_url": "https://abcresearchalert.com/2024/4/",
+      "publication_date": "2024/08/14",
+      "volume": 12,
+      "issue": 2,
+      "authors": [
+        "Md. Shelim Miah",
+        "Sheikh Sarhan Rohan",
+        "Md. Moniruzzaman",
+        "Sohanur Rahman Sohan",
+        "Wasifa Chowdhury"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/669/1196.pdf",
+          "source": "https://abcresearchalert.com/article/download/669/1196",
+          "galley": "1196",
+          "size": 1054437,
+          "sha256": "aaf8f59e81c89fdeeee75a1de8cfe5ed9aa6fba0baff2b9152c590d548be5237"
+        }
+      ],
+      "license_status": "explicit_cc_by_nc_4_0",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "676",
+      "title": "Economic Contribution, Crisis and Prospects of Bengali Language: An Analysis",
+      "doi": "10.18034/ra.v12i1.676",
+      "article_url": "https://abcresearchalert.com/2024/3/",
+      "publication_date": "2024/04/30",
+      "volume": 12,
+      "issue": 1,
+      "authors": [
+        "Omar Faruque"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/676/1205.pdf",
+          "source": "https://abcresearchalert.com/article/download/676/1205",
+          "galley": "1205",
+          "size": 557486,
+          "sha256": "7110a2837bf7b7b50c5e5a447d851250f8dfcd9786523777a648ca0f74b31c17"
+        }
+      ],
+      "license_status": "explicit_cc_by_nc_4_0",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "673",
+      "title": "An Analytical Discourse on Feminism in the Novels of Jhumpa Lahiri",
+      "doi": "10.18034/ra.v12i1.673",
+      "article_url": "https://abcresearchalert.com/2024/2/",
+      "publication_date": "2024/04/30",
+      "volume": 12,
+      "issue": 1,
+      "authors": [
+        "Liton Baron Sikder"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/673/1204.pdf",
+          "source": "https://abcresearchalert.com/article/download/673/1204",
+          "galley": "1204",
+          "size": 1006803,
+          "sha256": "f56e17b36c50d0629c5063ac3298771cd4517c06ac10ca851af9b7a3d8ee06bd"
+        }
+      ],
+      "license_status": "explicit_cc_by_nc_4_0",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "668",
+      "title": "The Relationship between Tech-fashion: From Innovation to Implementation",
+      "doi": "10.18034/ra.v12i1.668",
+      "article_url": "https://abcresearchalert.com/2024/1/",
+      "publication_date": "2024/02/16",
+      "volume": 12,
+      "issue": 1,
+      "authors": [
+        "Md. Shelim Miah",
+        "Anamika Asharf Mim",
+        "Farjana Alam",
+        "Nasif Islam",
+        "Aftab Ahmed"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/668/1195.pdf",
+          "source": "https://abcresearchalert.com/article/download/668/1195",
+          "galley": "1195",
+          "size": 973725,
+          "sha256": "4030915e50b100003a3240b8d8c8cc83687597419ffd37bd23a8c29295169a50"
+        }
+      ],
+      "license_status": "explicit_cc_by_nc_4_0",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "667",
+      "title": "AI in Decision Making: Transforming Business Strategies",
+      "doi": "10.18034/ra.v11i3.667",
+      "article_url": "https://abcresearchalert.com/2023/8/",
+      "publication_date": "2023/11/15",
+      "volume": 11,
+      "issue": 3,
+      "authors": [
+        "Md. Shelim Miah",
+        "Most. Samira Akter",
+        "Deyab Rashid Samid",
+        "Md. Ta-seen Ahmed Siam"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/667/1194.pdf",
+          "source": "https://abcresearchalert.com/article/download/667/1194",
+          "galley": "1194",
+          "size": 960580,
+          "sha256": "ba8bdc10dc6ab52e242a2a217362dd4878d05c02ec523f62c3c23bb0fd0c858c"
+        }
+      ],
+      "license_status": "explicit_cc_by_nc_4_0",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "664",
+      "title": "Role of Influencers in Online Shopping",
+      "doi": "10.18034/ra.v11i3.664",
+      "article_url": "https://abcresearchalert.com/2023/7/",
+      "publication_date": "2023/09/09",
+      "volume": 11,
+      "issue": 3,
+      "authors": [
+        "Tasnimul Arefin",
+        "Umma Nusrat Urme"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/664/1193.pdf",
+          "source": "https://abcresearchalert.com/article/download/664/1193",
+          "galley": "1193",
+          "size": 928952,
+          "sha256": "086a80603f8590713c46f639188d0dbb5bdb5cb917d15fcc3965948fc734418e"
+        }
+      ],
+      "license_status": "explicit_cc_by_nc_4_0",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "658",
+      "title": "Phytochemical Analysis and Antifungal Effects of the Extracts and Oils of Harjel (Solenostemma argel) Basil (Ocimum basilicum) and Parsley (Petroselinum crispum) on the Fungus Aspergillus flavus Growth and Aflatoxin Production, Sudan",
+      "doi": "10.18034/ra.v11i2.658",
+      "article_url": "https://abcresearchalert.com/2023/6/",
+      "publication_date": "2023/08/31",
+      "volume": 11,
+      "issue": 2,
+      "authors": [
+        "Hind Abd- Almoula Mohammed Nour Fadlalla",
+        "Mariam Saeed Ibrahim Essa",
+        "Dafallah Abdelgadir Mokhtar Esmail"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/658/1183.pdf",
+          "source": "https://abcresearchalert.com/article/download/658/1183",
+          "galley": "1183",
+          "size": 1855463,
+          "sha256": "7690d2a0ab650ae246c6d54c51f347f7cfcb7194f18b60e5d40ae0e880772860"
+        }
+      ],
+      "license_status": "explicit_cc_by_nc_4_0",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "657",
+      "title": "Carbon Emissions Trading Scheme's Disproportionate Abatement Costs on Developing Nations: Evidence from the Korea ETS",
+      "doi": "10.18034/ra.v11i2.657",
+      "article_url": "https://abcresearchalert.com/2023/5/",
+      "publication_date": "2023/08/31",
+      "volume": 11,
+      "issue": 2,
+      "authors": [
+        "Sean Hwang"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/657/1182.pdf",
+          "source": "https://abcresearchalert.com/article/download/657/1182",
+          "galley": "1182",
+          "size": 1102257,
+          "sha256": "47056adf6d90c23ea6f664d9dc4e946f27cb31b192df529dd8dd76a20843bcdf"
+        }
+      ],
+      "license_status": "explicit_cc_by_nc_4_0",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "656",
+      "title": "Assessment of Workplace Stress Impacts in Omdurman locality, Khartoum State, Sudan.",
+      "doi": "10.18034/ra.v11i2.656",
+      "article_url": "https://abcresearchalert.com/2023/4/",
+      "publication_date": "2023/08/31",
+      "volume": 11,
+      "issue": 2,
+      "authors": [
+        "Dafallah Abdelgadir Mokhtar Esmail",
+        "Mariam Saeed Ibrahim Essa"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/656/1181.pdf",
+          "source": "https://abcresearchalert.com/article/download/656/1181",
+          "galley": "1181",
+          "size": 1317572,
+          "sha256": "c2b7bd33c058291fca28db29d54db4a6b5f53a7d5ae4a3e64f27560b4f9297e4"
+        }
+      ],
+      "license_status": "explicit_cc_by_nc_4_0",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "652",
+      "title": "Agricultural Development in Comprehensive Village Development Program (CVDP) Area and Non-Comprehensive Village Development Area of Comilla: A Comparative Study",
+      "doi": "10.18034/ra.v11i1.652",
+      "article_url": "https://abcresearchalert.com/2023/2/",
+      "publication_date": "2023/06/07",
+      "volume": 11,
+      "issue": 1,
+      "authors": [
+        "Rojina Akter",
+        "Marzina Akter Reba"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/652/1177.pdf",
+          "source": "https://abcresearchalert.com/article/download/652/1177",
+          "galley": "1177",
+          "size": 1036426,
+          "sha256": "3d90274a7199c6b085382cc121f44afde3ee20d7744dafb6d498d60a65a97aa8"
+        }
+      ],
+      "license_status": "explicit_cc_by_nc_4_0",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "647",
+      "title": "Evaluation of Early Postoperative Outcome of Success of  Repair of One Stage Repair of Bladder Exstrophy ",
+      "doi": "10.18034/ra.v11i1.647",
+      "article_url": "https://abcresearchalert.com/2023/1/",
+      "publication_date": "2023/02/24",
+      "volume": 11,
+      "issue": 1,
+      "authors": [
+        "Rushdah  Mariam"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/647/1171.pdf",
+          "source": "https://abcresearchalert.com/article/download/647/1171",
+          "galley": "1171",
+          "size": 312565,
+          "sha256": "63f23fd37e750be52c4b6cf4cf3ae047bfbb9705fc813b730e7bdf2d13ec9cbb"
+        }
+      ],
+      "license_status": "explicit_cc_by_nc_4_0",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "646",
+      "title": "Macroeconomic Indicators of Economic Growth using Panel Data: A Study from South Asian Countries",
+      "doi": "10.18034/ra.v11i1.646",
+      "article_url": "https://abcresearchalert.com/2023/3/",
+      "publication_date": "2023/02/18",
+      "volume": 11,
+      "issue": 1,
+      "authors": [
+        "Tanveer Muhammad Al  shams",
+        "Aysha  Ashraf"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/646/1170.pdf",
+          "source": "https://abcresearchalert.com/article/download/646/1170",
+          "galley": "1170",
+          "size": 479379,
+          "sha256": "b950576d7f58ca2b6d4dc451e9132e9a9607a59d8ab3bdc63877c0f2c315fdf4"
+        }
+      ],
+      "license_status": "explicit_cc_by_nc_4_0",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "653",
+      "title": "Influence of Digitization on Human Resources (HR) Services and Processes",
+      "doi": "10.18034/ra.v10i3.653",
+      "article_url": "https://abcresearchalert.com/2022/12/",
+      "publication_date": "2022/10/15",
+      "volume": 10,
+      "issue": 3,
+      "authors": [
+        "Venkata Koteswara Rao Ballamudi",
+        "Harshith Desamsetti",
+        "Mounika Mandapuram"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/653/1178.pdf",
+          "source": "https://abcresearchalert.com/article/download/653/1178",
+          "galley": "1178",
+          "size": 967582,
+          "sha256": "4298c1e986a6ba9b70947a7c6fb146651f9b56615c739bf441ac3cfc74ebdaf5"
+        }
+      ],
+      "license_status": "explicit_cc_by_nc_4_0",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "644",
+      "title": "Physicochemical properties and fatty acids content of Lard",
+      "doi": "10.18034/ra.v10i3.644",
+      "article_url": "https://abcresearchalert.com/2022/19/",
+      "publication_date": "2022/12/26",
+      "volume": 10,
+      "issue": 3,
+      "authors": [
+        "Najwa Mohammed  Ibrahim",
+        "Mohammed Sulieman  Ali",
+        "Elmugdad Ahmed  Ali"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/644/1168.pdf",
+          "source": "https://abcresearchalert.com/article/download/644/1168",
+          "galley": "1168",
+          "size": 499540,
+          "sha256": "3651dfff0b7ff159ed9e8bc90494a84bc65538056f71eaf3ae04f5b63ce4230f"
+        }
+      ],
+      "license_status": "journal_policy_review",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "643",
+      "title": "Work Performance of Nurses Working in Covid-19 Dedicated Tertiary Public Hospitals, Bangladesh",
+      "doi": "10.18034/ra.v10i3.643",
+      "article_url": "https://abcresearchalert.com/2022/18/",
+      "publication_date": "2022/12/11",
+      "volume": 10,
+      "issue": 3,
+      "authors": [
+        "Sharmin  Sultana",
+        "ANM Shamsul  Islam",
+        "MD. Tajul  Islam",
+        "Md. Rahat Ul  Azam",
+        "Poly Rani  Kundu",
+        "Quazi Umme La-sani  Haque",
+        "Md. Belaet  Hossain",
+        "Md. Imtiaz  Uddin"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/643/1167.pdf",
+          "source": "https://abcresearchalert.com/article/download/643/1167",
+          "galley": "1167",
+          "size": 414755,
+          "sha256": "8527a4dcbc186528f7547e11f473d069c4b2b18c570d847aeb260318c17adefd"
+        }
+      ],
+      "license_status": "journal_policy_review",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "640",
+      "title": "A Descriptive Analysis of Children’s Nutritional Status and its Associated Factors in Bangladesh: Insights from  Demographic and Health Survey Data",
+      "doi": "10.18034/ra.v10i3.640",
+      "article_url": "https://abcresearchalert.com/2022/17/",
+      "publication_date": "2022/11/25",
+      "volume": 10,
+      "issue": 3,
+      "authors": [
+        "S.M. Ashraf  Hossain"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/640/1165.pdf",
+          "source": "https://abcresearchalert.com/article/download/640/1165",
+          "galley": "1165",
+          "size": 507083,
+          "sha256": "f399af47897065eca3fd463838c2d420f4da9e996cdd6427592ae61494dc7135"
+        }
+      ],
+      "license_status": "journal_policy_review",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "639",
+      "title": "Assessment of Personal Hygiene Attitudes among Primary School Pupils in Umbada Locality, Khartoum state  (2018-2020), Sudan",
+      "doi": "10.18034/ra.v10i3.639",
+      "article_url": "https://abcresearchalert.com/2022/16/",
+      "publication_date": "2022/11/25",
+      "volume": 10,
+      "issue": 3,
+      "authors": [
+        "Mariam Saeed Ibrahim  Essa",
+        "M.A.  Abdalmajed"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/639/1164.pdf",
+          "source": "https://abcresearchalert.com/article/download/639/1164",
+          "galley": "1164",
+          "size": 397011,
+          "sha256": "d2c80749dfe51131f62116739f408c31420fecfb9a1bb0792d2aa1df8b1facb6"
+        }
+      ],
+      "license_status": "journal_policy_review",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "638",
+      "title": "Knowledge, Attitude and Practice among Girls ’ in Schools towards Depression, Khamis Maushyt, the Governate of Aseer Region, 2015, Kingdom of Saudi Arabia",
+      "doi": "10.18034/ra.v10i3.638",
+      "article_url": "https://abcresearchalert.com/2022/15/",
+      "publication_date": "2022/11/05",
+      "volume": 10,
+      "issue": 3,
+      "authors": [
+        "Mariam Saeed Ibrahim  Essa",
+        "Rosina  Khan",
+        "M. A. Al  Shehri",
+        "W.S Al  Shahrani",
+        "M.A.  Abdalmagid"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/638/1163.pdf",
+          "source": "https://abcresearchalert.com/article/download/638/1163",
+          "galley": "1163",
+          "size": 525432,
+          "sha256": "6a75d158e752ec12241c56dcf4cd0bc628d90876c7658688c41b14ea3cc5dcbe"
+        }
+      ],
+      "license_status": "journal_policy_review",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "631",
+      "title": "Role of Health Education in Promoting Knowledge, to-wards Personal Hygiene Among Primary School Pupils in Umbada locality, Khartoum State, Sudan (2018 - 2020)",
+      "doi": "10.18034/ra.v10i3.631",
+      "article_url": "https://abcresearchalert.com/2022/14/",
+      "publication_date": "2022/10/19",
+      "volume": 10,
+      "issue": 3,
+      "authors": [
+        "Mariam Saeed Ibrahim  Essa",
+        "Magda Elhadi Ahmed  Yousif",
+        "M.A.  Abdalmagid"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/631/1149.pdf",
+          "source": "https://abcresearchalert.com/article/download/631/1149",
+          "galley": "1149",
+          "size": 1115780,
+          "sha256": "c2bf1245987536a38e9d3248cfdee1f62c04425e7ea58fae3ec076c413928cf0"
+        }
+      ],
+      "license_status": "journal_policy_review",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "630",
+      "title": "Article Retracted: The Role of Implementation of IDSR Strategy on Indicators of the Core and Supportive Surveillance Functions at the Head of Localities",
+      "doi": null,
+      "article_url": "https://abcresearchalert.com/2022/13/",
+      "publication_date": "2022/10/15",
+      "volume": 10,
+      "issue": 3,
+      "authors": [
+        "S.M. H  Himat",
+        "A .AE  Hasab",
+        " E.A.B  Abukaraig",
+        "M.A  Abdalmajed",
+        "B.A.  Abdalkarim"
+      ],
+      "pdfs": [],
+      "license_status": "excluded",
+      "deposit_status": "not_deposited",
+      "reason": "Retracted"
+    },
+    {
+      "article_id": "629",
+      "title": "Assessment of Personal Hygiene Practices among Primary School Pupils in Umbada locality, Khartoum state, Sudan (2018-2020)",
+      "doi": "10.18034/ra.v10i3.629",
+      "article_url": "https://abcresearchalert.com/2022/11/",
+      "publication_date": "2022/10/13",
+      "volume": 10,
+      "issue": 3,
+      "authors": [
+        "Mariam Saeed Ibrahim  Essa",
+        "Magda Elhadi Ahmed  Yousif",
+        "M.A.  Abdalmagid"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/629/1147.pdf",
+          "source": "https://abcresearchalert.com/article/download/629/1147",
+          "galley": "1147",
+          "size": 434342,
+          "sha256": "f8b22ebe1574da948fa418e21d5ee706a7b44effd692486ca16a0a96e1d10b07"
+        }
+      ],
+      "license_status": "journal_policy_review",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "626",
+      "title": "Effect of Capital Inflows on Financial Development: The Case of Bangladesh",
+      "doi": "10.18034/ra.v10i3.626",
+      "article_url": "https://abcresearchalert.com/2022/10/",
+      "publication_date": "2022/09/24",
+      "volume": 10,
+      "issue": 3,
+      "authors": [
+        "Imtiaz  Ahmed",
+        "Sahabuddin Ahmed  Seikdear",
+        "Ratna  Khatun"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/626/1143.pdf",
+          "source": "https://abcresearchalert.com/article/download/626/1143",
+          "galley": "1143",
+          "size": 678846,
+          "sha256": "eebc0f10b96d5a7b44d874a96ef27c93d5a3da958acdd114fa9dc20a5644e93c"
+        }
+      ],
+      "license_status": "journal_policy_review",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "618",
+      "title": "Prevalence and Associated Factors of Hypertension among Pregnant Women Attending Aldayat and Saad Abu Elela Teaching Hospital Khartoum State -2020",
+      "doi": "10.18034/ra.v10i2.618",
+      "article_url": "https://abcresearchalert.com/2022/9/",
+      "publication_date": "2022/08/19",
+      "volume": 10,
+      "issue": 2,
+      "authors": [
+        "A.A.A.  Haroun",
+        "M.A.  Abdalmajed",
+        "M.A.  Abdalla"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/618/1134.pdf",
+          "source": "https://abcresearchalert.com/article/download/618/1134",
+          "galley": "1134",
+          "size": 501151,
+          "sha256": "996f25b1c9ac6c05e0108f0b5d235dc80b4fbee49ba29f574ccc53b8e02245a3"
+        }
+      ],
+      "license_status": "journal_policy_review",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "613",
+      "title": "Sero-Prevalence of Syphilis Among Blood Donors in Port  Sudan city, Sudan, 2016",
+      "doi": "10.18034/ra.v10i2.613",
+      "article_url": "https://abcresearchalert.com/2022/8/",
+      "publication_date": "2022/07/11",
+      "volume": 10,
+      "issue": 2,
+      "authors": [
+        "A.A. AL  Hassan",
+        "M.A.  Abdalmajed",
+        "Tahane Bashir  Mohamadeen",
+        "Nagat Bashir  Mohamadeen"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/613/1128.pdf",
+          "source": "https://abcresearchalert.com/article/download/613/1128",
+          "galley": "1128",
+          "size": 460259,
+          "sha256": "a42631e809462ef68a917bdb88a44afd9f7c0519cf4f280583546ac7a555a266"
+        }
+      ],
+      "license_status": "journal_policy_review",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "612",
+      "title": "Assessment of Community Services Coverage at Primary Healthcare Facilities in Rural Population of Sharg-Elnil  Locality - Khartoum State from 2018 to 2020.",
+      "doi": "10.18034/ra.v10i2.612",
+      "article_url": "https://abcresearchalert.com/2022/7/",
+      "publication_date": "2022/07/09",
+      "volume": 10,
+      "issue": 2,
+      "authors": [
+        "H.A. Abdalla",
+        "M.A  Abdalla",
+        "M.A.  Abdalmajed"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/612/1127.pdf",
+          "source": "https://abcresearchalert.com/article/download/612/1127",
+          "galley": "1127",
+          "size": 1036748,
+          "sha256": "039467d17af2623a5ee070af12b407aca1e6cb5fc87bfbf2ed0434aa6ae81281"
+        }
+      ],
+      "license_status": "journal_policy_review",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "611",
+      "title": "Assessment of Primary Healthcare Facilities Coverage in Rural Population of Sharg-Elnil Locality - Khartoum State from 2018 to 2020.",
+      "doi": "10.18034/ra.v10i2.611",
+      "article_url": "https://abcresearchalert.com/2022/6/",
+      "publication_date": "2022/07/02",
+      "volume": 10,
+      "issue": 2,
+      "authors": [
+        "H.A.  Abdalla",
+        "M.A.  Abdalla",
+        "M.A.  Abdalmajed"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/611/1126.pdf",
+          "source": "https://abcresearchalert.com/article/download/611/1126",
+          "galley": "1126",
+          "size": 568625,
+          "sha256": "1089e5886921d546029536b30142d8ab9dad70697844af2b0fcc6fec194c8997"
+        }
+      ],
+      "license_status": "journal_policy_review",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "610",
+      "title": "Effect of Health Education through Community Leaders on  Increase Utilization of Households Regarding LLINs in  Intervention and Control Villages of New Halfa  Locality-Kassala State (2017-2020)",
+      "doi": "10.18034/ra.v10i2.610",
+      "article_url": "https://abcresearchalert.com/2022/5/",
+      "publication_date": "2022/06/25",
+      "volume": 10,
+      "issue": 2,
+      "authors": [
+        "Fazaa Abdallah  Abdelseed",
+        "Magda  Alhade",
+        "M.A Abdalmajed",
+        "Bakri Yousif  Mohammed"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/610/1125.pdf",
+          "source": "https://abcresearchalert.com/article/download/610/1125",
+          "galley": "1125",
+          "size": 458563,
+          "sha256": "7f6afd1bfe9df3c66faab20bf7e3c5af5031cba4dc925ccf6a6614ba4926855f"
+        }
+      ],
+      "license_status": "journal_policy_review",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "608",
+      "title": "Effect of Health Education through Community leaders on increased   knowledge of Households Regarding malaria control, treatment and prevention in intervention and control villages of New Halfa Locality-Kassala State  (2017-2020)",
+      "doi": "10.18034/ra.v10i2.608",
+      "article_url": "https://abcresearchalert.com/2022/4/",
+      "publication_date": "2022/06/18",
+      "volume": 10,
+      "issue": 2,
+      "authors": [
+        "Fazaa Abdallah  Abdelseed",
+        "Magda  Alhadi",
+        "M.A Abdalmajed ",
+        "Bakri Yousif  Mohammed"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/608/1123.pdf",
+          "source": "https://abcresearchalert.com/article/download/608/1123",
+          "galley": "1123",
+          "size": 439308,
+          "sha256": "13def30e185b61155cd7318e815ddaf84b64825bf130a86211467eac4212ec59"
+        }
+      ],
+      "license_status": "journal_policy_review",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "604",
+      "title": "Water Scarcity and Sufferings of The Tribal People: A Study on Bandarban Hilly Area",
+      "doi": "10.18034/ra.v10i1.604",
+      "article_url": "https://abcresearchalert.com/2022/3/",
+      "publication_date": "2022/04/08",
+      "volume": 10,
+      "issue": 1,
+      "authors": [
+        "Nasrin  Zahan"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/604/1119.pdf",
+          "source": "https://abcresearchalert.com/article/download/604/1119",
+          "galley": "1119",
+          "size": 646305,
+          "sha256": "abe31c4aa437b25a97a016040bad560476eed18c42cbac0255b83f5b73a92022"
+        }
+      ],
+      "license_status": "journal_policy_review",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "600",
+      "title": "Impact of Incentive Programs on Organizational Growth: A Case Study",
+      "doi": "10.18034/ra.v10i1.600",
+      "article_url": "https://abcresearchalert.com/2022/2/",
+      "publication_date": "2022/02/28",
+      "volume": 10,
+      "issue": 1,
+      "authors": [
+        "Muhammed Zakir  Hossain",
+        "Umma Nusrat  Urme"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/600/1109.pdf",
+          "source": "https://abcresearchalert.com/article/download/600/1109",
+          "galley": "1109",
+          "size": 447220,
+          "sha256": "cdacf4d465e8fc8dceec932a9ac0522aa6d93b428318b5f8000d8359186cace1"
+        }
+      ],
+      "license_status": "journal_policy_review",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "588",
+      "title": "Exchange rate and Export of Bangladesh: Does Marshall-Lerner condition holds?",
+      "doi": "10.18034/ra.v10i1.588",
+      "article_url": "https://abcresearchalert.com/2022/1/",
+      "publication_date": "2022/01/07",
+      "volume": 10,
+      "issue": 1,
+      "authors": [
+        "Shovon  Roy",
+        "Jonaed"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/588/1095.pdf",
+          "source": "https://abcresearchalert.com/article/download/588/1095",
+          "galley": "1095",
+          "size": 478776,
+          "sha256": "66dbc3b075f7c6679ba3bcaa95e0d8e54688a38fd69fece43ea34b7532f6ca20"
+        }
+      ],
+      "license_status": "journal_policy_review",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "584",
+      "title": "The Impact of COVID – 19 on Employee’s Job Security and Job Satisfaction of Bangladesh ",
+      "doi": "10.18034/ra.v9i3.584",
+      "article_url": "https://abcresearchalert.com/2021/11/",
+      "publication_date": "2021/12/07",
+      "volume": 9,
+      "issue": 3,
+      "authors": [
+        "Monija  Islam",
+        "Tanveer Muhammad  Al-Shams"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/584/1090.pdf",
+          "source": "https://abcresearchalert.com/article/download/584/1090",
+          "galley": "1090",
+          "size": 1164477,
+          "sha256": "4498f4faef2b26a1eb65d7840b5503a9d55e53efe332251239173fc560c629aa"
+        }
+      ],
+      "license_status": "journal_policy_review",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "581",
+      "title": "Sabah State Election 2020: Victory of Alias Haji Sani (WARISAN) at DUN 53 Sekong",
+      "doi": "10.18034/ra.v9i3.581",
+      "article_url": "https://abcresearchalert.com/2021/10/",
+      "publication_date": "2021/11/11",
+      "volume": 9,
+      "issue": 3,
+      "authors": [
+        "Hamdan bin Mohd  Salleh",
+        "Rashidin  Idris ",
+        "Mohd Naqib Lutfi bin Abdul  Latif"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/581/1086.pdf",
+          "source": "https://abcresearchalert.com/article/download/581/1086",
+          "galley": "1086",
+          "size": 511254,
+          "sha256": "7169c1444f505012dacbb07cf5a025c9cb901066458f385699d17b4377674510"
+        }
+      ],
+      "license_status": "journal_policy_review",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "573",
+      "title": "Influences of Vitamin D and B12 in Infectious Diseases and Microbes: A Technical Review",
+      "doi": "10.18034/ra.v9i2.573",
+      "article_url": "https://abcresearchalert.com/2021/9/",
+      "publication_date": "2021/09/08",
+      "volume": 9,
+      "issue": 2,
+      "authors": [
+        "Jase  Grimm"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/573/1076.pdf",
+          "source": "https://abcresearchalert.com/article/download/573/1076",
+          "galley": "1076",
+          "size": 413834,
+          "sha256": "b615dd72e0380174534cb91e60e27f320330a4a5b0e751a0e61803ae4f935dd8"
+        }
+      ],
+      "license_status": "journal_policy_review",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "567",
+      "title": "Factors affecting customers’ online shopping behavior during Covid-19 pandemic in Bangladesh",
+      "doi": "10.18034/ra.v9i2.567",
+      "article_url": "https://abcresearchalert.com/2021/8/",
+      "publication_date": "2021/08/25",
+      "volume": 9,
+      "issue": 2,
+      "authors": [
+        "Farha  Fatema",
+        "Md. Ashraf  Siddiqui"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/567/1069.pdf",
+          "source": "https://abcresearchalert.com/article/download/567/1069",
+          "galley": "1069",
+          "size": 542446,
+          "sha256": "08153f8a11a8d1a4322a5d39b29f99fcdf4fb7071ca555b61b3d35ce77868829"
+        }
+      ],
+      "license_status": "journal_policy_review",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "563",
+      "title": "Role of India in Rohingya Crisis: Humanitarian Role and  Geopolitical Interest",
+      "doi": "10.18034/ra.v9i2.563",
+      "article_url": "https://abcresearchalert.com/2021/7/",
+      "publication_date": "2021/08/07",
+      "volume": 9,
+      "issue": 2,
+      "authors": [
+        "Farzana Al  Ferdous"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/563/1065.pdf",
+          "source": "https://abcresearchalert.com/article/download/563/1065",
+          "galley": "1065",
+          "size": 439687,
+          "sha256": "1fe8e926f069b66c209e9f9974be9df72df1e670aeafb19c2a260f6377814049"
+        }
+      ],
+      "license_status": "journal_policy_review",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "561",
+      "title": "Portrayal of Bangladeshi Existentialism: “Like a Diamond in the Sky” in Context  ",
+      "doi": "10.18034/ra.v9i2.561",
+      "article_url": "https://abcresearchalert.com/2021/6/",
+      "publication_date": "2021/07/17",
+      "volume": 9,
+      "issue": 2,
+      "authors": [
+        "Moniruzzaman",
+        "Safi  Ullah"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/561/1063.pdf",
+          "source": "https://abcresearchalert.com/article/download/561/1063",
+          "galley": "1063",
+          "size": 514624,
+          "sha256": "e5bc97374a944b4760b4b26ede8df55c382576953f54d0c2cf9e1d8b14ed3ce8"
+        }
+      ],
+      "license_status": "journal_policy_review",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "557",
+      "title": "Women’s Experience of Vulnerability in Flood in the context of Northern Region of Bangladesh",
+      "doi": "10.18034/ra.v9i2.557",
+      "article_url": "https://abcresearchalert.com/2021/5/",
+      "publication_date": "2021/07/02",
+      "volume": 9,
+      "issue": 2,
+      "authors": [
+        "Marjina  Masud",
+        "Md. Mahabub  Chowdhury ",
+        "Farhana  Kamal"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/557/1060.pdf",
+          "source": "https://abcresearchalert.com/article/download/557/1060",
+          "galley": "1060",
+          "size": 387258,
+          "sha256": "626de6fcbfe24785a775d4cb3b9a343dd5d2fbcb7232f66c12b2ed7dffc48505"
+        }
+      ],
+      "license_status": "journal_policy_review",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "544",
+      "title": "Real-time Radiation Monitoring and Assessment of Radiation Risk on Public around BSMMU Hospital Campus,  Dhaka, Bangladesh  ",
+      "doi": "10.18034/ra.v9i2.544",
+      "article_url": "https://abcresearchalert.com/2021/4/",
+      "publication_date": "2021/06/06",
+      "volume": 9,
+      "issue": 2,
+      "authors": [
+        "Abdullah  Tareque",
+        "Suranjan Kumar  Das",
+        "Mohammad Sohelur  Rahman",
+        "Selina  Yeasmin"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/544/1047.pdf",
+          "source": "https://abcresearchalert.com/article/download/544/1047",
+          "galley": "1047",
+          "size": 477824,
+          "sha256": "1aa48decbef4ce83a883e4a2283891d5501a3f8361eeada0df056582b9c3ecaf"
+        }
+      ],
+      "license_status": "journal_policy_review",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "525",
+      "title": "Radiation Risk Assessment on Public in Motijheel Thana, Dhaka, Bangladesh",
+      "doi": "10.18034/ra.v9i1.525",
+      "article_url": "https://abcresearchalert.com/2021/3/",
+      "publication_date": "2021/04/17",
+      "volume": 9,
+      "issue": 1,
+      "authors": [
+        "Mohammed Belayet  Hossain",
+        "Dr. Mohammad Sohelur  Rahman",
+        "Dr. Mohammad Amir Hossain  Bhuiyan",
+        "Selina  Yeasmin"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/525/1022.pdf",
+          "source": "https://abcresearchalert.com/article/download/525/1022",
+          "galley": "1022",
+          "size": 642730,
+          "sha256": "0ab2a9e140b35a5dd512c2ada35cecf564e2dce3386ba121f0622c5fc84863f0"
+        }
+      ],
+      "license_status": "journal_policy_review",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "513",
+      "title": "Estimation of Radiation Risk on Public Around Shaheed Suhrawardy Medical College Hospital Campus, Dhaka,  Bangladesh",
+      "doi": "10.18034/ra.v9i1.513",
+      "article_url": "https://abcresearchalert.com/2021/2/",
+      "publication_date": "2021/03/30",
+      "volume": 9,
+      "issue": 1,
+      "authors": [
+        "Abdullah Al  Shuhan",
+        "Mohammad Sohelur  Rahman",
+        "Selina  Yeasmin",
+        "Md. Kabir Uddin  Sikder"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/513/1004.pdf",
+          "source": "https://abcresearchalert.com/article/download/513/1004",
+          "galley": "1004",
+          "size": 478971,
+          "sha256": "1f0a741ced9c6459c3e9fe83de7a4f08f864af7efecae025484123d9d03132f3"
+        }
+      ],
+      "license_status": "journal_policy_review",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "504",
+      "title": "The Maternity Leave and Cash Benefit Payment System for Readymade Garment (RMG) Sector of Bangladesh  ",
+      "doi": "10.18034/ra.v9i1.504",
+      "article_url": "https://abcresearchalert.com/2021/1/",
+      "publication_date": "2021/01/16",
+      "volume": 9,
+      "issue": 1,
+      "authors": [
+        "Salma  Akter"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/504/991.pdf",
+          "source": "https://abcresearchalert.com/article/download/504/991",
+          "galley": "991",
+          "size": 432524,
+          "sha256": "e7b7fe7100fc3616392eebbe55d522d7d2287ca0cc7ff22f67d0f0d7df12f6c8"
+        }
+      ],
+      "license_status": "journal_policy_review",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "661",
+      "title": "Assessing the Impact of Brand Loyalty on Tobacco Purchasing Decisions and Spending Patterns",
+      "doi": "10.18034/ra.v8i3.661",
+      "article_url": "https://abcresearchalert.com/2020/14/",
+      "publication_date": "2020/12/31",
+      "volume": 8,
+      "issue": 3,
+      "authors": [
+        "Dipakkumar Kanubhai Sachani"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/661/1187.pdf",
+          "source": "https://abcresearchalert.com/article/download/661/1187",
+          "galley": "1187",
+          "size": 1157121,
+          "sha256": "6e8b3a9b5c2def70278a5fa8f3e732171ccd71fff55aa1b8b20d70b5c25702fe"
+        }
+      ],
+      "license_status": "explicit_cc_by_nc_4_0",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "497",
+      "title": "Root Causes and Consequences of Extreme Poverty in  Northern Bangladesh  ",
+      "doi": "10.18034/ra.v8i3.497",
+      "article_url": "https://abcresearchalert.com/2020/13/",
+      "publication_date": "2020/12/18",
+      "volume": 8,
+      "issue": 3,
+      "authors": [
+        "Ram Proshad  Barman",
+        "Mousume  Islam"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/497/985.pdf",
+          "source": "https://abcresearchalert.com/article/download/497/985",
+          "galley": "985",
+          "size": 465338,
+          "sha256": "f8df60a0735d433a4e39e9aaa8ee9dd792270960f91a308c8673f9216e818658"
+        }
+      ],
+      "license_status": "journal_policy_review",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "496",
+      "title": "Introduction of 5G as a Next-generation Mobile Network  ",
+      "doi": "10.18034/ra.v8i3.496",
+      "article_url": "https://abcresearchalert.com/2020/12/",
+      "publication_date": "2020/11/30",
+      "volume": 8,
+      "issue": 3,
+      "authors": [
+        "Ruhul Amin"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/496/984.pdf",
+          "source": "https://abcresearchalert.com/article/download/496/984",
+          "galley": "984",
+          "size": 539926,
+          "sha256": "09e5c773ecc4d65208ef5aa27ce7ee5cd1157aa72e3fd59acbee36cf88f941a7"
+        }
+      ],
+      "license_status": "journal_policy_review",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "489",
+      "title": "Efficacy of Differentiated Instruction and Conventional  Methods on Low Achievers’ Interest in Learning and Gender  ",
+      "doi": "10.18034/ra.v8i3.489",
+      "article_url": "https://abcresearchalert.com/2020/11/",
+      "publication_date": "2020/10/03",
+      "volume": 8,
+      "issue": 3,
+      "authors": [
+        "Dominic Solomon  Ojonugwa",
+        "Janet Ngozi  Igbo",
+        "Hosea Abalaka  Apeh",
+        "Eric Chima  Ndukwu"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/489/972.pdf",
+          "source": "https://abcresearchalert.com/article/download/489/972",
+          "galley": "972",
+          "size": 497233,
+          "sha256": "90f137a91f765346c88f50fe9d4031ad97f466f0e26230c6d6d627744163ae68"
+        }
+      ],
+      "license_status": "journal_policy_review",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "488",
+      "title": "Women Empowerment in Rangamati- an Empirical Study on Chakma and Marma Community  ",
+      "doi": "10.18034/ra.v8i3.488",
+      "article_url": "https://abcresearchalert.com/2020/10/",
+      "publication_date": "2020/10/01",
+      "volume": 8,
+      "issue": 3,
+      "authors": [
+        "Suchana  Akhter",
+        "Farha  Sultana",
+        "Riadur Rahman  Bhuiyan "
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/488/971.pdf",
+          "source": "https://abcresearchalert.com/article/download/488/971",
+          "galley": "971",
+          "size": 426795,
+          "sha256": "10461edd1a8e1ef05f2c0843adf083cfa1e6ec6ca0e1ea7f92d2e5dc5a119eb3"
+        }
+      ],
+      "license_status": "journal_policy_review",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "485",
+      "title": "Survey on Common Practices of Vegetables Cultivation in Floating Bed at Barishal District, Bangladesh  ",
+      "doi": "10.18034/ra.v8i3.485",
+      "article_url": "https://abcresearchalert.com/2020/9/",
+      "publication_date": "2020/09/01",
+      "volume": 8,
+      "issue": 3,
+      "authors": [
+        " Md. Uzzal Hossain"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/485/965.pdf",
+          "source": "https://abcresearchalert.com/article/download/485/965",
+          "galley": "965",
+          "size": 775234,
+          "sha256": "a2a779f4f8ec5346a595ed70bc6278018e77d7b1b0e06ef6bb29ffeca2b5c420"
+        }
+      ],
+      "license_status": "journal_policy_review",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "482",
+      "title": "Socio- Economical Conditions of Aged Widow in Bangladesh",
+      "doi": "10.18034/ra.v8i2.482",
+      "article_url": "https://abcresearchalert.com/2020/8/",
+      "publication_date": "2020/08/14",
+      "volume": 8,
+      "issue": 2,
+      "authors": [
+        "Monija  Islam"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/482/949.pdf",
+          "source": "https://abcresearchalert.com/article/download/482/949",
+          "galley": "949",
+          "size": 715202,
+          "sha256": "8fe68394bf9a16f3659770ace8341edb74777098876cc1de7a5aceb0e67cc034"
+        }
+      ],
+      "license_status": "journal_policy_review",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "477",
+      "title": "Seroprevalence of Low Pathogenic Avian Influenza (H9) in Sonali Chickens of Joypurhat",
+      "doi": "10.18034/ra.v8i2.477",
+      "article_url": "https://abcresearchalert.com/2020/7/",
+      "publication_date": "2020/07/01",
+      "volume": 8,
+      "issue": 2,
+      "authors": [
+        "Md. Ziaur  Rahman",
+        "S.M. Harun-ur-  Rashid",
+        "Md. Golam  Azam",
+        "Md. Nuruzzaman",
+        "Md. Gausur  Rahman"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/477/932.pdf",
+          "source": "https://abcresearchalert.com/article/download/477/932",
+          "galley": "932",
+          "size": 519881,
+          "sha256": "fcbb1cf9b74ce8610c90f918f620915e506ea660a2d53e17e16e9995ebbe966f"
+        }
+      ],
+      "license_status": "journal_policy_review",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "469",
+      "title": "Assessment of Radiation Hazard on Public Health at Indoor and Outdoor Environment of DMCH Campus, Dhaka, Bangladesh",
+      "doi": "10.18034/ra.v8i2.469",
+      "article_url": "https://abcresearchalert.com/2020/6/",
+      "publication_date": "2020/06/08",
+      "volume": 8,
+      "issue": 2,
+      "authors": [
+        "Fabiha Shafi  Mim",
+        "M. S.  Rahman",
+        "Shafi M  Tareq",
+        "S.  Yeasmin"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/469/917.pdf",
+          "source": "https://abcresearchalert.com/article/download/469/917",
+          "galley": "917",
+          "size": 630537,
+          "sha256": "b592c272bac7de90cf4a5fa94f909c741dab409174477387cf2a715a4c551480"
+        }
+      ],
+      "license_status": "journal_policy_review",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "455",
+      "title": "Age-Structured Effect of Evolution on Hepatitis B Vaccination in Bangladesh",
+      "doi": "10.18034/ra.v8i2.455",
+      "article_url": "https://abcresearchalert.com/2020/5/",
+      "publication_date": "2020/05/17",
+      "volume": 8,
+      "issue": 2,
+      "authors": [
+        "Md. Abu  Salek",
+        "Md. Shahidul  Islam"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/455/871.pdf",
+          "source": "https://abcresearchalert.com/article/download/455/871",
+          "galley": "871",
+          "size": 702954,
+          "sha256": "a7ff19639d2ed76cef9aa4884c26246a5f9894f572bef96c4863341796491a16"
+        }
+      ],
+      "license_status": "journal_policy_review",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "451",
+      "title": "Can Firms be Clean, Green and Profitable? -Evidence from  Textiles Industry of Bangladesh",
+      "doi": "10.18034/ra.v8i1.451",
+      "article_url": "https://abcresearchalert.com/2020/4/",
+      "publication_date": "2020/04/22",
+      "volume": 8,
+      "issue": 1,
+      "authors": [
+        "Nazim  Uddin",
+        "Musa  Miah"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/451/866.pdf",
+          "source": "https://abcresearchalert.com/article/download/451/866",
+          "galley": "866",
+          "size": 1106561,
+          "sha256": "78eb723d9dc71ebdf4b8155aab4a88dea2bea82120a386aff88e6824203b6aeb"
+        }
+      ],
+      "license_status": "journal_policy_review",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "449",
+      "title": "Question Answering System over Linked Data: A Detailed Survey",
+      "doi": "10.18034/ra.v8i1.449",
+      "article_url": "https://abcresearchalert.com/2020/3/",
+      "publication_date": "2020/04/14",
+      "volume": 8,
+      "issue": 1,
+      "authors": [
+        "G. M. Rasiqul Islam  Rasiq",
+        "Abdullah Al  Sefat",
+        "Tanjila  Hossain",
+        "Md. Israt-E-Hasan  Munna",
+        "Jubayeath Jahan  Jisha",
+        "Mohammad Moinul  Hoque"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/449/864.pdf",
+          "source": "https://abcresearchalert.com/article/download/449/864",
+          "galley": "864",
+          "size": 1227869,
+          "sha256": "1992cdde9a7e144f87b7cba39ac2058e47621601eaf08f0c7641e49cac98a42e"
+        }
+      ],
+      "license_status": "journal_policy_review",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "448",
+      "title": "Impact of Television Advertisements on Children’s Mental and Physical Development in Bangladesh",
+      "doi": "10.18034/ra.v8i1.448",
+      "article_url": "https://abcresearchalert.com/2020/2/",
+      "publication_date": "2020/04/05",
+      "volume": 8,
+      "issue": 1,
+      "authors": [
+        "Mazidul  Islam",
+        "Md. Usman  Goni"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/448/863.pdf",
+          "source": "https://abcresearchalert.com/article/download/448/863",
+          "galley": "863",
+          "size": 1498711,
+          "sha256": "1e67d87f90d7b4502d7f05827cfa42f1f51628ba35d70410a939529295398d3f"
+        }
+      ],
+      "license_status": "journal_policy_review",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "447",
+      "title": "Assessment of Environmental Radiation Hazard on Public Health around BSMMU Campus, Dhaka, Bangladesh ",
+      "doi": "10.18034/ra.v8i1.447",
+      "article_url": "https://abcresearchalert.com/2020/1/",
+      "publication_date": "2020/04/03",
+      "volume": 8,
+      "issue": 1,
+      "authors": [
+        "Faria  Hassan",
+        "M. S.  Rahman",
+        "Shafi M  Tareq",
+        "S.  Yeasmin"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/447/862.pdf",
+          "source": "https://abcresearchalert.com/article/download/447/862",
+          "galley": "862",
+          "size": 1198695,
+          "sha256": "7466dd5bd05c323ab1e9a4a6527605dcab6a4b62a8bd1d48ef3966a0ac27ea3e"
+        }
+      ],
+      "license_status": "journal_policy_review",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "663",
+      "title": "Code Refactoring Strategies for DevOps: Improving Software Maintainability and Scalability",
+      "doi": "10.18034/ra.v7i3.663",
+      "article_url": "https://abcresearchalert.com/2019/26/",
+      "publication_date": "2019/12/31",
+      "volume": 7,
+      "issue": 3,
+      "authors": [
+        "Srinikhita Kothapalli",
+        "Aditya Manikyala",
+        "Hari Priya Kommineni",
+        "SSMLG Gudimetla Naga Venkata",
+        "Pavan Kumar Gade",
+        "Abhishekar Reddy Allam",
+        "Narayana Reddy Bommu Sridharlakshmi",
+        "Narasimha Rao Boinapalli",
+        "Abhishake Reddy Onteddu",
+        "RamMohan Reddy Kundavaram"
+      ],
+      "pdfs": [],
+      "license_status": "excluded",
+      "deposit_status": "not_deposited",
+      "reason": "Missing PDF"
+    },
+    {
+      "article_id": "660",
+      "title": "Innovative Approaches to Recycling Rubber Waste in the United States",
+      "doi": "10.18034/ra.v7i3.660",
+      "article_url": "https://abcresearchalert.com/2019/25/",
+      "publication_date": "2019/12/31",
+      "volume": 7,
+      "issue": 3,
+      "authors": [
+        "Jayadip GhanshyamBhai Tejani"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/660/1186.pdf",
+          "source": "https://abcresearchalert.com/article/download/660/1186",
+          "galley": "1186",
+          "size": 1076415,
+          "sha256": "9b81bd585cc1ae2cf2085a6e2a4bad28aae6eb98ff0f1a9d300f6e56211f1b98"
+        }
+      ],
+      "license_status": "explicit_cc_by_nc_4_0",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "654",
+      "title": "Mastering 3D Modeling in Blender: From Novice to Pro",
+      "doi": "10.18034/ra.v7i3.654",
+      "article_url": "https://abcresearchalert.com/2019/24/",
+      "publication_date": "2019/12/31",
+      "volume": 7,
+      "issue": 3,
+      "authors": [
+        "Md Saikat Hosen",
+        "Shahed Ahmmed",
+        "Sreekanth Dekkati"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/654/1179.pdf",
+          "source": "https://abcresearchalert.com/article/download/654/1179",
+          "galley": "1179",
+          "size": 1037603,
+          "sha256": "338f70f7843a87b9b8177f8b52a0512e96c532e7bc564073aab79a0dd2f590df"
+        }
+      ],
+      "license_status": "explicit_cc_by_nc_4_0",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "602",
+      "title": "Advanced Metering Infrastructure Data: Overviews for the Big Data Framework ",
+      "doi": "10.18034/ra.v7i3.602",
+      "article_url": "https://abcresearchalert.com/2019/23/",
+      "publication_date": "2019/12/20",
+      "volume": 7,
+      "issue": 3,
+      "authors": [
+        "Md. Mostafijur Rahman",
+        "Mahesh Babu Pasupuleti",
+        "Harshini Priya Adusumalli"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/602/1112.pdf",
+          "source": "https://abcresearchalert.com/article/download/602/1112",
+          "galley": "1112",
+          "size": 1206079,
+          "sha256": "0c087ef77cf747756c8a21826cd542cc78c3d86f49fe93818958024a165df4a8"
+        }
+      ],
+      "license_status": "journal_policy_review",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "546",
+      "title": "Innovations in Information Systems for Business Functionality and Operations Management ",
+      "doi": "10.18034/ra.v7i3.546",
+      "article_url": "https://abcresearchalert.com/2019/22/",
+      "publication_date": "2019/12/25",
+      "volume": 7,
+      "issue": 3,
+      "authors": [
+        "Ruhul Amin"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/546/1049.pdf",
+          "source": "https://abcresearchalert.com/article/download/546/1049",
+          "galley": "1049",
+          "size": 1094428,
+          "sha256": "36d650107c2911d93abe18caba1989c4b421412fd500ce9c7c6b86b9109d7639"
+        }
+      ],
+      "license_status": "journal_policy_review",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "270",
+      "title": "Political History and the Socio-Economic-Cultural- Transnational  Innovation in Bangladesh",
+      "doi": "10.18034/ra.v7i3.270",
+      "article_url": "https://abcresearchalert.com/2019/21/",
+      "publication_date": "2019/12/28",
+      "volume": 7,
+      "issue": 3,
+      "authors": [
+        "Ananda Majumdar"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/270/669.pdf",
+          "source": "https://abcresearchalert.com/article/download/270/669",
+          "galley": "669",
+          "size": 1056803,
+          "sha256": "b3e1b414ce3ba769773d25ad6d6731e39ee14ab34b7e97a7ba0fba1c1dad5c10"
+        }
+      ],
+      "license_status": "explicit_cc_by_nc_4_0",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "269",
+      "title": "Environmental Radioactivity Monitoring and Assessment of Excess Lifetime Cancer Risk to People in Demra Thana, Dhaka, Bangladesh",
+      "doi": "10.18034/ra.v7i3.269",
+      "article_url": "https://abcresearchalert.com/2019/20/",
+      "publication_date": "2019/12/14",
+      "volume": 7,
+      "issue": 3,
+      "authors": [
+        "Shahadat Hossain",
+        "Mohammad Sohelur Rahman",
+        "Selina Yeasmin"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/269/667.pdf",
+          "source": "https://abcresearchalert.com/article/download/269/667",
+          "galley": "667",
+          "size": 1187822,
+          "sha256": "dac3262a7ca46796adb62ce990b521f2587baa6be5bbf60ea22fafbf96a14f8f"
+        }
+      ],
+      "license_status": "explicit_cc_by_nc_4_0",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "268",
+      "title": "Effect of Different Amount of Water Hyacinth as Mulch on Potato and Tomato at the Saline Soil of Noakhali",
+      "doi": "10.18034/ra.v7i3.268",
+      "article_url": "https://abcresearchalert.com/2019/19/",
+      "publication_date": "2019/11/03",
+      "volume": 7,
+      "issue": 3,
+      "authors": [
+        "S. K. Bhowmik",
+        "S. K. Bhowal",
+        "M. M. Chowdhury",
+        "M. A. Rahman",
+        "A. H. M. A. Faisal",
+        "I. S. M. Farhad"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/268/666.pdf",
+          "source": "https://abcresearchalert.com/article/download/268/666",
+          "galley": "666",
+          "size": 903733,
+          "sha256": "43faa6e99ed21c55b69dcc12abff8f128f47af800c6469fe5233b5613f19a5a3"
+        }
+      ],
+      "license_status": "explicit_cc_by_nc_4_0",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "266",
+      "title": "Impact of School Dropout on Human Development in Bangladesh",
+      "doi": "10.18034/ra.v7i3.266",
+      "article_url": "https://abcresearchalert.com/2019/18/",
+      "publication_date": "2019/11/02",
+      "volume": 7,
+      "issue": 3,
+      "authors": [
+        "Muktasha Deena Chowdhury"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/266/665.pdf",
+          "source": "https://abcresearchalert.com/article/download/266/665",
+          "galley": "665",
+          "size": 884320,
+          "sha256": "284ec7e680d5959ea1f781e654f0caa506a50077b7ffd640882644d7c5ad199d"
+        }
+      ],
+      "license_status": "explicit_cc_by_nc_4_0",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "265",
+      "title": "Initiation of Basal Insulin in Patients with Uncontrolled Type 2 Diabetes Mellitus",
+      "doi": "10.18034/ra.v7i3.265",
+      "article_url": "https://abcresearchalert.com/2019/17/",
+      "publication_date": "2019/10/22",
+      "volume": 7,
+      "issue": 3,
+      "authors": [
+        "Muneer Salih Muneer"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/265/664.pdf",
+          "source": "https://abcresearchalert.com/article/download/265/664",
+          "galley": "664",
+          "size": 1040977,
+          "sha256": "c2e3dd9610ed5b675170feeb3b4e953a39371ccbe9b5a37cbc8f4a537a5653d6"
+        }
+      ],
+      "license_status": "explicit_cc_by_nc_4_0",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "264",
+      "title": "Radiation Monitoring and Evaluation of Risk to Population in Mitford Hospital, Dhaka, Bangladesh",
+      "doi": "10.18034/ra.v7i3.264",
+      "article_url": "https://abcresearchalert.com/2019/16/",
+      "publication_date": "2019/10/09",
+      "volume": 7,
+      "issue": 3,
+      "authors": [
+        "Md. Durul Huda",
+        "Mohammad Sohelur Rahman",
+        "Jobaidul Islam",
+        "Khondokar Nazmus Sakib",
+        "Md. Mohiuddin Tasnim",
+        "Selina Yeasmin"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/264/661.pdf",
+          "source": "https://abcresearchalert.com/article/download/264/661",
+          "galley": "661",
+          "size": 1621388,
+          "sha256": "dd3e20518169babcf998287489e279ebbc372ceb153297f78ecc5e9b40540dc8"
+        }
+      ],
+      "license_status": "explicit_cc_by_nc_4_0",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "262",
+      "title": "A Review on Capital Structure Differences in Bangladeshi Firms and its Impact on their Financial Performance",
+      "doi": "10.18034/ra.v7i3.262",
+      "article_url": "https://abcresearchalert.com/2019/15/",
+      "publication_date": "2019/09/28",
+      "volume": 7,
+      "issue": 3,
+      "authors": [
+        "Tanmay Borman"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/262/660.pdf",
+          "source": "https://abcresearchalert.com/article/download/262/660",
+          "galley": "660",
+          "size": 1367554,
+          "sha256": "0e7df04f86520ec5bafb74f4f9193bbb225e609257301a8159b4ce22a8a0e43a"
+        }
+      ],
+      "license_status": "explicit_cc_by_nc_4_0",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "261",
+      "title": "Child Marriage and Maternal Health: An Analysis of  Experienced Women in Northern Bangladesh",
+      "doi": "10.18034/ra.v7i2.261",
+      "article_url": "https://abcresearchalert.com/2019/14/",
+      "publication_date": "2019/09/28",
+      "volume": 7,
+      "issue": 2,
+      "authors": [
+        "Ram Proshad Barman"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/261/659.pdf",
+          "source": "https://abcresearchalert.com/article/download/261/659",
+          "galley": "659",
+          "size": 1446166,
+          "sha256": "880f7addbbefaf07a94dea0a111a56564cbcdad790951df19592c5e84ed25763"
+        }
+      ],
+      "license_status": "journal_policy_review",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "260",
+      "title": "Duty-Free and Quota-Free Market Access for Ethiopia: An Analysis of AGOA and EBA Generalized System of Preference Initiatives",
+      "doi": "10.18034/ra.v7i2.260",
+      "article_url": "https://abcresearchalert.com/2019/13/",
+      "publication_date": "2019/09/28",
+      "volume": 7,
+      "issue": 2,
+      "authors": [
+        "Eyayu Tesfaye Mulugeta"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/260/658.pdf",
+          "source": "https://abcresearchalert.com/article/download/260/658",
+          "galley": "658",
+          "size": 1621469,
+          "sha256": "207cd56ed2c7506d61a559657ea790e437ccded75b1418283f400feca65b76f6"
+        }
+      ],
+      "license_status": "journal_policy_review",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "259",
+      "title": "Legislation on Consumer Protection against Misleading Advertisement: A Comparative Studies between Jordanian Legislation and Malaysia Consumer Protection Law 1999",
+      "doi": "10.18034/ra.v7i2.259",
+      "article_url": "https://abcresearchalert.com/2019/12/",
+      "publication_date": "2019/09/28",
+      "volume": 7,
+      "issue": 2,
+      "authors": [
+        "Ahmad Ibrahim Al Sharu",
+        "Fauziah Binti Mohd Noor",
+        "Rohana Binti Abdul Rahman"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/259/657.pdf",
+          "source": "https://abcresearchalert.com/article/download/259/657",
+          "galley": "657",
+          "size": 1164361,
+          "sha256": "c0ea2f709be10f403088b7ca388ddb809e11806eccc90214cb23bc32e3633832"
+        }
+      ],
+      "license_status": "journal_policy_review",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "258",
+      "title": "Practice of Islamic Microfinance by Different Non-Government Organization’s in Bangladesh: An Empirical Evidence",
+      "doi": "10.18034/ra.v7i1.258",
+      "article_url": "https://abcresearchalert.com/2019/8/",
+      "publication_date": "2019/04/30",
+      "volume": 7,
+      "issue": 1,
+      "authors": [
+        "Efat Jannat Shammi"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/258/656.pdf",
+          "source": "https://abcresearchalert.com/article/download/258/656",
+          "galley": "656",
+          "size": 1216498,
+          "sha256": "1cf1ba992b94f5ec0f17112faf1e8d0f44e9fbd373840e42e52f698c3f4771c8"
+        }
+      ],
+      "license_status": "journal_policy_review",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "257",
+      "title": "Consumers’ Perception toward Brand Preferences while Purchasing Personal Care Products: A Study on Rajshahi City",
+      "doi": "10.18034/ra.v7i1.257",
+      "article_url": "https://abcresearchalert.com/2019/7/",
+      "publication_date": "2019/04/30",
+      "volume": 7,
+      "issue": 1,
+      "authors": [
+        "Anima Karmakar",
+        "Atia Ahmed"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/257/655.pdf",
+          "source": "https://abcresearchalert.com/article/download/257/655",
+          "galley": "655",
+          "size": 1734643,
+          "sha256": "4d0cfaeb0975599c877e9d1922bff8ff44d810f85f66ef1cc987081f13009b96"
+        }
+      ],
+      "license_status": "journal_policy_review",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "256",
+      "title": "Intercropping of Different Short Duration Crops with Sugarcane",
+      "doi": "10.18034/ra.v7i1.256",
+      "article_url": "https://abcresearchalert.com/2019/6/",
+      "publication_date": "2019/09/28",
+      "volume": 7,
+      "issue": 1,
+      "authors": [
+        "M. H. Hossain",
+        "S. K. Bhowal",
+        "M. M. Bashir"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/256/654.pdf",
+          "source": "https://abcresearchalert.com/article/download/256/654",
+          "galley": "654",
+          "size": 1302263,
+          "sha256": "c9b611e19e12e895c373f74f92018a2650369e7bcc97598e87b990fedb5acb8f"
+        }
+      ],
+      "license_status": "journal_policy_review",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "255",
+      "title": "A Study of Wole Soyinka’s play The Lion and the Jewel from the Feminist and the Postcolonial Point of View",
+      "doi": "10.18034/ra.v7i1.255",
+      "article_url": "https://abcresearchalert.com/2019/5/",
+      "publication_date": "2019/09/28",
+      "volume": 7,
+      "issue": 1,
+      "authors": [
+        "Md. Atiqur Rahman"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/255/653.pdf",
+          "source": "https://abcresearchalert.com/article/download/255/653",
+          "galley": "653",
+          "size": 1316034,
+          "sha256": "c0d683636a1d7dda286f6d76f6ad7ac487836259b6f89463e800fdee4f5f8a9d"
+        }
+      ],
+      "license_status": "journal_policy_review",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "254",
+      "title": "Protection from Misleading Advertisement under the Jordan Civil Law 1976 and the Draft Law of Consumer Protection 20",
+      "doi": "10.18034/ra.v7i1.254",
+      "article_url": "https://abcresearchalert.com/2019/9/",
+      "publication_date": "2019/04/30",
+      "volume": 7,
+      "issue": 1,
+      "authors": [
+        "Ahmad Ibrahim Al Sharu",
+        "Fauziah Binti Mohd Noor",
+        "Rohana Binti Abdul Rahman"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/254/652.pdf",
+          "source": "https://abcresearchalert.com/article/download/254/652",
+          "galley": "652",
+          "size": 1148289,
+          "sha256": "d34d54d6b62b83d6d80882a8d1b9ffcb567fad321d221032254fd06905c8ab87"
+        }
+      ],
+      "license_status": "journal_policy_review",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "250",
+      "title": "Essays on Evaluation of Sales and Marketing Strategy: A Perspective from Pharmaceutical Industry in Thailand, a Survey",
+      "doi": "10.18034/ra.v7i1.250",
+      "article_url": "https://abcresearchalert.com/2019/11/",
+      "publication_date": "2019/03/01",
+      "volume": 7,
+      "issue": 1,
+      "authors": [
+        "Kitcha Ing-udomnoogoon"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/250/627.pdf",
+          "source": "https://abcresearchalert.com/article/download/250/627",
+          "galley": "627",
+          "size": 5799975,
+          "sha256": "1c1f30dd5430a67067af2fa032c86ec8286b11b51c1d9ef556068fe54408bcb0"
+        }
+      ],
+      "license_status": "explicit_cc_by_nc_4_0",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "249",
+      "title": "The Hague Convention 1961: Solution of Foreign Public Document Legalization for Indonesia and ASEAN Member Countries",
+      "doi": "10.18034/ra.v7i1.249",
+      "article_url": "https://abcresearchalert.com/2019/4/",
+      "publication_date": "2019/02/06",
+      "volume": 7,
+      "issue": 1,
+      "authors": [
+        "Bambang Hartoyo",
+        "Fauziah Mohd. Noor"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/249/622.pdf",
+          "source": "https://abcresearchalert.com/article/download/249/622",
+          "galley": "622",
+          "size": 1567015,
+          "sha256": "43ffeb58527767e4c5041d4312bac3436961e6a3fb3fac92620a250a1954b2b8"
+        }
+      ],
+      "license_status": "explicit_cc_by_nc_4_0",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "247",
+      "title": "Indonesian Notary and Vienna Convention on Consular Relations 1963: the Issues and Challenges",
+      "doi": "10.18034/ra.v7i1.247",
+      "article_url": "https://abcresearchalert.com/2019/3/",
+      "publication_date": "2019/01/22",
+      "volume": 7,
+      "issue": 1,
+      "authors": [
+        "Bambang Hartoyo",
+        "Fauziah Mohd. Noor"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/247/615.pdf",
+          "source": "https://abcresearchalert.com/article/download/247/615",
+          "galley": "615",
+          "size": 1137020,
+          "sha256": "86d79bdb0639884a91a27797fea6be10207d822773b6a84e60769820bbbcd6fd"
+        }
+      ],
+      "license_status": "explicit_cc_by_nc_4_0",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "246",
+      "title": "Crucial Factors for the Implementation of Activity-Based Costing System: A Comprehensive Study of Bangladesh",
+      "doi": "10.18034/ra.v7i1.246",
+      "article_url": "https://abcresearchalert.com/2019/2/",
+      "publication_date": "2019/01/24",
+      "volume": 7,
+      "issue": 1,
+      "authors": [
+        "Md. Abdullah Babu",
+        "Mofijul Hoq Masum"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/246/613.pdf",
+          "source": "https://abcresearchalert.com/article/download/246/613",
+          "galley": "613",
+          "size": 1286266,
+          "sha256": "952cc8c63d2e5ef2959d73dc4ff5657088591f9ebbc6f4ca8e88dac394629c5d"
+        }
+      ],
+      "license_status": "explicit_cc_by_nc_4_0",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "237",
+      "title": "Essays on Customer Loyalty Framework Case: Infant Formula Product Brand Recommenders",
+      "doi": "10.18034/ra.v7i1.237",
+      "article_url": "https://abcresearchalert.com/2019/10/",
+      "publication_date": "2019/01/09",
+      "volume": 7,
+      "issue": 1,
+      "authors": [
+        "Kitcha Ing-udomnoogoon"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/237/596.pdf",
+          "source": "https://abcresearchalert.com/article/download/237/596",
+          "galley": "596",
+          "size": 2728484,
+          "sha256": "359b0fdb1132e05502c57f76b2b1452e42e0f3139fc1d04279a566e4afb01857"
+        }
+      ],
+      "license_status": "explicit_cc_by_nc_4_0",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "236",
+      "title": "Nitazoxanide – A New Option in Biliary Ascariasis",
+      "doi": "10.18034/ra.v7i1.236",
+      "article_url": "https://abcresearchalert.com/2019/1/",
+      "publication_date": "2019/01/09",
+      "volume": 7,
+      "issue": 1,
+      "authors": [
+        "Hasina Nasreen",
+        "Mahtabuddin Hassan"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/236/594.pdf",
+          "source": "https://abcresearchalert.com/article/download/236/594",
+          "galley": "594",
+          "size": 1011029,
+          "sha256": "47c8e9e7c3ebb6988eec874c4a632781e58ec52bd8e6f5ad0428a376c45bfbaf"
+        }
+      ],
+      "license_status": "explicit_cc_by_nc_4_0",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "672",
+      "title": "Predictive Analytics and Generative AI for Optimizing Cer-vical and Breast Cancer Outcomes: A Data-Centric Approach ",
+      "doi": "10.18034/ra.v6i3.672",
+      "article_url": "https://abcresearchalert.com/2018/21/",
+      "publication_date": "2018/12/31",
+      "volume": 6,
+      "issue": 3,
+      "authors": [
+        "RamMohan Reddy Kundavaram",
+        "Kawsher Rahman",
+        "Krishna Devarapu",
+        "Deekshith Narsina",
+        "Arjun Kamisetty",
+        "Jaya Chandra Srikanth Gummadi",
+        "Rajasekhar Reddy Talla",
+        "Abhishake Reddy Onteddu",
+        "Srinikhita Kothapalli"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/672/1203.pdf",
+          "source": "https://abcresearchalert.com/article/download/672/1203",
+          "galley": "1203",
+          "size": 890645,
+          "sha256": "d463e17e141dca5c4761a7a50f5f4fba6812a36fe0e905ec9f02ca7e4305c4ef"
+        }
+      ],
+      "license_status": "explicit_cc_by_nc_4_0",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "662",
+      "title": "Accelerated Testing Methods for Ensuring Secure and Efficient Payment Processing Systems",
+      "doi": "10.18034/ra.v6i3.662",
+      "article_url": "https://abcresearchalert.com/2018/19/",
+      "publication_date": "2018/12/31",
+      "volume": 6,
+      "issue": 3,
+      "authors": [
+        "Kishore Mullangi",
+        "Sunil Kumar Reddy Anumandla",
+        "Sai Sirisha Maddula",
+        "Sai Charan Reddy Vennapusa",
+        "Manzoor Anwar Mohammed"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/662/1188.pdf",
+          "source": "https://abcresearchalert.com/article/download/662/1188",
+          "galley": "1188",
+          "size": 1016878,
+          "sha256": "92666c86760c2727e9ab6c2253dabf911ae5171568b0fc55cc4260d86950c45d"
+        }
+      ],
+      "license_status": "explicit_cc_by_nc_4_0",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "336",
+      "title": "Essays on Pharmaceutical Marketing with A Case Study Company",
+      "doi": "10.18034/ra.v6i3.336",
+      "article_url": "https://abcresearchalert.com/2018/20/",
+      "publication_date": "2018/12/31",
+      "volume": 6,
+      "issue": 3,
+      "authors": [
+        "Kitcha Ing-udomnoogoon"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/336/748.pdf",
+          "source": "https://abcresearchalert.com/article/download/336/748",
+          "galley": "748",
+          "size": 6124903,
+          "sha256": "fc808b16801cf35a83fbdfe7e72bfa064a472d1d0cec939563d3bc6667aab647"
+        }
+      ],
+      "license_status": "journal_policy_review",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "335",
+      "title": "A selective LC-MS/MS method for simultaneous quantification of Artemether, Lumefantrine and their principle metabolites in human plasma",
+      "doi": "10.18034/ra.v6i3.335",
+      "article_url": "https://abcresearchalert.com/2018/18/",
+      "publication_date": "2018/12/31",
+      "volume": 6,
+      "issue": 3,
+      "authors": [
+        "Martin O. Ongas",
+        "Elizabeth Juma",
+        "Caroline G Kirimi",
+        "Florence Oloo",
+        "Gilbert Kokwaro",
+        "Rashid Aman",
+        "Bernhards R. Ogutu"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/335/747.pdf",
+          "source": "https://abcresearchalert.com/article/download/335/747",
+          "galley": "747",
+          "size": 1254079,
+          "sha256": "b560d28742e85674b10cfb320aa6da9d5f1791d1c7bf136fd1245020c7151662"
+        }
+      ],
+      "license_status": "journal_policy_review",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "334",
+      "title": "Assessment of the prevalence of Soil Transmitted Helminthiasis in Bangladesh",
+      "doi": "10.18034/ra.v6i3.334",
+      "article_url": "https://abcresearchalert.com/2018/17/",
+      "publication_date": "2018/12/31",
+      "volume": 6,
+      "issue": 3,
+      "authors": [
+        "Hasina Nasreen",
+        "Jahirul Karim",
+        "Mujibur Rahman",
+        "Anand Joshi"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/334/746.pdf",
+          "source": "https://abcresearchalert.com/article/download/334/746",
+          "galley": "746",
+          "size": 880099,
+          "sha256": "6f9491552ec0232e8dcbfc4ebafa8035a251487558e3dcaab8e32e5bc53d1628"
+        }
+      ],
+      "license_status": "journal_policy_review",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "333",
+      "title": "LC–MS/MS Method for Quantitation of Hydrochlorothia-zide and Nifedipine in Human Plasma",
+      "doi": "10.18034/ra.v6i3.333",
+      "article_url": "https://abcresearchalert.com/2018/16/",
+      "publication_date": "2018/12/31",
+      "volume": 6,
+      "issue": 3,
+      "authors": [
+        "Martin O. Ongas",
+        "Gilbert Kokwaro",
+        "Florence Oloo",
+        "Caroline K. Kirimi",
+        "Amina Mkonje",
+        "Fredrick Otieno",
+        "Christine Muasya",
+        "Raymond Omollo",
+        "Bethseba Siddondo",
+        "Brian Midamba",
+        "Andrew O. Cole",
+        "Elijah S. N. Ogola",
+        "Rashid Aman",
+        "Bernhards Ogutu"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/333/745.pdf",
+          "source": "https://abcresearchalert.com/article/download/333/745",
+          "galley": "745",
+          "size": 1170261,
+          "sha256": "3d81be1d05dc4d6ece5c98c5410d99538636e05a5b79feceef2d3396d6927999"
+        }
+      ],
+      "license_status": "journal_policy_review",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "332",
+      "title": "Risk Factors That Leading to Cost and Time Overrun in Mega Construction Projects in Malaysia",
+      "doi": "10.18034/ra.v6i3.332",
+      "article_url": "https://abcresearchalert.com/2018/15/",
+      "publication_date": "2018/12/31",
+      "volume": 6,
+      "issue": 3,
+      "authors": [
+        "Ammar Ali"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/332/744.pdf",
+          "source": "https://abcresearchalert.com/article/download/332/744",
+          "galley": "744",
+          "size": 354505,
+          "sha256": "7d06ae7711f4fccc6c422bd1db58c4a2da7b68f1838fe7310c111a70bdc621b9"
+        }
+      ],
+      "license_status": "journal_policy_review",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "331",
+      "title": "Generalized Traditional Risk Factors of Being Overweight and Obesity among Ever Married Non-Pregnant Women in Bangladesh: An Application of Decision Tree Analysis",
+      "doi": "10.18034/ra.v6i2.331",
+      "article_url": "https://abcresearchalert.com/2018/14/",
+      "publication_date": "2018/08/31",
+      "volume": 6,
+      "issue": 2,
+      "authors": [
+        "Mohammad Zahidul Islam"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/331/743.pdf",
+          "source": "https://abcresearchalert.com/article/download/331/743",
+          "galley": "743",
+          "size": 427840,
+          "sha256": "b6b80ab87ba6ee8c9ddc54cf0c57992a1f259a969c17cfce1db2337c4ca514b8"
+        }
+      ],
+      "license_status": "journal_policy_review",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "330",
+      "title": "Report on Chromosome Number Along with Chrom So-mal Chimera and Abnormal Shaped Anaphase of Acmella Ciliata",
+      "doi": "10.18034/ra.v6i2.330",
+      "article_url": "https://abcresearchalert.com/2018/13/",
+      "publication_date": "2018/08/31",
+      "volume": 6,
+      "issue": 2,
+      "authors": [
+        "Riyad Hossen",
+        "Md. Uzzal Hossain"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/330/742.pdf",
+          "source": "https://abcresearchalert.com/article/download/330/742",
+          "galley": "742",
+          "size": 558039,
+          "sha256": "ba1294be008ecf4eb501d1fc82cef011301b448c8ef576c58336506b0bc42110"
+        }
+      ],
+      "license_status": "journal_policy_review",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "329",
+      "title": "Phytobeneficial Traits and Ecophysiological Stress Tolerance of Rhizobia",
+      "doi": "10.18034/ra.v6i2.329",
+      "article_url": "https://abcresearchalert.com/2018/12/",
+      "publication_date": "2018/08/31",
+      "volume": 6,
+      "issue": 2,
+      "authors": [
+        "Reshid Abafita Abawari"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/329/741.pdf",
+          "source": "https://abcresearchalert.com/article/download/329/741",
+          "galley": "741",
+          "size": 429644,
+          "sha256": "67b82352badd3002563db8248bdeb37a4b6cecc252ac04b16c123a99c77b973f"
+        }
+      ],
+      "license_status": "journal_policy_review",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "328",
+      "title": "Equality of Opportunities and Quota System in the Government Services of Bangladesh: A Rights-based Analysis",
+      "doi": "10.18034/ra.v6i1.328",
+      "article_url": "https://abcresearchalert.com/2018/11/",
+      "publication_date": "2018/04/30",
+      "volume": 6,
+      "issue": 1,
+      "authors": [
+        "Mridha Mehedi Azam"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/328/740.pdf",
+          "source": "https://abcresearchalert.com/article/download/328/740",
+          "galley": "740",
+          "size": 1402902,
+          "sha256": "6e690e2c8207b8f86b98ab120aecb66646c708cdba4d494d0fe587a47dca3952"
+        }
+      ],
+      "license_status": "journal_policy_review",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "327",
+      "title": "Impact Of Fiscal Policy Shocks On Official Versus Parallel Exchange Rate Of Sudan: Under Long-Term Economic Sanction And South Sudan Reverondum (1997-2017)",
+      "doi": "10.18034/ra.v6i1.327",
+      "article_url": "https://abcresearchalert.com/2018/10/",
+      "publication_date": "2018/04/30",
+      "volume": 6,
+      "issue": 1,
+      "authors": [
+        "Ibrahim A Mohammed Belal",
+        "Sumaya Awad Khader Ahmed"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/327/739.pdf",
+          "source": "https://abcresearchalert.com/article/download/327/739",
+          "galley": "739",
+          "size": 937932,
+          "sha256": "c02cf79e09bfd49a62ce93c5674d1d5f2cd694a33534b923ce6e104a255324a8"
+        }
+      ],
+      "license_status": "journal_policy_review",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "326",
+      "title": "An Overview of Grid Interface and Internal Electrical System of a Nuclear Power Plant in Bangladesh",
+      "doi": "10.18034/ra.v6i1.326",
+      "article_url": "https://abcresearchalert.com/2018/9/",
+      "publication_date": "2018/04/30",
+      "volume": 6,
+      "issue": 1,
+      "authors": [
+        "Md Ghulam Zakir",
+        "A.Z.M. Salahuddin",
+        "M.A. Rashid Sarkar"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/326/738.pdf",
+          "source": "https://abcresearchalert.com/article/download/326/738",
+          "galley": "738",
+          "size": 1038389,
+          "sha256": "af5a80157dc51060d0fe9cf9bb2ee9997c580233fd6babaf01efbf1f715dfb78"
+        }
+      ],
+      "license_status": "journal_policy_review",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "325",
+      "title": "The retailer brands personality: A scale development in a Tunisian context",
+      "doi": "10.18034/ra.v6i1.325",
+      "article_url": "https://abcresearchalert.com/2018/8/",
+      "publication_date": "2018/04/30",
+      "volume": 6,
+      "issue": 1,
+      "authors": [
+        "Maryem Trabelsi",
+        "Hawaa. A.B. Saad Allah",
+        "Balsam.S.A. Hussien"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/325/737.pdf",
+          "source": "https://abcresearchalert.com/article/download/325/737",
+          "galley": "737",
+          "size": 1317065,
+          "sha256": "1f32c07761c4302c4924dff489cbb52c82e1ca9427f5abb973accdb68e8b88cc"
+        }
+      ],
+      "license_status": "journal_policy_review",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "324",
+      "title": "Perception of Employees Regarding Participation in Decision Making and Problem Solving: A study On Different Branches of Banks in Dhaka City",
+      "doi": "10.18034/ra.v6i1.324",
+      "article_url": "https://abcresearchalert.com/2018/7/",
+      "publication_date": "2018/04/30",
+      "volume": 6,
+      "issue": 1,
+      "authors": [
+        "Md. Shariful Alam Khandakar",
+        "Khadija Huq",
+        "Sarmin Sultana"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/324/736.pdf",
+          "source": "https://abcresearchalert.com/article/download/324/736",
+          "galley": "736",
+          "size": 1082238,
+          "sha256": "e96b22a5b5313d5a69da614945b0df156101b5233539e205b5ac2452feb86fdb"
+        }
+      ],
+      "license_status": "journal_policy_review",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "323",
+      "title": "Reasons Makes Muslim Superhero Ms. Marvel Kamala Khan Awesome Just Like Everyone",
+      "doi": "10.18034/ra.v6i1.323",
+      "article_url": "https://abcresearchalert.com/2018/6/",
+      "publication_date": "2018/04/30",
+      "volume": 6,
+      "issue": 1,
+      "authors": [
+        "Ananda Majumdar"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/323/735.pdf",
+          "source": "https://abcresearchalert.com/article/download/323/735",
+          "galley": "735",
+          "size": 973782,
+          "sha256": "52a502f7d7f19b427172f448faecd1cd22f0f32ac91e5eed3a42b7b6b7079fea"
+        }
+      ],
+      "license_status": "journal_policy_review",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "322",
+      "title": "Perceptions of Pupils towards Chinese Literature Texts, Factors Influencing Mastery of Chinese Language and Effective Teaching Methods in Teaching Literature Texts",
+      "doi": "10.18034/ra.v6i1.322",
+      "article_url": "https://abcresearchalert.com/2018/5/",
+      "publication_date": "2018/04/30",
+      "volume": 6,
+      "issue": 1,
+      "authors": [
+        "Liew Chiat Ing",
+        "Chew Fong Peng"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/322/734.pdf",
+          "source": "https://abcresearchalert.com/article/download/322/734",
+          "galley": "734",
+          "size": 1126024,
+          "sha256": "9fd317cf35dae7d4ca3ea13a8bb5567c768f75a5b4d5118488d9e4b34674463c"
+        }
+      ],
+      "license_status": "journal_policy_review",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "321",
+      "title": "Learn, Change or Perish: A Paradigm Shift about Organisational Structure in the Public Sector Organisation of Bangladesh",
+      "doi": "10.18034/ra.v6i1.321",
+      "article_url": "https://abcresearchalert.com/2018/4/",
+      "publication_date": "2018/04/30",
+      "volume": 6,
+      "issue": 1,
+      "authors": [
+        "Md. Ali Ahsan",
+        "Surena Sabil",
+        "Abang Ekhsan Abang Othman"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/321/733.pdf",
+          "source": "https://abcresearchalert.com/article/download/321/733",
+          "galley": "733",
+          "size": 952817,
+          "sha256": "1379105ebad9e39202698e57038fcfec9008a7c41fe40b04321fbb1c548bedb7"
+        }
+      ],
+      "license_status": "journal_policy_review",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "320",
+      "title": "Nigeria cybercrime and ICT development And Internet Service Provider",
+      "doi": "10.18034/ra.v6i1.320",
+      "article_url": "https://abcresearchalert.com/2018/3/",
+      "publication_date": "2018/04/30",
+      "volume": 6,
+      "issue": 1,
+      "authors": [
+        "Yakubu Ajiji Makeri"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/320/732.pdf",
+          "source": "https://abcresearchalert.com/article/download/320/732",
+          "galley": "732",
+          "size": 1178493,
+          "sha256": "fd9b36de141dd7181f58e3a2a55109d9682b1d659ec7e17253fba63f39c2c91f"
+        }
+      ],
+      "license_status": "journal_policy_review",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "319",
+      "title": "China as a future normative power: A Chinese Cultural perspective",
+      "doi": "10.18034/ra.v6i1.319",
+      "article_url": "https://abcresearchalert.com/2018/2/",
+      "publication_date": "2018/04/30",
+      "volume": 6,
+      "issue": 1,
+      "authors": [
+        "Leei Wong"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/319/731.pdf",
+          "source": "https://abcresearchalert.com/article/download/319/731",
+          "galley": "731",
+          "size": 1016926,
+          "sha256": "4818d890fd85db661e43c609acbe7ca3d2ac51e11b2a46fd35f3c3988d569984"
+        }
+      ],
+      "license_status": "journal_policy_review",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "318",
+      "title": "Study Report on Retrospective Clinical Follow-up of Post Exposure Prophylaxis with Inj. Anti Rabies Vaccine (ARV) or Inj. Anti Rabies Vaccine (ARV) + Inj. Rabies Immunoglobulin (RIG) in Animal Bite Patients Attending at BITID",
+      "doi": "10.18034/ra.v6i1.318",
+      "article_url": "https://abcresearchalert.com/2018/1/",
+      "publication_date": "2018/04/30",
+      "volume": 6,
+      "issue": 1,
+      "authors": [
+        "Hasina Nasreen",
+        "Mamunur Rashid",
+        "Enshad Ekramullah",
+        "Rumana Rashid"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/318/730.pdf",
+          "source": "https://abcresearchalert.com/article/download/318/730",
+          "galley": "730",
+          "size": 1004515,
+          "sha256": "b91dcee96ee55cc4be1229bcdf6e441185537d260b068d8d3f53c56d6c5bdbc3"
+        }
+      ],
+      "license_status": "journal_policy_review",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "659",
+      "title": "Managing Digital Transformation: The Role of Artificial Intelligence and Reciprocal Symmetry in Business",
+      "doi": "10.18034/ra.v5i3.659",
+      "article_url": "https://abcresearchalert.com/2017/13/",
+      "publication_date": "2017/12/31",
+      "volume": 5,
+      "issue": 3,
+      "authors": [
+        "Deng Ying",
+        "Bhavik Patel",
+        "Niravkumar Dhameliya"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/659/1185.pdf",
+          "source": "https://abcresearchalert.com/article/download/659/1185",
+          "galley": "1185",
+          "size": 1025180,
+          "sha256": "388100204c7cff958ea2e681389a0ef5823c3ac2e3c4d0b4751680b27b0b21c1"
+        }
+      ],
+      "license_status": "explicit_cc_by_nc_4_0",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "655",
+      "title": "Essential Pillars of Software Engineering: A Comprehensive Exploration of Fundamental Concepts",
+      "doi": "10.18034/ra.v5i3.655",
+      "article_url": "https://abcresearchalert.com/2017/12/",
+      "publication_date": "2017/12/31",
+      "volume": 5,
+      "issue": 3,
+      "authors": [
+        "Vishal Reddy Vadiyala"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/655/1180.pdf",
+          "source": "https://abcresearchalert.com/article/download/655/1180",
+          "galley": "1180",
+          "size": 998435,
+          "sha256": "a3c21cf48650396eb048dbaa74342e50e564d9cf5e9dba195d0b4afd5d47f8b5"
+        }
+      ],
+      "license_status": "explicit_cc_by_nc_4_0",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "650",
+      "title": "Security Risk Analysis of the Internet of Things: An Early Cautionary Scan",
+      "doi": "10.18034/ra.v5i3.650",
+      "article_url": "https://abcresearchalert.com/2017/11/",
+      "publication_date": "2017/12/31",
+      "volume": 5,
+      "issue": 3,
+      "authors": [
+        "Mounika Mandapuram"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/650/1175.pdf",
+          "source": "https://abcresearchalert.com/article/download/650/1175",
+          "galley": "1175",
+          "size": 994694,
+          "sha256": "ecd8fa678822813e21a1b8cf596d7273b111ed3fdd6af8a26e12602601dd16ab"
+        }
+      ],
+      "license_status": "explicit_cc_by_nc_4_0",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "590",
+      "title": "Risks of Multi-Cloud Environment: Micro Services Based Architecture and Potential Challenges",
+      "doi": "10.18034/ra.v5i3.590",
+      "article_url": "https://abcresearchalert.com/2017/10/",
+      "publication_date": "2017/12/31",
+      "volume": 5,
+      "issue": 3,
+      "authors": [
+        "Venkata Naga Satya Surendra Chimakurthi"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/590/1097.pdf",
+          "source": "https://abcresearchalert.com/article/download/590/1097",
+          "galley": "1097",
+          "size": 1746351,
+          "sha256": "2b40d7e2fece653afbf7100ec9f3b53e3ab6abd90b01ce0f041ab9cb95f9d5ec"
+        }
+      ],
+      "license_status": "journal_policy_review",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "317",
+      "title": "Fallen from the Trail – A case study based on Banking Sector in Bangladesh",
+      "doi": "10.18034/ra.v5i3.317",
+      "article_url": "https://abcresearchalert.com/2017/9/",
+      "publication_date": "2017/12/31",
+      "volume": 5,
+      "issue": 3,
+      "authors": [
+        "Md. Mushfiqur Rahman Anas",
+        "Ruhul Amin"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/317/729.pdf",
+          "source": "https://abcresearchalert.com/article/download/317/729",
+          "galley": "729",
+          "size": 981305,
+          "sha256": "3768028382e426edac1e86bef469ba68c0c98875fa5112480d90a0f2f2ceadc6"
+        }
+      ],
+      "license_status": "journal_policy_review",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "316",
+      "title": "The Treaty of Rome EEC and EURATOM 1957",
+      "doi": "10.18034/ra.v5i3.316",
+      "article_url": "https://abcresearchalert.com/2017/8/",
+      "publication_date": "2017/12/31",
+      "volume": 5,
+      "issue": 3,
+      "authors": [
+        "Lucia Vallecillo Graziatti"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/316/728.pdf",
+          "source": "https://abcresearchalert.com/article/download/316/728",
+          "galley": "728",
+          "size": 776005,
+          "sha256": "ef70e7a1e6eb160a98024497204d66ad2e88d6288c204e71951183ea4bfa84ed"
+        }
+      ],
+      "license_status": "journal_policy_review",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "315",
+      "title": "Assessment of Road Side Snacks’ Microbiological Qualities in Ilese-Ijebu Southwestern Nigeria: Implications on Packaging and Bioaerosol Monitoring",
+      "doi": "10.18034/ra.v5i3.315",
+      "article_url": "https://abcresearchalert.com/2017/7/",
+      "publication_date": "2017/12/31",
+      "volume": 5,
+      "issue": 3,
+      "authors": [
+        "Adegbite A. Ayoade",
+        "Salako S. Gbolahan",
+        "Ayodele R Sowole"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/315/727.pdf",
+          "source": "https://abcresearchalert.com/article/download/315/727",
+          "galley": "727",
+          "size": 1128566,
+          "sha256": "64c54401a86918c3279d79bbeff7468f6c244d38748a96783c3a79038c4d508d"
+        }
+      ],
+      "license_status": "journal_policy_review",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "314",
+      "title": "ICTs for improving Iran’s national Competitiveness",
+      "doi": "10.18034/ra.v5i2.314",
+      "article_url": "https://abcresearchalert.com/2017/6/",
+      "publication_date": "2017/08/31",
+      "volume": 5,
+      "issue": 2,
+      "authors": [
+        "Maria Abdollahpouri"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/314/726.pdf",
+          "source": "https://abcresearchalert.com/article/download/314/726",
+          "galley": "726",
+          "size": 1071688,
+          "sha256": "bc8b81c43e49f6ac83a323ef197af6dce08a1ef676a747846290b1d8833bb400"
+        }
+      ],
+      "license_status": "journal_policy_review",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "313",
+      "title": "Comparisons of Financial Performance of Islamic Banks and Conventional Banks in Bangladesh",
+      "doi": "10.18034/ra.v5i2.313",
+      "article_url": "https://abcresearchalert.com/2017/5/",
+      "publication_date": "2017/08/31",
+      "volume": 5,
+      "issue": 2,
+      "authors": [
+        "Mohammad Shamsu Uddin",
+        "Mohammad Kamrul Ahsan",
+        "Md. Alaul Haque"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/313/725.pdf",
+          "source": "https://abcresearchalert.com/article/download/313/725",
+          "galley": "725",
+          "size": 1163707,
+          "sha256": "b446926d4a7db931b345c6697e1ed858db4aabe54582d628d8db05452c479ce8"
+        }
+      ],
+      "license_status": "journal_policy_review",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "312",
+      "title": "Review on Research and Developments of Bicycle Brake Calipers using Natural Fiber",
+      "doi": "10.18034/ra.v5i2.312",
+      "article_url": "https://abcresearchalert.com/2017/4/",
+      "publication_date": "2017/08/31",
+      "volume": 5,
+      "issue": 2,
+      "authors": [
+        "Theebbanraj Asokan",
+        "Umar Nirmal",
+        "Saijod T. W. Lau"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/312/724.pdf",
+          "source": "https://abcresearchalert.com/article/download/312/724",
+          "galley": "724",
+          "size": 1881146,
+          "sha256": "c1a458a7296ff4ab528e711f88a8a487457f7d6fe194a4ce52294fe7c6c9e9f0"
+        }
+      ],
+      "license_status": "journal_policy_review",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "311",
+      "title": "Virtual Music Teacher For Monophonic Music Signals",
+      "doi": "10.18034/ra.v5i1.311",
+      "article_url": "https://abcresearchalert.com/2017/3/",
+      "publication_date": "2017/04/30",
+      "volume": 5,
+      "issue": 1,
+      "authors": [
+        "Aberehe Niguse Gebru"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/311/723.pdf",
+          "source": "https://abcresearchalert.com/article/download/311/723",
+          "galley": "723",
+          "size": 735303,
+          "sha256": "8ea29005e99ee4b8f90380a078dd23adef2da70d3887df5b655025ed40cc54be"
+        }
+      ],
+      "license_status": "journal_policy_review",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "310",
+      "title": "Tax Payer's Tax Compliance Behavior, The Case Of Addis Ababa City Administration",
+      "doi": "10.18034/ra.v5i1.310",
+      "article_url": "https://abcresearchalert.com/2017/2/",
+      "publication_date": "2017/04/30",
+      "volume": 5,
+      "issue": 1,
+      "authors": [
+        "Geletaw Tsegaw"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/310/722.pdf",
+          "source": "https://abcresearchalert.com/article/download/310/722",
+          "galley": "722",
+          "size": 1051190,
+          "sha256": "7f6e241c50483d6fa5dd8da7b2e42a30f1a0d933fcecce0e66f224d2fadcefca"
+        }
+      ],
+      "license_status": "journal_policy_review",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "309",
+      "title": "Weapons of Mass Destruction",
+      "doi": "10.18034/ra.v5i1.309",
+      "article_url": "https://abcresearchalert.com/2017/1/",
+      "publication_date": "2017/04/30",
+      "volume": 5,
+      "issue": 1,
+      "authors": [
+        "Ananda Majumdar"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/309/721.pdf",
+          "source": "https://abcresearchalert.com/article/download/309/721",
+          "galley": "721",
+          "size": 843431,
+          "sha256": "b3378f1ae5ecd08ba5a92d487d1103dbbfc828c77f17330e17551a01ea69c31b"
+        }
+      ],
+      "license_status": "journal_policy_review",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "651",
+      "title": "An Examination of Nanotechnology's Role as an Integral Part of Electronics",
+      "doi": "10.18034/ra.v4i3.651",
+      "article_url": "https://abcresearchalert.com/2016/10/",
+      "publication_date": "2016/12/31",
+      "volume": 4,
+      "issue": 3,
+      "authors": [
+        "Sai Srujan Gutlapalli"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/651/1176.pdf",
+          "source": "https://abcresearchalert.com/article/download/651/1176",
+          "galley": "1176",
+          "size": 993295,
+          "sha256": "1eb1f9193d073b692d52fbe6f421498196583e746052a28273ffec7171e15501"
+        }
+      ],
+      "license_status": "explicit_cc_by_nc_4_0",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "308",
+      "title": "Insurance Penetration and Growth in Zambia: Case of Lusaka Province",
+      "doi": "10.18034/ra.v4i3.308",
+      "article_url": "https://abcresearchalert.com/2016/9/",
+      "publication_date": "2016/12/31",
+      "volume": 4,
+      "issue": 3,
+      "authors": [
+        "Ornam Mulenga"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/308/720.pdf",
+          "source": "https://abcresearchalert.com/article/download/308/720",
+          "galley": "720",
+          "size": 1537262,
+          "sha256": "e0ff3d768eaf3ea880eb58053fd2280ef24907b0458aca20834caaa8a2447739"
+        }
+      ],
+      "license_status": "journal_policy_review",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "307",
+      "title": "Factors Affecting Tourist Satisfaction: A Study in Sylhet Region",
+      "doi": "10.18034/ra.v4i3.307",
+      "article_url": "https://abcresearchalert.com/2016/8/",
+      "publication_date": "2016/12/31",
+      "volume": 4,
+      "issue": 3,
+      "authors": [
+        "Debashish Roy",
+        "Md. Gulam Mokta Dhir",
+        "Mohammad Kamrul Ahsan"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/307/719.pdf",
+          "source": "https://abcresearchalert.com/article/download/307/719",
+          "galley": "719",
+          "size": 1001204,
+          "sha256": "f38f60405c6276cfb6609beeaec13ff1d8f4ea32870d6749e7cc61deb80539d4"
+        }
+      ],
+      "license_status": "journal_policy_review",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "306",
+      "title": "Transaction Verification Model for Peer-to-Peer Service-Oriented Digital Currency Transactions Based on the Foundation of Blockchain Architecture",
+      "doi": "10.18034/ra.v4i3.306",
+      "article_url": "https://abcresearchalert.com/2016/7/",
+      "publication_date": "2016/12/31",
+      "volume": 4,
+      "issue": 3,
+      "authors": [
+        "Iresha Dilhani Rubasinghe"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/306/718.pdf",
+          "source": "https://abcresearchalert.com/article/download/306/718",
+          "galley": "718",
+          "size": 1060186,
+          "sha256": "eea6c61059ac7e87f604b530500f345a21540037bb5a09cd37bef3df14bb330c"
+        }
+      ],
+      "license_status": "journal_policy_review",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "305",
+      "title": "Evaluation of Madrasah Education in Elementary Schools of Digos City",
+      "doi": "10.18034/ra.v4i2.305",
+      "article_url": "https://abcresearchalert.com/2016/6/",
+      "publication_date": "2016/08/31",
+      "volume": 4,
+      "issue": 2,
+      "authors": [
+        "Mabele D. Alag"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/305/717.pdf",
+          "source": "https://abcresearchalert.com/article/download/305/717",
+          "galley": "717",
+          "size": 1529963,
+          "sha256": "432632fd5f46faed6546781a441cf67316216defab4f6a282146327e122fb09a"
+        }
+      ],
+      "license_status": "journal_policy_review",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "304",
+      "title": "The Impact of the Wage Freeze on Business/Civil Service in Zambia",
+      "doi": "10.18034/ra.v4i2.304",
+      "article_url": "https://abcresearchalert.com/2016/5/",
+      "publication_date": "2016/08/31",
+      "volume": 4,
+      "issue": 2,
+      "authors": [
+        "Ornam O Mulenga"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/304/716.pdf",
+          "source": "https://abcresearchalert.com/article/download/304/716",
+          "galley": "716",
+          "size": 1314633,
+          "sha256": "aae7a70319a9409797a9c46ba4f21f921dde1c45b9ba36d30318a518ee63844b"
+        }
+      ],
+      "license_status": "journal_policy_review",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "303",
+      "title": "Factors Affecting the Performance of Construction Project under Oromia Industry and Urban Development Bureau, Ethiopia",
+      "doi": "10.18034/ra.v4i2.303",
+      "article_url": "https://abcresearchalert.com/2016/4/",
+      "publication_date": "2016/08/31",
+      "volume": 4,
+      "issue": 2,
+      "authors": [
+        "Abera Legesse Yada",
+        "Fekadu Takele Yadeta"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/303/715.pdf",
+          "source": "https://abcresearchalert.com/article/download/303/715",
+          "galley": "715",
+          "size": 724165,
+          "sha256": "5071c9678cce3b270d0c9d05adb2c5269ba16dec3cc993457a08ca858f6a29ce"
+        }
+      ],
+      "license_status": "journal_policy_review",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "302",
+      "title": "Credit Risk Management of Jamuna Bank Limited",
+      "doi": "10.18034/ra.v4i1.302",
+      "article_url": "https://abcresearchalert.com/2016/3/",
+      "publication_date": "2016/04/30",
+      "volume": 4,
+      "issue": 1,
+      "authors": [
+        "Ruhul Amin"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/302/714.pdf",
+          "source": "https://abcresearchalert.com/article/download/302/714",
+          "galley": "714",
+          "size": 2550305,
+          "sha256": "e252ab9a12c2309bfa6c512159ca639b60fb0994d135d43feda7c6e9676a7823"
+        }
+      ],
+      "license_status": "journal_policy_review",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "301",
+      "title": "ICTs for Improving National Competitiveness, Case Study of Iranian SMEs",
+      "doi": "10.18034/ra.v4i1.301",
+      "article_url": "https://abcresearchalert.com/2016/2/",
+      "publication_date": "2016/04/30",
+      "volume": 4,
+      "issue": 1,
+      "authors": [
+        "Maria Abdollahpouri"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/301/713.pdf",
+          "source": "https://abcresearchalert.com/article/download/301/713",
+          "galley": "713",
+          "size": 1907076,
+          "sha256": "8a4691521b900fc07f112e386f937831544b8af23b3ba24c9ab24da7463a1c31"
+        }
+      ],
+      "license_status": "journal_policy_review",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "300",
+      "title": "Quality of Raw Milk Supplied to Organized Milk Collection Centers of Western Chitwan",
+      "doi": "10.18034/ra.v4i1.300",
+      "article_url": "https://abcresearchalert.com/2016/1/",
+      "publication_date": "2016/04/30",
+      "volume": 4,
+      "issue": 1,
+      "authors": [
+        "Krishna Prasad Bastola"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/300/712.pdf",
+          "source": "https://abcresearchalert.com/article/download/300/712",
+          "galley": "712",
+          "size": 912568,
+          "sha256": "b56d846b3d1822bbe72ed2a71b6bbadf37c5612fe07305f9d813ffeead942f24"
+        }
+      ],
+      "license_status": "journal_policy_review",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "299",
+      "title": "Mimo Channel and Performance Analysis using OFDM System for Reduced Bit Error Rate",
+      "doi": "10.18034/ra.v3i3.299",
+      "article_url": "https://abcresearchalert.com/2015/9/",
+      "publication_date": "2015/12/31",
+      "volume": 3,
+      "issue": 3,
+      "authors": [
+        "Saddam Hossain",
+        "Md. Izaz Arefin Mrida",
+        "Pradip Chandra Das",
+        "Abu Sayed",
+        "Nahid Rahman",
+        "Md Mamunur Rashid"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/299/711.pdf",
+          "source": "https://abcresearchalert.com/article/download/299/711",
+          "galley": "711",
+          "size": 2044381,
+          "sha256": "4a4cb872c2a9d616bc01df9f4f96853794838a94e389922669eae1486683bd92"
+        }
+      ],
+      "license_status": "journal_policy_review",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "298",
+      "title": "The Role of Host Country Factors and Institutional Framework for FDI Spillovers in Ethiopia: The Case of Manufacturing Sector",
+      "doi": "10.18034/ra.v3i3.298",
+      "article_url": "https://abcresearchalert.com/2015/8/",
+      "publication_date": "2015/12/31",
+      "volume": 3,
+      "issue": 3,
+      "authors": [
+        "Eyayu Tesfaye"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/298/709.pdf",
+          "source": "https://abcresearchalert.com/article/download/298/709",
+          "galley": "709",
+          "size": 2031146,
+          "sha256": "b018f1ddf95d460d7e6809a42f2ac42b851750bf55d1e4478a427dd2a6cd06a2"
+        }
+      ],
+      "license_status": "journal_policy_review",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "297",
+      "title": "Patient Waiting Time and its Determinants in the General Outpatient of Debre Markos and Felege Hiwot Referral Hospitals Amhara Regional State, Ethiopia",
+      "doi": "10.18034/ra.v3i3.297",
+      "article_url": "https://abcresearchalert.com/2015/7/",
+      "publication_date": "2015/12/31",
+      "volume": 3,
+      "issue": 3,
+      "authors": [
+        "Melesse Belayneh"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/297/708.pdf",
+          "source": "https://abcresearchalert.com/article/download/297/708",
+          "galley": "708",
+          "size": 1480824,
+          "sha256": "512df3f00ffea87fb593f612c81516fe0703ef6b504724c960b4cd7b45654c5b"
+        }
+      ],
+      "license_status": "journal_policy_review",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "296",
+      "title": "Effects of Rice Importation on the Pricing of Domestic Rice in Northern Region of Ghana",
+      "doi": "10.18034/ra.v3i2.296",
+      "article_url": "https://abcresearchalert.com/2015/6/",
+      "publication_date": "2015/08/31",
+      "volume": 3,
+      "issue": 2,
+      "authors": [
+        "Mohammed Tanko",
+        "Joseph Amikuzuno"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/296/707.pdf",
+          "source": "https://abcresearchalert.com/article/download/296/707",
+          "galley": "707",
+          "size": 1353681,
+          "sha256": "9498440c058846a40dd5a234a16def56b9b35834886b2df0445359cbb538cbb9"
+        }
+      ],
+      "license_status": "journal_policy_review",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "295",
+      "title": "The Prevalence of Diarrheal Disease in under Five Children and associated Risk Factors in Wolitta Soddo Town, Southern, Ethiopia",
+      "doi": "10.18034/ra.v3i2.295",
+      "article_url": "https://abcresearchalert.com/2015/5/",
+      "publication_date": "2015/08/31",
+      "volume": 3,
+      "issue": 2,
+      "authors": [
+        "Kedir Addisu Alambo"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/295/706.pdf",
+          "source": "https://abcresearchalert.com/article/download/295/706",
+          "galley": "706",
+          "size": 875620,
+          "sha256": "ca73ee0c30f8e450283bf3554782c032ffcc5fa0fbebd2c88f32dd3f834d4482"
+        }
+      ],
+      "license_status": "journal_policy_review",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "294",
+      "title": "Computational Approach to Investigation of Crack Behaviour under Vehicular Loading of A Typical Concrete Pavement (A Case Study of Mbagathi Road in Nairobi)",
+      "doi": "10.18034/ra.v3i2.294",
+      "article_url": "https://abcresearchalert.com/2015/4/",
+      "publication_date": "2015/08/31",
+      "volume": 3,
+      "issue": 2,
+      "authors": [
+        "Njiru Joseph Mwaura",
+        "Siphila Wanjiku Mumenya"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/294/705.pdf",
+          "source": "https://abcresearchalert.com/article/download/294/705",
+          "galley": "705",
+          "size": 1332867,
+          "sha256": "ee2ea1692af79be8d89ddf7b07318bd66b380bb5b1cda6f943a223bb93b23056"
+        }
+      ],
+      "license_status": "journal_policy_review",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "293",
+      "title": "Anima Est",
+      "doi": "10.18034/ra.v3i1.293",
+      "article_url": "https://abcresearchalert.com/2015/3/",
+      "publication_date": "2015/04/30",
+      "volume": 3,
+      "issue": 1,
+      "authors": [
+        "Marcia R. Pinheiro"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/293/704.pdf",
+          "source": "https://abcresearchalert.com/article/download/293/704",
+          "galley": "704",
+          "size": 1001944,
+          "sha256": "bcea28274beb9c130f2754f69e7fcbb2e46225007c19904979ed974d5d906850"
+        }
+      ],
+      "license_status": "journal_policy_review",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "292",
+      "title": "Evidence of Contraception use among the Madrasha Teachers in a Selected Area of Dhaka City",
+      "doi": "10.18034/ra.v3i1.292",
+      "article_url": "https://abcresearchalert.com/2015/2/",
+      "publication_date": "2015/04/30",
+      "volume": 3,
+      "issue": 1,
+      "authors": [
+        "Fatema Tania",
+        "Nasrin Sultana"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/292/703.pdf",
+          "source": "https://abcresearchalert.com/article/download/292/703",
+          "galley": "703",
+          "size": 1108796,
+          "sha256": "4e3fc0354ed3a22f727a2fa427c6a6f88303f247fdfddc4ad35a5c5e54f37e96"
+        }
+      ],
+      "license_status": "journal_policy_review",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "291",
+      "title": "Student choices of choosing colleges and course of study in Penang",
+      "doi": "10.18034/ra.v3i1.291",
+      "article_url": "https://abcresearchalert.com/2015/1/",
+      "publication_date": "2015/04/30",
+      "volume": 3,
+      "issue": 1,
+      "authors": [
+        "Kristina Khoo",
+        "Teoh Kok Ban",
+        "Chow Yong Neng",
+        "Beh Kok Hooi",
+        "Chong Yee Joan"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/291/702.pdf",
+          "source": "https://abcresearchalert.com/article/download/291/702",
+          "galley": "702",
+          "size": 906561,
+          "sha256": "6a7df7edad7a70b600bb21b99558a7f00ca34b12e2510354ad3b5f543e870135"
+        }
+      ],
+      "license_status": "journal_policy_review",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "290",
+      "title": "Examen De Conocimiento Del Área De Relaciones Internacionales, Enero – Marzo 2012",
+      "doi": "10.18034/ra.v2i3.290",
+      "article_url": "https://abcresearchalert.com/2014/9/",
+      "publication_date": "2014/12/31",
+      "volume": 2,
+      "issue": 3,
+      "authors": [
+        "Carlos Martínez Ceruzzi"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/290/701.pdf",
+          "source": "https://abcresearchalert.com/article/download/290/701",
+          "galley": "701",
+          "size": 418025,
+          "sha256": "62139bfcb6b897a4af7971dfa9c3d04628795b73d4dde2adf656dc5b55bc9d6f"
+        }
+      ],
+      "license_status": "journal_policy_review",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "289",
+      "title": "Animal Health Governance And Services: A Case Of Pastoralists In Ngorongoro District, Tanzania",
+      "doi": "10.18034/ra.v2i3.289",
+      "article_url": "https://abcresearchalert.com/2014/8/",
+      "publication_date": "2014/12/31",
+      "volume": 2,
+      "issue": 3,
+      "authors": [
+        "Luther Zablon Kitandu"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/289/700.pdf",
+          "source": "https://abcresearchalert.com/article/download/289/700",
+          "galley": "700",
+          "size": 1144328,
+          "sha256": "d7d6879549ad706726a990dfcdff8acbc8a607027ab5bcd07ddfbea23c64a512"
+        }
+      ],
+      "license_status": "journal_policy_review",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "288",
+      "title": "The United Nation’s Responsibility to Protect Civilians from Massive Human Rights Violations in Light of the Intervention in the Libyan Crisis in 2011",
+      "doi": "10.18034/ra.v2i3.288",
+      "article_url": "https://abcresearchalert.com/2014/7/",
+      "publication_date": "2014/12/31",
+      "volume": 2,
+      "issue": 3,
+      "authors": [
+        "Nuruye Beyan Feleke"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/288/699.pdf",
+          "source": "https://abcresearchalert.com/article/download/288/699",
+          "galley": "699",
+          "size": 1233277,
+          "sha256": "d7411736f0fc41cb75d5412ef837cfeca05b4e4a78b8245fd74faf52d9b82dd3"
+        }
+      ],
+      "license_status": "journal_policy_review",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "287",
+      "title": "White Mango Scale Insect’s Infestations and Its Implications in Guto Gida and Diga Distrcts of East Wellega Zone",
+      "doi": "10.18034/ra.v2i2.287",
+      "article_url": "https://abcresearchalert.com/2014/6/",
+      "publication_date": "2014/08/31",
+      "volume": 2,
+      "issue": 2,
+      "authors": [
+        "Tesfaye Hailu Terefe",
+        "Solomon Tsegaye",
+        "Tadele Wakuma"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/287/698.pdf",
+          "source": "https://abcresearchalert.com/article/download/287/698",
+          "galley": "698",
+          "size": 755008,
+          "sha256": "df22079bc10b0494d9a6d080ff091677b3bd688161ef449fa32fadd51cabcf4e"
+        }
+      ],
+      "license_status": "journal_policy_review",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "286",
+      "title": "Assessment of Household Food Insecurity and Associated Factors in Rural Communities of Gondar City Administration",
+      "doi": "10.18034/ra.v2i2.286",
+      "article_url": "https://abcresearchalert.com/2014/5/",
+      "publication_date": "2014/08/31",
+      "volume": 2,
+      "issue": 2,
+      "authors": [
+        "Yirdaw Melese"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/286/697.pdf",
+          "source": "https://abcresearchalert.com/article/download/286/697",
+          "galley": "697",
+          "size": 1313548,
+          "sha256": "2aae6d5b97923230abc2e7829dec12f2400227086427bf3b173d5a618c4e50d2"
+        }
+      ],
+      "license_status": "journal_policy_review",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "285",
+      "title": "Assessing the Impact of Core Banking and Service Quality on Customer Satisfaction in Commercial Bank of Ethiopia (A case of Bishofftu Branch)",
+      "doi": "10.18034/ra.v2i2.285",
+      "article_url": "https://abcresearchalert.com/2014/4/",
+      "publication_date": "2014/08/31",
+      "volume": 2,
+      "issue": 2,
+      "authors": [
+        "Endalkachew Abebe"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/285/696.pdf",
+          "source": "https://abcresearchalert.com/article/download/285/696",
+          "galley": "696",
+          "size": 1219861,
+          "sha256": "631e67e1afbbf26a4faead1180cbbcb333c792c48cad86dcba911b44500fc993"
+        }
+      ],
+      "license_status": "journal_policy_review",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "284",
+      "title": "Feed utilization, digestibility and carcass parameters of Tigray highland sheep fed wheat straw supplemented with mixtures of wheat bran and cotton seed cake, in Tigray, Ethiopia",
+      "doi": "10.18034/ra.v2i1.284",
+      "article_url": "https://abcresearchalert.com/2014/1/",
+      "publication_date": "2014/04/30",
+      "volume": 2,
+      "issue": 1,
+      "authors": [
+        "Michael Yirdaw",
+        "Yaynishet Tesfay"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/284/695.pdf",
+          "source": "https://abcresearchalert.com/article/download/284/695",
+          "galley": "695",
+          "size": 271417,
+          "sha256": "73e26f17247be601c5ec79c3aa85b67416f9b5087eb4c5cb6f3f888ede501eb5"
+        }
+      ],
+      "license_status": "journal_policy_review",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "283",
+      "title": "Comparison of nomenclature and classification systems of sport injuries in elected countries with Iran",
+      "doi": "10.18034/ra.v2i1.283",
+      "article_url": "https://abcresearchalert.com/2014/3/",
+      "publication_date": "2014/04/30",
+      "volume": 2,
+      "issue": 1,
+      "authors": [
+        "R Safdari",
+        "A Reisalsadat",
+        "R Kordi",
+        "B Majidi"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/283/694.pdf",
+          "source": "https://abcresearchalert.com/article/download/283/694",
+          "galley": "694",
+          "size": 97349,
+          "sha256": "f35e56eb19efff18ddf50db0767fcc0d5cf729592ebafa051642e55da34c0914"
+        }
+      ],
+      "license_status": "journal_policy_review",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "282",
+      "title": "Beyond the Cedis: Migration and Reproductive health among female potters in Accra",
+      "doi": "10.18034/ra.v2i1.282",
+      "article_url": "https://abcresearchalert.com/2014/2/",
+      "publication_date": "2014/04/30",
+      "volume": 2,
+      "issue": 1,
+      "authors": [
+        "Ziblim Shamsu-Deen",
+        "Musah Al hassan"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/282/693.pdf",
+          "source": "https://abcresearchalert.com/article/download/282/693",
+          "galley": "693",
+          "size": 402549,
+          "sha256": "41c38394a9a870385cbb2eded482924e311164b8d65bb66ffa67bc703b318588"
+        }
+      ],
+      "license_status": "journal_policy_review",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "281",
+      "title": "Reimaging Educational Management and Leadership: Trajectories From The Prison Environment",
+      "doi": "10.18034/ra.v1i3.281",
+      "article_url": "https://abcresearchalert.com/2013/9/",
+      "publication_date": "2013/12/31",
+      "volume": 1,
+      "issue": 3,
+      "authors": [
+        "Zoliswa Twani"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/281/692.pdf",
+          "source": "https://abcresearchalert.com/article/download/281/692",
+          "galley": "692",
+          "size": 467093,
+          "sha256": "fd9e71d1bc0c1482bfda7b8b03d9bf9885723d8785fd052ab6b01b7d556152e8"
+        }
+      ],
+      "license_status": "explicit_cc_by_nc_4_0",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "280",
+      "title": "Seed system of tef [Eragrostis tef (Zucc.) Trotter] In East Gojjam Zone, Ethiopia",
+      "doi": "10.18034/ra.v1i3.280",
+      "article_url": "https://abcresearchalert.com/2013/7/",
+      "publication_date": "2013/12/31",
+      "volume": 1,
+      "issue": 3,
+      "authors": [
+        "Melkam Anteneh",
+        "Firew Mekbib"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/280/691.pdf",
+          "source": "https://abcresearchalert.com/article/download/280/691",
+          "galley": "691",
+          "size": 346247,
+          "sha256": "963093a22e2694c2fb3020b49a2bda59c0a09ee0470b6d87f12f046b93e186f8"
+        }
+      ],
+      "license_status": "explicit_cc_by_nc_4_0",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "279",
+      "title": "Status of Lake Tana Commercial Fishery, Ethiopia",
+      "doi": "10.18034/ra.v1i3.279",
+      "article_url": "https://abcresearchalert.com/2013/8/",
+      "publication_date": "2013/12/31",
+      "volume": 1,
+      "issue": 3,
+      "authors": [
+        "Dereje Tewabe"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/279/690.pdf",
+          "source": "https://abcresearchalert.com/article/download/279/690",
+          "galley": "690",
+          "size": 1055546,
+          "sha256": "b3ca6c597cc866ed2add564ef43685314f5004c9ffb89bad19b113cf20d627d6"
+        }
+      ],
+      "license_status": "explicit_cc_by_nc_4_0",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "278",
+      "title": "Agua si, agua tampoco",
+      "doi": "10.18034/ra.v1i2.278",
+      "article_url": "https://abcresearchalert.com/2013/5/",
+      "publication_date": "2013/08/30",
+      "volume": 1,
+      "issue": 2,
+      "authors": [
+        "Oscar Pastor"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/278/689.pdf",
+          "source": "https://abcresearchalert.com/article/download/278/689",
+          "galley": "689",
+          "size": 388504,
+          "sha256": "e1558ac33a92f2e84847595fcd1f22cc8accbe570b520efc109b41fdc571ad69"
+        }
+      ],
+      "license_status": "explicit_cc_by_nc_4_0",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "277",
+      "title": "Lo Que Debemos Tener En Cuenta Antes De Diseñar Procesos De Aprendizaje",
+      "doi": "10.18034/ra.v1i2.277",
+      "article_url": "https://abcresearchalert.com/2013/4/",
+      "publication_date": "2013/08/30",
+      "volume": 1,
+      "issue": 2,
+      "authors": [
+        "Bretel B Luis"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/277/688.pdf",
+          "source": "https://abcresearchalert.com/article/download/277/688",
+          "galley": "688",
+          "size": 168661,
+          "sha256": "272e51775c691348bf449c962142ca0ce2b1ace795e4cd00dd918fe63f1b068e"
+        }
+      ],
+      "license_status": "explicit_cc_by_nc_4_0",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "276",
+      "title": "Una Propuesta Metodológica Para Una Aproximación A Las Historias De Vida De Los Artistas: Herramientas para una crítica de arte",
+      "doi": "10.18034/ra.v1i2.276",
+      "article_url": "https://abcresearchalert.com/2013/6/",
+      "publication_date": "2013/08/13",
+      "volume": 1,
+      "issue": 2,
+      "authors": [
+        "Ilvar Josué Carantón Sánchez"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/276/684.pdf",
+          "source": "https://abcresearchalert.com/article/download/276/684",
+          "galley": "684",
+          "size": 229048,
+          "sha256": "fbafd13451b8edbce9447c88a10a2a9fe0e7ffbf9c6af1bb7e00377a43f4f019"
+        }
+      ],
+      "license_status": "explicit_cc_by_nc_4_0",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "245",
+      "title": "The Fruitfulness of Article 34(6) of the Protocol to the African Charter on Human and Peoples` Rights on the Establishment of an ACHPR and its Bitter Pill to State Parties",
+      "doi": "10.18034/ra.v1i1.245",
+      "article_url": "https://abcresearchalert.com/2013/3/",
+      "publication_date": "2013/04/15",
+      "volume": 1,
+      "issue": 1,
+      "authors": [
+        "Melkisedeck Lyamuya Boka"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/245/603.pdf",
+          "source": "https://abcresearchalert.com/article/download/245/603",
+          "galley": "603",
+          "size": 329699,
+          "sha256": "2d5d0356742e57384c23da1e3f5fa0e3607aaf552c179841f2de7e47c23f639f"
+        }
+      ],
+      "license_status": "explicit_cc_by_nc_4_0",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "244",
+      "title": "Buddhism and Law",
+      "doi": "10.18034/ra.v1i1.244",
+      "article_url": "https://abcresearchalert.com/2013/2/",
+      "publication_date": "2013/04/15",
+      "volume": 1,
+      "issue": 1,
+      "authors": [
+        "Sandip K. Singh"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/244/602.pdf",
+          "source": "https://abcresearchalert.com/article/download/244/602",
+          "galley": "602",
+          "size": 164990,
+          "sha256": "e6ed345e880588f04d78a39f6bb2028faa30832e2cfb563f991a441a26f94f39"
+        }
+      ],
+      "license_status": "explicit_cc_by_nc_4_0",
+      "deposit_status": "not_deposited",
+      "reason": null
+    },
+    {
+      "article_id": "243",
+      "title": "Corporate Restructuring",
+      "doi": "10.18034/ra.v1i1.243",
+      "article_url": "https://abcresearchalert.com/2013/1/",
+      "publication_date": "2013/04/15",
+      "volume": 1,
+      "issue": 1,
+      "authors": [
+        "Anil Ojha",
+        "Sumit Bairagi"
+      ],
+      "pdfs": [
+        {
+          "path": "article/view/243/601.pdf",
+          "source": "https://abcresearchalert.com/article/download/243/601",
+          "galley": "601",
+          "size": 219352,
+          "sha256": "2a6279a5a97210e0839ee3f1640c5978978689616e5d60fd72b3736b5b28420b"
+        }
+      ],
+      "license_status": "explicit_cc_by_nc_4_0",
+      "deposit_status": "not_deposited",
+      "reason": null
+    }
+  ]
+}
