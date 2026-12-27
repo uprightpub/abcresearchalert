@@ -1,4 +1,4 @@
-name: Publish search ownership verification
+name: Publish search ownership verification and analytics
 on:
   workflow_dispatch:
   push:
@@ -6,8 +6,13 @@ on:
     paths:
       - 'site/BingSiteAuth.xml'
       - '.github/workflows/site-verification.yml'
+      - 'tools/analytics/**'
+  workflow_run:
+    workflows: ["Redesign and deploy ABC Research Alert", "Import and publish open access archive"]
+    types: [completed]
+    branches: [main]
 permissions:
-  contents: read
+  contents: write
   pages: write
   id-token: write
 concurrency:
@@ -15,11 +20,27 @@ concurrency:
   cancel-in-progress: false
 jobs:
   prepare:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
         with:
           ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install lxml
+      - name: Install privacy-aware Analytics
+        run: |
+          cp tools/analytics/analytics.js site/assets/analytics.js
+          python tools/analytics/setup.py
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site
+          if ! git diff --cached --quiet; then
+            git commit -m "Publish journal GA4 opt-in tracking and privacy notice"
+            git push origin HEAD:main
+          fi
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site
@@ -30,3 +51,19 @@ jobs:
       name: github-pages
     steps:
       - uses: actions/deploy-pages@v4
+  pdf-rights-audit:
+    needs: deploy
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: pip install lxml
+      - run: sudo apt-get update && sudo apt-get install -y poppler-utils qpdf
+      - run: python tools/analytics/pdf-rights-audit.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: scholar-pdf-rights-audit
+          path: scholar-pdf-rights-audit.json
