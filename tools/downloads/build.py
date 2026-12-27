@@ -52,7 +52,7 @@ def patch(p,aid):
     cursor=h[0]
     while cursor.getnext() is not None and cursor.getnext().tag not in ("div","section","h2","h3"):
         cursor=cursor.getnext()
-    box=etree.Element("section",attrib={"class":"panel download-statistics","data-download-statistics":"panel","data-article-id":aid,"data-source":rel(p,"data/download-statistics.json")})
+    box=etree.Element("section",attrib={"class":"panel download-statistics","data-download-statistics":"panel","data-article-id":aid,"data-source":rel(p,"data/download-statistics.json")+("?v=20261227-live1" if endpoint else "")})
     etree.SubElement(box,"h2").text="Article Downloads"
     total=stats[aid]["historical_total"]
     etree.SubElement(box,"p",attrib={"class":"stats-total"}).text=(f"{total:,} historical downloads" if total is not None else "Historical download total unavailable")
@@ -60,7 +60,7 @@ def patch(p,aid):
     etree.SubElement(box,"div",attrib={"class":"stats-chart","aria-live":"polite"}).text=("Monthly download data will appear when the verified OJS report is imported." if not stats[aid]["months"] else "Loading verified monthly statistics…")
     cursor.addnext(box)
     etree.SubElement(head,"link",rel="stylesheet",href=rel(p,"assets/download-statistics.css"),attrib={"data-download-statistics":"css"})
-    script=etree.SubElement(head,"script",src=rel(p,"assets/download-statistics.js"),defer="defer",attrib={"data-download-statistics":"js"});script.text=" "
+    script=etree.SubElement(head,"script",src=rel(p,"assets/download-statistics.js")+("?v=20261227-live1" if endpoint else ""),defer="defer",attrib={"data-download-statistics":"js"});script.text=" "
     result='<!doctype html>\n'+html.tostring(doc,encoding="unicode",method="html")
     if p.read_text(encoding="utf-8")!=result:p.write_text(result,encoding="utf-8")
     assert len(doc.xpath('//*[@data-download-statistics="panel"]'))==1
@@ -76,7 +76,7 @@ for p in root.rglob("*.html"):
     if not links and not existing:continue
     for old in existing:old.drop_tree()
     if links:
-        s=etree.SubElement(doc.find("head"),"script",src=rel(p,"assets/download-tracking.js"),defer="defer",attrib={"data-pdf-tracker":"true","data-source":rel(p,"data/download-statistics.json")});s.text=" "
+        s=etree.SubElement(doc.find("head"),"script",src=rel(p,"assets/download-tracking.js")+("?v=20261227-live1" if endpoint else ""),defer="defer",attrib={"data-pdf-tracker":"true","data-source":rel(p,"data/download-statistics.json")+("?v=20261227-live1" if endpoint else "")});s.text=" "
     result='<!doctype html>\n'+html.tostring(doc,encoding="unicode",method="html")
     if raw!=result:p.write_text(result,encoding="utf-8")
 # Publish the notice before enabling client tracking.
