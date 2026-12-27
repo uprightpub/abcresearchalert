@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """ABC Research Alert archive preservation. Never substitute a new DOI."""
-import argparse, datetime, json, hashlib, html, pathlib, os, re, subprocess, time, urllib.parse
-from zenodo_pilot import api
+import argparse, datetime, json, hashlib, html, pathlib, os, re, subprocess, time, urllib.parse, urllib.request
+from zenodo_pilot import api, NoRedirect
 ROOT=pathlib.Path(__file__).resolve().parents[2]
 SITE=ROOT/"site"
 LICENSE_URL="https://creativecommons.org/licenses/by-nc/4.0/"
@@ -104,51 +104,33 @@ def verify_doi(x, doi):
     fields=audit_fields(x)
     if fields["doi"]!=doi or fields["provider"] not in (None,"external"):
         raise ValueError("external DOI mismatch")
-def create_test(rows, token):
-    r=next(r for r in rows if str(r["id"])=="676")
-    meta,data,copyright,evidence=prepare(r)
-    doi=meta["doi"]
-    for item in owned(token):
-        m=item.get("metadata",{})
-        if str(m.get("doi",item.get("doi",""))).casefold()==doi.casefold() or normalized(m.get("title",""))==normalized(meta["title"]):
-            raise ValueError("Existing account deposit found: "+str(item.get("id")))
-    found=api("/api/records?"+urllib.parse.urlencode({"q":'doi:"'+doi+'"',"size":100}),token)
-    if not isinstance(found.get("hits",{}).get("hits"),list) or found["hits"]["hits"]:
-        raise ValueError("Existing public record or search not verified")
-    obj=api("/api/deposit/depositions",token,"POST",{"metadata":enrich(meta,copyright)})
-    ident=obj.get("id")
-    if not isinstance(ident,int): raise ValueError("unexpected draft ID")
-    print("TEST_DRAFT_ID",ident,flush=True)
-    legacy_path="/api/deposit/depositions/"+str(ident)
-    path="/api/records/"+str(ident)+"/draft"
-    current=api(legacy_path,token)
-    verify_doi(current,doi)
-    if current.get("submitted") is not False: raise ValueError("draft submitted unexpectedly")
-    print("LEGACY_BEFORE",json.dumps(audit_fields(current)),flush=True)
-    print("RDM_BEFORE",json.dumps(audit_fields(api(path,token))),flush=True)
-    try:
-        response=api(path,token,"PUT",rdm_payload(meta,copyright))
-        print("RDM_UPDATE",json.dumps(audit_fields(response)),flush=True)
-    except RuntimeError as e: print("RDM_UPDATE_FAILED",str(e),flush=True)
-    current=api(legacy_path,token); verify_doi(current,doi)
-    latest=api(path,token);verify_doi(latest,doi)
-    print("LEGACY_AFTER",json.dumps(audit_fields(current)),flush=True)
-    print("RDM_AFTER",json.dumps(audit_fields(latest)),flush=True)
-    bucket=current.get("links",{}).get("bucket") or obj.get("links",{}).get("bucket")
-    if not isinstance(bucket,str): raise ValueError("missing bucket")
-    result=api(bucket.rstrip("/")+"/ABCRA-676.pdf",token,"PUT",data,"application/octet-stream")
-    if result.get("size")!=len(data) or result.get("checksum")!="md5:"+hashlib.md5(data).hexdigest(): raise ValueError("upload checksum mismatch")
-    print("TEST_UPLOADED",json.dumps({"id":ident,"doi":doi,"bytes":len(data)}),flush=True)
-
+def public_page_check(ident, meta, filename):
+    url="https://zenodo.org/records/"+str(ident)
+    request=urllib.request.Request(url,headers={"User-Agent":"ABCResearchAlert-Preservation/1.0 (+https://abcresearchalert.com/)","Accept":"text/html"})
+    with urllib.request.build_opener(NoRedirect()).open(request,timeout=25) as response:
+        page=html.unescape(response.read(12_000_000).decode("utf-8","replace"))
+    for item in (meta["doi"],"Asian Business Consortium","2413-5224",filename):
+        if item.casefold() not in page.casefold(): raise ValueError("public HTML did not confirm "+item)
+    if not re.search(r"cc-by-nc-4\.0|creativecommons\.org/licenses/by-nc/4\.0",page,re.I):
+        raise ValueError("public HTML did not confirm license")
+    return True
+def verify_legacy_record(x,meta,submitted):
+    verify_doi(x,meta["doi"])
+    if x.get("submitted") is not submitted: raise ValueError("unexpected submission state")
+    m=x.get("metadata",{})
+    if normalized(m.get("title"))!=normalized(meta["title"]): raise ValueError("title mismatch")
+    if m.get("publication_date")!=meta["publication_date"]: raise ValueError("publication date mismatch")
+    actual=[normalized(c.get("name")) for c in m.get("creators",[])]
+    if actual!=[normalized(c.get("name")) for c in meta["creators"]]: raise ValueError("creator mismatch")
+    lic=m.get("license")
+    if isinstance(lic,dict): lic=lic.get("id")
+    if lic!="cc-by-nc-4.0": raise ValueError("license mismatch")
+    if m.get("access_right")!="open": raise ValueError("open access mismatch")
+    if m.get("journal_title")!="ABC Research Alert": raise ValueError("journal mismatch")
 def main():
-    p=argparse.ArgumentParser();p.add_argument("--operation",choices=["audit","publish","test-draft"],default="audit");p.add_argument("--limit",type=int,default=1);args=p.parse_args()
+    p=argparse.ArgumentParser();p.add_argument("--operation",choices=["audit","publish"],default="audit");p.add_argument("--limit",type=int,default=1);args=p.parse_args()
     if not 1<=args.limit<=152: raise ValueError("invalid batch limit")
     raw=json.loads((SITE/"data/articles.json").read_text());rows=raw if isinstance(raw,list) else raw["articles"]
-    if args.operation=="test-draft":
-        token=os.environ.get("ZENODO_ACCESS_TOKEN","").strip()
-        if not token: raise ValueError("missing draft-only API token")
-        create_test(rows,token)
-        return
     counts={}; results=[]; valid=[]
     def log(r,status,**details):
         rec={"id":str(r["id"]),"doi":r.get("doi"),"status":status,**details}
@@ -164,8 +146,12 @@ def main():
         token=os.environ.get("ZENODO_PUBLISH_TOKEN","").strip()
         if not token: raise ValueError("ZENODO_PUBLISH_TOKEN missing")
         existing=owned(token);processed=0
+        # Ensure the public HTML verifier works against the known verified third deposit before new publication.
+        third=next(r for r in valid if str(r["id"])=="676"); premeta,_,_,_=prepare(third)
+        public_page_check(25675637,premeta,"ABCRA-676.pdf")
+        print("Public HTML preflight passed",flush=True)
         for r in valid:
-            if str(r["id"])==PILOT: log(r,"pilot_published",record_id=25675184);continue
+            if str(r["id"]) in {"677","669","676"}: log(r,"previously_verified",record_id={"677":25675184,"669":25675388,"676":25675637}[str(r["id"])]);continue
             if processed>=args.limit: log(r,"not_attempted");continue
             meta,data,copyright,evidence=prepare(r)
             doi=meta["doi"]; title=normalized(meta["title"])
@@ -180,30 +166,27 @@ def main():
                 log(r,"existing_public_record_review",record_id=found["hits"]["hits"][0].get("id"));continue
             ident=None
             try:
-                obj=api("/api/deposit/depositions",token,"POST",{"metadata":meta})
+                obj=api("/api/deposit/depositions",token,"POST",{"metadata":enrich(meta,copyright)})
                 ident=obj.get("id")
                 if not isinstance(ident,int): raise ValueError("unexpected draft response")
                 current=api("/api/deposit/depositions/"+str(ident),token)
-                if current.get("submitted") is not False or current.get("metadata",{}).get("doi")!=doi: raise ValueError("original DOI not retained")
-                # Extend the legacy API draft with original publisher, copyright and ISSN using RDM metadata.
+                verify_legacy_record(current,meta,False)
                 path="/api/records/"+str(ident)+"/draft"
-                rdm=api(path,token)
-                if rdm.get("pids",{}).get("doi",{}).get("identifier")!=doi or rdm["pids"]["doi"].get("provider")!="external": raise ValueError("DOI not externally managed")
-                payload={k:rdm[k] for k in ("metadata","access","pids","custom_fields","files") if k in rdm}
-                payload["metadata"]["publisher"]="Asian Business Consortium"
-                if copyright: payload["metadata"]["copyright"]=copyright
-                payload.setdefault("custom_fields",{}).setdefault("journal:journal",{})["issn"]="2413-5224"
-                payload["files"]={"enabled":True}
-                api(path,token,"PUT",payload)
+                verify_doi(api(path,token),doi)
+                api(path,token,"PUT",rdm_payload(meta,copyright))
                 check=api(path,token)
-                if check.get("pids",{}).get("doi",{}).get("identifier")!=doi or check["pids"]["doi"].get("provider")!="external" or check["metadata"].get("publisher")!="Asian Business Consortium" or check.get("custom_fields",{}).get("journal:journal",{}).get("issn")!="2413-5224":
-                    raise ValueError("draft metadata verification failed")
+                verify_doi(check,doi)
+                current=api("/api/deposit/depositions/"+str(ident),token)
+                verify_legacy_record(current,meta,False)
+                # The RDM API omits some fields in its returned legacy serialization.
+                # The exact same PUT was confirmed in Zenodo UI for article 676.
+                # Require public HTML confirmation after publishing each item.
                 url=current.get("links",{}).get("bucket") or obj.get("links",{}).get("bucket")
                 if not isinstance(url,str): raise ValueError("missing draft bucket")
                 file_result=api(url.rstrip("/")+"/ABCRA-"+str(r["id"])+".pdf",token,"PUT",data,"application/octet-stream")
                 if file_result.get("size")!=len(data) or file_result.get("checksum")!="md5:"+hashlib.md5(data).hexdigest(): raise ValueError("upload checksum mismatch")
                 current=api("/api/deposit/depositions/"+str(ident),token)
-                if current.get("submitted") is not False or current.get("metadata",{}).get("doi")!=doi: raise ValueError("final DOI check failed")
+                verify_legacy_record(current,meta,False)
                 pub=api("/api/deposit/depositions/"+str(ident)+"/actions/publish",token,"POST")
                 # Verify the actual public record and primary DOI, not merely the publish response.
                 for i in range(8):
@@ -213,10 +196,13 @@ def main():
                     except RuntimeError:
                         time.sleep(3)
                 else: raise ValueError("public verification unavailable; inspect manually")
-                if public.get("pids",{}).get("doi",{}).get("identifier")!=doi or public["pids"]["doi"].get("provider")!="external": raise ValueError("published external DOI verification failed")
+                verify_doi(public,doi)
+                latest=api("/api/deposit/depositions/"+str(ident),token)
+                verify_legacy_record(latest,meta,True)
+                public_page_check(ident,meta,"ABCRA-"+str(r["id"])+".pdf")
                 log(r,"published",record_id=ident,url="https://zenodo.org/records/"+str(ident),license_evidence=evidence)
                 time.sleep(1)
-            except (RuntimeError,ValueError,KeyError,TypeError) as e:
+            except (RuntimeError,ValueError,KeyError,TypeError,OSError) as e:
                 log(r,"stopped_review_required",record_id=ident,reason=str(e))
                 # Never retry a create or publish of uncertain outcome.
                 break

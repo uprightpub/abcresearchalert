@@ -10,7 +10,6 @@ on:
         options:
           - audit
           - publish
-          - test-draft
       limit:
         description: "Maximum new records to attempt (1-152)"
         required: true
@@ -40,8 +39,7 @@ jobs:
         env:
           OPERATION: ${{ inputs.operation }}
           MAX_RECORDS: ${{ inputs.limit }}
-          ZENODO_ACCESS_TOKEN: ${{ secrets.ZENODO_ACCESS_TOKEN }}
-          ZENODO_PUBLISH_TOKEN: ${{ secrets.ZENODO_PUBLISH_TOKEN }}
+          ZENODO_PUBLISH_TOKEN: ${{ secrets.ZENODO_PUBLISH_TOKEN_V2 }}
         run: python3 tools/preservation/zenodo_batch.py --operation "$OPERATION" --limit "$MAX_RECORDS"
       - name: Save report
         if: always()
