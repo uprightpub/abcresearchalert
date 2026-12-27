@@ -1,0 +1,30 @@
+{
+  "status": "pass",
+  "counts": {
+    "canonical_articles": 154,
+    "scholarly_article_jsonld": 153,
+    "citation_metadata_complete": 154,
+    "pdf_url": 152
+  },
+  "warnings": [
+    {
+      "article": "630",
+      "reason": "No source PDF; no PDF URL fabricated"
+    },
+    {
+      "article": "663",
+      "reason": "No source PDF; no PDF URL fabricated"
+    },
+    {
+      "article": "250",
+      "pdf_bytes": 5799975,
+      "reason": "PDF exceeds Scholar recommended 5 MB"
+    },
+    {
+      "article": "336",
+      "pdf_bytes": 6124903,
+      "reason": "PDF exceeds Scholar recommended 5 MB"
+    }
+  ],
+  "note": "Technical metadata readiness only; actual Google Scholar inclusion is independent."
+}
