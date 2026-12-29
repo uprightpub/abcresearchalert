@@ -15,7 +15,7 @@ jobs:
         with:
           python-version: '3.12'
       - run: sudo apt-get update && sudo apt-get install -y poppler-utils
-      - run: pip install pymupdf numpy scikit-image lxml
+      - run: pip install pymupdf numpy scikit-image lxml pikepdf
       - run: python tools/scholar/optimize-336-high-fidelity.py
       - uses: actions/upload-artifact@v4
         with:
