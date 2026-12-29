@@ -49,12 +49,13 @@ for a in articles:
     p=a['pdfs'][0]; src=root/p['path']
     assert sha(src)==p['sha256']
     dst=candidate_dir/f'{aid}.pdf'; attempts=[]
-    for dpi,quality in [(200,95),(180,90),(150,85),(120,80)]:
-        cmd=['gs','-q','-dSAFER','-dBATCH','-dNOPAUSE','-sDEVICE=pdfwrite','-dCompatibilityLevel=1.7','-dDetectDuplicateImages=true','-dCompressFonts=true','-dSubsetFonts=true','-dEmbedAllFonts=true','-dDownsampleColorImages=true','-dColorImageDownsampleType=/Bicubic',f'-dColorImageResolution={dpi}','-dDownsampleGrayImages=true','-dGrayImageDownsampleType=/Bicubic',f'-dGrayImageResolution={dpi}','-dAutoFilterColorImages=false','-dColorImageFilter=/DCTEncode','-dAutoFilterGrayImages=false','-dGrayImageFilter=/DCTEncode',f'-dJPEGQ={quality}',f'-sOutputFile={dst}',str(src)]
+    for target,quality in [(0,95),(0,90),(0,85),(144,90),(120,88),(96,85)]:
         try:
-            rc,txt,err=run(*cmd)
-            if rc or not dst.exists(): raise RuntimeError(err[-300:])
-            rec={'dpi':dpi,'quality':quality,'bytes':dst.stat().st_size}
+            with fitz.open(src) as d:
+                if d.is_encrypted or d.get_sigflags()>0: raise ValueError('signed or encrypted')
+                d.rewrite_images(dpi_threshold=None if not target else target+5,dpi_target=target,quality=quality,lossy=True,lossless=True,bitonal=False)
+                d.save(dst,garbage=4,deflate=True,deflate_images=True,deflate_fonts=True,use_objstms=1)
+            rec={'dpi':target,'quality':quality,'bytes':dst.stat().st_size}
             if dst.stat().st_size<=5_000_000:
                 rec.update(compare(src,dst))
                 if rec.get('pass'):
@@ -65,7 +66,7 @@ for a in articles:
                     opt[aid]={'status':'candidate_verified','source_sha256':sha(src),'candidate_sha256':sha(dst),'attempts':attempts+[rec]}
                     break
             attempts.append(rec)
-        except Exception as e: attempts.append({'dpi':dpi,'quality':quality,'error':str(e)})
+        except Exception as e: attempts.append({'dpi':target,'quality':quality,'error':str(e)})
         dst.unlink(missing_ok=True)
     if aid not in opt: opt[aid]={'status':'held','attempts':attempts}
 (out/'optimization.json').write_text(json.dumps(opt,indent=2))
