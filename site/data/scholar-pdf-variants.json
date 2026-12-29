@@ -1,0 +1,23 @@
+{
+  "250": {
+    "source": "article/view/250/627.pdf",
+    "source_sha256": "1c1f30dd5430a67067af2fa032c86ec8286b11b51c1d9ef556068fe54408bcb0",
+    "path": "article/view/250/627-optimized.pdf",
+    "sha256": "a7c810f50acfc252e12b419de626ec592ffe3d19fff87de5e6e1679255a16648",
+    "bytes": 3518268,
+    "verification": {
+      "dpi": 144,
+      "quality": 90,
+      "bytes": 3518268,
+      "pass": true,
+      "page_text_exact": true,
+      "poppler_text_exact": true,
+      "geometry_equal": true,
+      "links_equal": true,
+      "min_page_ssim": 0.999008,
+      "mean_page_ssim": 0.999807,
+      "pages_rendered": 84
+    },
+    "audit_run": 52434653979
+  }
+}

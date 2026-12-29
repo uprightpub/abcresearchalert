@@ -59,7 +59,15 @@ for a in articles:
    check(b.startswith(b'%PDF-') and b'%%EOF' in b[-2048:],p['path']+' invalid PDF signature')
    check(len(b)==p['size'] and sha256(b).hexdigest()==p['sha256'],p['path']+' checksum mismatch')
    count('pdf_checksums')
-  check(base+p['path'] in meta(d,'citation_pdf_url'),f'{i} citation PDF mismatch')
+  variants_path=root/'data/scholar-pdf-variants.json'
+  variant=(json.loads(variants_path.read_text()).get(str(i),{}) if variants_path.is_file() else {})
+  preferred=p['path']
+  if variant.get('source')==p['path']:
+   candidate=root/variant['path']
+   valid=(candidate.is_file() and candidate.stat().st_size<=5_000_000 and sha256(candidate.read_bytes()).hexdigest()==variant['sha256'] and variant['source_sha256']==p['sha256'])
+   check(valid,f'{i} optimized PDF validation failed')
+   if valid:preferred=variant['path']
+  check(base+preferred in meta(d,'citation_pdf_url'),f'{i} citation PDF mismatch')
   for legacy in [p['source'],base+f'article/view/{i}/{p["galley"]}']:
    fp=file_for_url(legacy);check(fp.exists(),legacy+' legacy route absent')
    if fp.exists():

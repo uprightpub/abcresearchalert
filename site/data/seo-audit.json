@@ -16,11 +16,6 @@
       "reason": "No source PDF; no PDF URL fabricated"
     },
     {
-      "article": "250",
-      "pdf_bytes": 5799975,
-      "reason": "PDF exceeds Scholar recommended 5 MB"
-    },
-    {
       "article": "336",
       "pdf_bytes": 6124903,
       "reason": "PDF exceeds Scholar recommended 5 MB"

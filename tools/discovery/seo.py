@@ -42,11 +42,27 @@ for a in articles:
         s=etree.SubElement(head,"script",type="application/ld+json",attrib={"data-abcra-seo":"scholarly-article"})
         s.text=json.dumps(obj,ensure_ascii=False).replace("<","\\u003c")
         counts["scholarly_article_jsonld"]+=1
+    variants_path=root/"data/scholar-pdf-variants.json"
+    variant=json.loads(variants_path.read_text()).get(str(a["id"]),{}) if variants_path.is_file() else {}
     for p in a["pdfs"]:
-        assert base+p["path"] in values("citation_pdf_url")
+        preferred=p["path"]
+        if variant.get("source")==p["path"]:
+            from hashlib import sha256
+            cf=root/variant["path"]
+            assert cf.is_file() and cf.stat().st_size<=5_000_000 and sha256(cf.read_bytes()).hexdigest()==variant["sha256"] and variant["source_sha256"]==p["sha256"]
+            preferred=variant["path"]
+            meta(head,"citation_pdf_url",base+preferred)
+            if not d.xpath('//a[contains(@href,$p)]',p=preferred):
+                import os
+                original=d.xpath('//a[contains(@href,$p)]',p=p["path"])
+                assert original
+                q=etree.Element("p",attrib={"class":"scholar-pdf-variant"})
+                link=etree.SubElement(q,"a",href=os.path.relpath(cf,f.parent));link.text="Optimized PDF"
+                original[0].addnext(q)
+        assert base+preferred in values("citation_pdf_url")
         assert (root/p["path"]).is_file()
         counts["pdf_url"]+=1
-        if p["size"]>5*1024*1024:warnings.append({"article":a["id"],"pdf_bytes":p["size"],"reason":"PDF exceeds Scholar recommended 5 MB"})
+        if (root/preferred).stat().st_size>5_000_000:warnings.append({"article":a["id"],"pdf_bytes":(root/preferred).stat().st_size,"reason":"PDF exceeds Scholar recommended 5 MB"})
     if not a["pdfs"]:warnings.append({"article":a["id"],"reason":"No source PDF; no PDF URL fabricated"})
     changed='<!doctype html>\n'+html.tostring(d,encoding="unicode",method="html")
     if changed!=raw:f.write_text(changed,encoding="utf-8")
