@@ -3,6 +3,7 @@ from hashlib import sha256
 from lxml import html
 import csv, json, re, unicodedata, subprocess, math
 import pymupdf as fitz
+import pikepdf
 import numpy as np
 from skimage.metrics import structural_similarity
 
@@ -44,7 +45,7 @@ def compare(src,dst):
             bc=pb.get_pixmap(matrix=fitz.Matrix(1.25,1.25),colorspace=fitz.csRGB,alpha=False)
             color_scores.append(float(structural_similarity(np.frombuffer(ac.samples,dtype=np.uint8).reshape(ac.height,ac.width,3),np.frombuffer(bc.samples,dtype=np.uint8).reshape(bc.height,bc.width,3),channel_axis=2,data_range=255)))
         rc,ta,_=run('pdftotext',str(src),'-'); rd,tb,_=run('pdftotext',str(dst),'-')
-        return {'pass':bool(match and geometry and links and rc==rd==0 and ta==tb and min(scores)>=0.985 and min(color_scores)>=0.985),'page_text_exact':bool(match),'poppler_text_exact':bool(rc==rd==0 and ta==tb),'geometry_equal':bool(geometry),'links_equal':bool(links),'min_page_ssim':round(min(scores),6),'mean_page_ssim':round(sum(scores)/len(scores),6),'pages_rendered':len(scores),'min_color_ssim':round(min(color_scores),6)}
+        return {'pass':bool(match and geometry and links and rc==rd==0 and ta==tb and min(scores)>=0.985 and min(color_scores)>=0.985),'page_text_exact':bool(match),'poppler_text_exact':bool(rc==rd==0 and ta==tb),'geometry_equal':bool(geometry),'links_equal':bool(links),'min_page_ssim':round(min(scores),6),'mean_page_ssim':round(sum(scores)/len(scores),6),'pages_rendered':len(scores),'min_color_ssim':round(min(color_scores),6),'bad_pages':[i for i,(g,c) in enumerate(zip(scores,color_scores)) if min(g,c)<0.985]}
 opt={}
 for a in articles:
     aid=str(a['id'])
@@ -52,7 +53,7 @@ for a in articles:
     p=a['pdfs'][0]; src=root/p['path']
     assert sha(src)==p['sha256']
     dst=candidate_dir/f'{aid}.pdf'; attempts=[]
-    for target,quality in [(0,100),(240,98),(220,97),(200,97),(180,97),(200,94),(180,94),(160,95),(160,90),(144,98)]:
+    for target,quality in [(144,90),(144,92),(144,94),(136,92)]:
         try:
             with fitz.open(src) as d:
                 if d.is_encrypted or d.get_sigflags()>0: raise ValueError('signed or encrypted')
@@ -61,9 +62,21 @@ for a in articles:
             rec={'dpi':target,'quality':quality,'bytes':dst.stat().st_size}
             if dst.stat().st_size<=5_000_000:
                 rec.update(compare(src,dst))
+                if not rec.get('pass') and rec.get('bad_pages'):
+                    bad=rec['bad_pages']; attempts.append(dict(rec))
+                    repaired=candidate_dir/'repaired.pdf'
+                    with pikepdf.open(src) as original, pikepdf.open(dst) as candidate:
+                        original.remove_unreferenced_resources()
+                        candidate.remove_unreferenced_resources()
+                        for i in bad:
+                            candidate.pages[i]=original.pages[i]
+                        candidate.save(repaired,compress_streams=True,recompress_flate=True,object_stream_mode=pikepdf.ObjectStreamMode.generate)
+                    repaired.replace(dst)
+                    rec={'dpi':target,'quality':quality,'bytes':dst.stat().st_size,'original_pages_restored':[i+1 for i in bad]}
+                    if dst.stat().st_size<=5_000_000:rec.update(compare(src,dst))
                 if rec.get('pass'):
                     with fitz.open(src) as aa,fitz.open(dst) as bb:
-                        for i in sorted({0,len(aa)//2,len(aa)-1}):
+                        for i in sorted({0,len(aa)//2,len(aa)-1,*[i-1 for i in rec.get('original_pages_restored',[])]}):
                             for tag,doc in [('original',aa),('candidate',bb)]:
                                 doc[i].get_pixmap(matrix=fitz.Matrix(1.3,1.3),alpha=False).save(out/f'{aid}-{tag}-page-{i+1}.png')
                     opt[aid]={'status':'candidate_verified','source_sha256':sha(src),'candidate_sha256':sha(dst),'attempts':attempts+[rec]}
