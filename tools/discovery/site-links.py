@@ -50,7 +50,7 @@ def main():
             box=etree.SubElement(aside[0],"div",attrib={"class":"panel","data-research-discovery":"true"})
             etree.SubElement(box,"h3").text="Research Discovery"
             label="View on Google Scholar" if verified else "Search on Google Scholar"
-            etree.SubElement(box,"a",href=verified[0] if verified else scholar,target="_blank",rel="noopener noreferrer",attrib={"class":"button","aria-label":label+" (opens in a new tab)"}).text=label
+            etree.SubElement(box,"a",href=verified[0] if verified else scholar,target="_blank",rel="noopener noreferrer",attrib={"class":"button","aria-label":("View this article on Google Scholar" if verified else "Search for this article on Google Scholar")+" (opens in a new tab)"}).text=label
             etree.SubElement(box,"p",attrib={"class":"meta"}).text=("Article record verified on "+verified[1]+".") if verified else "Article-specific search; indexing is not implied."
             row=status.get(aid,{})
             if row.get("doi")==a.get("doi") and row.get("title")==a["title"]:
