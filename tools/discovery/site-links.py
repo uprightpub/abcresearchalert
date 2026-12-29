@@ -49,8 +49,8 @@ def main():
             assert len(aside)==1,str(p)
             box=etree.SubElement(aside[0],"div",attrib={"class":"panel","data-research-discovery":"true"})
             etree.SubElement(box,"h3").text="Research Discovery"
-            label="View on Google Scholar" if verified else "Search on Google Scholar"
-            etree.SubElement(box,"a",href=verified[0] if verified else scholar,target="_blank",rel="noopener noreferrer",attrib={"class":"button","aria-label":("View this article on Google Scholar" if verified else "Search for this article on Google Scholar")+" (opens in a new tab)"}).text=label
+            scholar_label="View on Google Scholar" if verified else "Search on Google Scholar"
+            etree.SubElement(box,"a",href=verified[0] if verified else scholar,target="_blank",rel="noopener noreferrer",attrib={"class":"button","aria-label":("View this article on Google Scholar" if verified else "Search for this article on Google Scholar")+" (opens in a new tab)"}).text=scholar_label
             etree.SubElement(box,"p",attrib={"class":"meta"}).text=("Article record verified on "+verified[1]+".") if verified else "Article-specific search; indexing is not implied."
             row=status.get(aid,{})
             if row.get("doi")==a.get("doi") and row.get("title")==a["title"]:
@@ -61,7 +61,7 @@ def main():
                         para=etree.SubElement(box,"p")
                         etree.SubElement(para,"a",href=url,target="_blank",rel="noopener noreferrer").text="View on "+label
                         if kind=="canonical":counts["confirmed_external_links"]+=1
-            assert len(box.xpath('./a[normalize-space(.)=$label]',label=label))==1
+            assert len(box.xpath('./a[normalize-space(.)=$label]',label=scholar_label))==1
             counts[kind+"_scholar_links"]+=1
             updated='<!doctype html>\n'+html.tostring(d,encoding="unicode",method="html")
             if raw!=updated:p.write_text(updated)
