@@ -1,0 +1,29 @@
+name: Large scholarly PDF compression trial
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/scholar-pdf-optimize.yml'
+      - 'tools/scholar/optimize-large-pdfs.py'
+permissions:
+  contents: read
+jobs:
+  compress:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          sudo apt-get update && sudo apt-get install -y poppler-utils ghostscript
+          pip install 'pymupdf==1.26.6' lxml numpy scikit-image
+      - run: python tools/scholar/optimize-large-pdfs.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: abcra-large-pdf-compression
+          path: scholar-audit-output/
+          if-no-files-found: error
