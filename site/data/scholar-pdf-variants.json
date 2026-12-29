@@ -19,5 +19,28 @@
       "pages_rendered": 84
     },
     "audit_run": 52434653979
+  },
+  "336": {
+    "source": "article/view/336/748.pdf",
+    "source_sha256": "fc808b16801cf35a83fbdfe7e72bfa064a472d1d0cec939563d3bc6667aab647",
+    "path": "article/view/336/748-optimized.pdf",
+    "sha256": "4d40838f8689081bc2fd7f45bac2d0ee7fd7a2c2caaa267f3a309247cc22714c",
+    "bytes": 3908621,
+    "verification": {
+      "dpi": 144,
+      "quality": 90,
+      "bytes": 3908621,
+      "pass": true,
+      "page_text_exact": true,
+      "poppler_text_exact": true,
+      "geometry_equal": true,
+      "links_equal": true,
+      "min_page_ssim": 0.991862,
+      "mean_page_ssim": 0.999234,
+      "pages_rendered": 111,
+      "min_color_ssim": 0.991836,
+      "bad_pages": []
+    },
+    "audit_run": 52437462902
   }
 }
