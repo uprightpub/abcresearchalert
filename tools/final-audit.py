@@ -19,7 +19,8 @@ def file_for_url(u):
  p=root/unquote(urlparse(u).path).lstrip('/')
  return p/'index.html' if p.is_dir() else p
 def local(f,u):
- p=(f.parent/unquote(urlparse(u).path)).resolve()
+ path=unquote(urlparse(u).path)
+ p=((root/path.lstrip('/')) if path.startswith('/') else (f.parent/path)).resolve()
  return p/'index.html' if p.is_dir() else p
 check(len(articles)==154,'Article count')
 check(len(issues)==37,'Issue count')
