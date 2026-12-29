@@ -1,4 +1,5 @@
 name: Publish verified scholarly PDF variant
+# Retry after root-relative URL audit correction.
 on:
   push:
     branches: [main]
