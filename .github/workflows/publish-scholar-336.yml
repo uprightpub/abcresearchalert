@@ -1,0 +1,52 @@
+name: Publish verified article 336 PDF variant
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/publish-scholar-336.yml']
+permissions:
+  contents: write
+  actions: read
+  pages: write
+  id-token: write
+concurrency:
+  group: abc-archive
+  cancel-in-progress: false
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: abcra-336-high-fidelity
+          run-id: 52437462902
+          github-token: ${{ github.token }}
+          path: verified-candidate
+      - run: pip install lxml
+      - name: Publish validated variant and verify original checksums
+        run: |
+          python tools/scholar/publish-336-verified.py
+          python tools/discovery/seo.py
+          python tools/final-audit.py
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site
+          if ! git diff --cached --quiet; then
+            git commit -m "Publish verified 3.91 MB PDF for article 336 alongside original"
+            git push origin HEAD:main
+          fi
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+  deploy:
+    needs: prepare
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+    steps:
+      - uses: actions/deploy-pages@v4
