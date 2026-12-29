@@ -1,0 +1,35 @@
+name: Scholarly PDF compatibility audit
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/scholar-pdf-audit.yml'
+      - 'tools/scholar/deep-pdf-audit.py'
+permissions:
+  contents: read
+concurrency:
+  group: scholar-pdf-audit
+  cancel-in-progress: false
+jobs:
+  inspect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install PDF inspection dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y poppler-utils
+          pip install 'pymupdf==1.26.6' lxml numpy scikit-image
+      - name: Inspect source PDFs and generate guarded candidates
+        run: python tools/scholar/deep-pdf-audit.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: abcra-scholar-audit
+          path: scholar-audit-output/
+          if-no-files-found: error
