@@ -431,10 +431,10 @@
           "checked": "2026-12-27T06:11:59.910578+00:00"
         },
         "Semantic Scholar": {
-          "status": "not_found",
+          "status": "unavailable",
           "url": "",
-          "reason": "No exact DOI in API response",
-          "checked": "2026-12-27T06:11:59.910578+00:00"
+          "reason": "HTTP 400",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         },
         "OpenAIRE": {
           "status": "verified",
@@ -470,13 +470,13 @@
           "status": "not_found",
           "url": "",
           "reason": "No exact DOI in API response",
-          "checked": "2026-12-27T06:11:59.910578+00:00"
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         },
         "Semantic Scholar": {
-          "status": "not_found",
+          "status": "unavailable",
           "url": "",
-          "reason": "No exact DOI in API response",
-          "checked": "2026-12-27T06:11:59.910578+00:00"
+          "reason": "HTTP 400",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         },
         "OpenAIRE": {
           "status": "verified",
@@ -512,13 +512,13 @@
           "status": "not_found",
           "url": "",
           "reason": "No exact DOI in API response",
-          "checked": "2026-12-27T06:11:59.910578+00:00"
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         },
         "Semantic Scholar": {
-          "status": "not_found",
+          "status": "unavailable",
           "url": "",
-          "reason": "No exact DOI in API response",
-          "checked": "2026-12-27T06:11:59.910578+00:00"
+          "reason": "HTTP 400",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         },
         "OpenAIRE": {
           "status": "verified",
@@ -596,13 +596,13 @@
           "status": "not_found",
           "url": "",
           "reason": "No exact DOI in API response",
-          "checked": "2026-12-27T06:11:59.910578+00:00"
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         },
         "Semantic Scholar": {
-          "status": "not_found",
+          "status": "unavailable",
           "url": "",
-          "reason": "No exact DOI in API response",
-          "checked": "2026-12-27T06:11:59.910578+00:00"
+          "reason": "HTTP 400",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         },
         "OpenAIRE": {
           "status": "verified",
@@ -641,10 +641,10 @@
           "checked": "2026-12-27T06:11:59.910578+00:00"
         },
         "Semantic Scholar": {
-          "status": "not_found",
+          "status": "unavailable",
           "url": "",
-          "reason": "No exact DOI in API response",
-          "checked": "2026-12-27T06:11:59.910578+00:00"
+          "reason": "HTTP 400",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         },
         "OpenAIRE": {
           "status": "verified",
@@ -683,10 +683,10 @@
           "checked": "2026-12-27T06:11:59.910578+00:00"
         },
         "Semantic Scholar": {
-          "status": "not_found",
+          "status": "unavailable",
           "url": "",
-          "reason": "No exact DOI in API response",
-          "checked": "2026-12-27T06:11:59.910578+00:00"
+          "reason": "HTTP 400",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         },
         "OpenAIRE": {
           "status": "verified",
@@ -725,10 +725,10 @@
           "checked": "2026-12-27T06:11:59.910578+00:00"
         },
         "Semantic Scholar": {
-          "status": "not_found",
+          "status": "unavailable",
           "url": "",
-          "reason": "No exact DOI in API response",
-          "checked": "2026-12-27T06:11:59.910578+00:00"
+          "reason": "HTTP 400",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         },
         "OpenAIRE": {
           "status": "verified",
@@ -767,10 +767,10 @@
           "checked": "2026-12-27T06:11:59.910578+00:00"
         },
         "Semantic Scholar": {
-          "status": "not_found",
+          "status": "unavailable",
           "url": "",
-          "reason": "No exact DOI in API response",
-          "checked": "2026-12-27T06:11:59.910578+00:00"
+          "reason": "HTTP 400",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         },
         "OpenAIRE": {
           "status": "verified",
@@ -809,10 +809,10 @@
           "checked": "2026-12-27T06:11:59.910578+00:00"
         },
         "Semantic Scholar": {
-          "status": "not_found",
+          "status": "unavailable",
           "url": "",
-          "reason": "No exact DOI in API response",
-          "checked": "2026-12-27T06:11:59.910578+00:00"
+          "reason": "HTTP 400",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         },
         "OpenAIRE": {
           "status": "verified",
@@ -851,10 +851,10 @@
           "checked": "2026-12-27T06:11:59.910578+00:00"
         },
         "Semantic Scholar": {
-          "status": "not_found",
+          "status": "unavailable",
           "url": "",
-          "reason": "No exact DOI in API response",
-          "checked": "2026-12-27T06:11:59.910578+00:00"
+          "reason": "HTTP 400",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         },
         "OpenAIRE": {
           "status": "verified",
@@ -893,10 +893,10 @@
           "checked": "2026-12-27T06:11:59.910578+00:00"
         },
         "Semantic Scholar": {
-          "status": "not_found",
+          "status": "unavailable",
           "url": "",
-          "reason": "No exact DOI in API response",
-          "checked": "2026-12-27T06:11:59.910578+00:00"
+          "reason": "HTTP 400",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         },
         "OpenAIRE": {
           "status": "verified",
@@ -935,10 +935,10 @@
           "checked": "2026-12-27T06:11:59.910578+00:00"
         },
         "Semantic Scholar": {
-          "status": "not_found",
+          "status": "unavailable",
           "url": "",
-          "reason": "No exact DOI in API response",
-          "checked": "2026-12-27T06:11:59.910578+00:00"
+          "reason": "HTTP 400",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         },
         "OpenAIRE": {
           "status": "verified",
@@ -977,10 +977,10 @@
           "checked": "2026-12-27T06:11:59.910578+00:00"
         },
         "Semantic Scholar": {
-          "status": "not_found",
+          "status": "unavailable",
           "url": "",
-          "reason": "No exact DOI in API response",
-          "checked": "2026-12-27T06:11:59.910578+00:00"
+          "reason": "HTTP 400",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         },
         "OpenAIRE": {
           "status": "verified",
@@ -1019,10 +1019,10 @@
           "checked": "2026-12-27T06:11:59.910578+00:00"
         },
         "Semantic Scholar": {
-          "status": "not_found",
+          "status": "unavailable",
           "url": "",
-          "reason": "No exact DOI in API response",
-          "checked": "2026-12-27T06:11:59.910578+00:00"
+          "reason": "HTTP 400",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         },
         "OpenAIRE": {
           "status": "verified",
@@ -1061,10 +1061,10 @@
           "checked": "2026-12-27T06:11:59.910578+00:00"
         },
         "Semantic Scholar": {
-          "status": "not_found",
+          "status": "unavailable",
           "url": "",
-          "reason": "No exact DOI in API response",
-          "checked": "2026-12-27T06:11:59.910578+00:00"
+          "reason": "HTTP 400",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         },
         "OpenAIRE": {
           "status": "verified",
@@ -1103,10 +1103,10 @@
           "checked": "2026-12-27T06:11:59.910578+00:00"
         },
         "Semantic Scholar": {
-          "status": "not_found",
+          "status": "unavailable",
           "url": "",
-          "reason": "No exact DOI in API response",
-          "checked": "2026-12-27T06:11:59.910578+00:00"
+          "reason": "HTTP 400",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         },
         "OpenAIRE": {
           "status": "verified",
@@ -1145,10 +1145,10 @@
           "checked": "2026-12-27T06:11:59.910578+00:00"
         },
         "Semantic Scholar": {
-          "status": "not_found",
+          "status": "unavailable",
           "url": "",
-          "reason": "No exact DOI in API response",
-          "checked": "2026-12-27T06:11:59.910578+00:00"
+          "reason": "HTTP 400",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         },
         "OpenAIRE": {
           "status": "verified",
@@ -1187,10 +1187,10 @@
           "checked": "2026-12-27T06:11:59.910578+00:00"
         },
         "Semantic Scholar": {
-          "status": "not_found",
+          "status": "unavailable",
           "url": "",
-          "reason": "No exact DOI in API response",
-          "checked": "2026-12-27T06:11:59.910578+00:00"
+          "reason": "HTTP 400",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         },
         "OpenAIRE": {
           "status": "verified",
@@ -1229,10 +1229,10 @@
           "checked": "2026-12-27T06:11:59.910578+00:00"
         },
         "Semantic Scholar": {
-          "status": "not_found",
+          "status": "unavailable",
           "url": "",
-          "reason": "No exact DOI in API response",
-          "checked": "2026-12-27T06:11:59.910578+00:00"
+          "reason": "HTTP 400",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         },
         "OpenAIRE": {
           "status": "verified",
@@ -1271,10 +1271,10 @@
           "checked": "2026-12-27T06:11:59.910578+00:00"
         },
         "Semantic Scholar": {
-          "status": "not_found",
+          "status": "unavailable",
           "url": "",
-          "reason": "No exact DOI in API response",
-          "checked": "2026-12-27T06:11:59.910578+00:00"
+          "reason": "HTTP 400",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         },
         "OpenAIRE": {
           "status": "verified",
@@ -1313,10 +1313,10 @@
           "checked": "2026-12-27T06:11:59.910578+00:00"
         },
         "Semantic Scholar": {
-          "status": "not_found",
+          "status": "unavailable",
           "url": "",
-          "reason": "No exact DOI in API response",
-          "checked": "2026-12-27T06:11:59.910578+00:00"
+          "reason": "HTTP 400",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         },
         "OpenAIRE": {
           "status": "verified",
@@ -1335,6 +1335,12 @@
           "url": "",
           "reason": "Save request HTTP 429",
           "checked": "2026-12-27T07:12:28.491647+00:00"
+        },
+        "Internet Archive": {
+          "status": "verified",
+          "url": "https://archive.org/details/abc-research-alert-article-584",
+          "reason": "",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         }
       }
     },
@@ -1349,10 +1355,10 @@
           "checked": "2026-12-27T06:11:59.910578+00:00"
         },
         "Semantic Scholar": {
-          "status": "not_found",
+          "status": "unavailable",
           "url": "",
-          "reason": "No exact DOI in API response",
-          "checked": "2026-12-27T06:11:59.910578+00:00"
+          "reason": "HTTP 400",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         },
         "OpenAIRE": {
           "status": "verified",
@@ -1365,6 +1371,18 @@
           "url": "",
           "reason": "Save request HTTP 429; awaiting public snapshot",
           "checked": "2026-12-27T06:52:02.365942+00:00"
+        },
+        "Wayback PDF": {
+          "status": "unavailable",
+          "url": "",
+          "reason": "ConnectTimeout",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
+        },
+        "Internet Archive": {
+          "status": "verified",
+          "url": "https://archive.org/details/abc-research-alert-article-581",
+          "reason": "",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         }
       }
     },
@@ -1379,10 +1397,10 @@
           "checked": "2026-12-27T06:11:59.910578+00:00"
         },
         "Semantic Scholar": {
-          "status": "not_found",
+          "status": "unavailable",
           "url": "",
-          "reason": "No exact DOI in API response",
-          "checked": "2026-12-27T06:11:59.910578+00:00"
+          "reason": "HTTP 400",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         },
         "OpenAIRE": {
           "status": "verified",
@@ -1395,6 +1413,18 @@
           "url": "",
           "reason": "Save request HTTP 429; awaiting public snapshot",
           "checked": "2026-12-27T06:52:02.365942+00:00"
+        },
+        "Wayback PDF": {
+          "status": "unavailable",
+          "url": "",
+          "reason": "ConnectTimeout",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
+        },
+        "Internet Archive": {
+          "status": "verified",
+          "url": "https://archive.org/details/abc-research-alert-article-573",
+          "reason": "",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         }
       }
     },
@@ -1409,10 +1439,10 @@
           "checked": "2026-12-27T06:11:59.910578+00:00"
         },
         "Semantic Scholar": {
-          "status": "not_found",
+          "status": "unavailable",
           "url": "",
-          "reason": "No exact DOI in API response",
-          "checked": "2026-12-27T06:11:59.910578+00:00"
+          "reason": "HTTP 400",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         },
         "OpenAIRE": {
           "status": "verified",
@@ -1425,6 +1455,18 @@
           "url": "",
           "reason": "Save request HTTP 429; awaiting public snapshot",
           "checked": "2026-12-27T06:52:02.365942+00:00"
+        },
+        "Wayback PDF": {
+          "status": "unavailable",
+          "url": "",
+          "reason": "ConnectTimeout",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
+        },
+        "Internet Archive": {
+          "status": "verified",
+          "url": "https://archive.org/details/abc-research-alert-article-567",
+          "reason": "",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         }
       }
     },
@@ -1439,10 +1481,10 @@
           "checked": "2026-12-27T06:11:59.910578+00:00"
         },
         "Semantic Scholar": {
-          "status": "not_found",
+          "status": "unavailable",
           "url": "",
-          "reason": "No exact DOI in API response",
-          "checked": "2026-12-27T06:11:59.910578+00:00"
+          "reason": "HTTP 400",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         },
         "OpenAIRE": {
           "status": "verified",
@@ -1455,6 +1497,18 @@
           "url": "",
           "reason": "Save request HTTP 200; awaiting public snapshot",
           "checked": "2026-12-27T07:12:28.491647+00:00"
+        },
+        "Wayback PDF": {
+          "status": "unavailable",
+          "url": "",
+          "reason": "ConnectTimeout",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
+        },
+        "Internet Archive": {
+          "status": "verified",
+          "url": "https://archive.org/details/abc-research-alert-article-563",
+          "reason": "",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         }
       }
     },
@@ -1469,10 +1523,10 @@
           "checked": "2026-12-27T06:11:59.910578+00:00"
         },
         "Semantic Scholar": {
-          "status": "not_found",
+          "status": "unavailable",
           "url": "",
-          "reason": "No exact DOI in API response",
-          "checked": "2026-12-27T06:11:59.910578+00:00"
+          "reason": "HTTP 400",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         },
         "OpenAIRE": {
           "status": "verified",
@@ -1485,6 +1539,18 @@
           "url": "",
           "reason": "Save request HTTP 200; awaiting public snapshot",
           "checked": "2026-12-27T07:12:28.491647+00:00"
+        },
+        "Wayback PDF": {
+          "status": "verified",
+          "url": "https://web.archive.org/web/20261229030401/https://abcresearchalert.com/article/view/561/1063.pdf",
+          "reason": "",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
+        },
+        "Internet Archive": {
+          "status": "verified",
+          "url": "https://archive.org/details/abc-research-alert-article-561",
+          "reason": "",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         }
       }
     },
@@ -1499,10 +1565,10 @@
           "checked": "2026-12-27T06:11:59.910578+00:00"
         },
         "Semantic Scholar": {
-          "status": "not_found",
+          "status": "unavailable",
           "url": "",
-          "reason": "No exact DOI in API response",
-          "checked": "2026-12-27T06:11:59.910578+00:00"
+          "reason": "HTTP 400",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         },
         "OpenAIRE": {
           "status": "verified",
@@ -1515,6 +1581,18 @@
           "url": "",
           "reason": "Save request HTTP 200; awaiting public snapshot",
           "checked": "2026-12-27T07:12:28.491647+00:00"
+        },
+        "Wayback PDF": {
+          "status": "verified",
+          "url": "https://web.archive.org/web/20261229030521/https://abcresearchalert.com/article/view/557/1060.pdf",
+          "reason": "",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
+        },
+        "Internet Archive": {
+          "status": "pending",
+          "url": "",
+          "reason": "Upload accepted; public checksum verification pending",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         }
       }
     },
@@ -1529,10 +1607,10 @@
           "checked": "2026-12-27T06:11:59.910578+00:00"
         },
         "Semantic Scholar": {
-          "status": "not_found",
+          "status": "unavailable",
           "url": "",
-          "reason": "No exact DOI in API response",
-          "checked": "2026-12-27T06:11:59.910578+00:00"
+          "reason": "HTTP 400",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         },
         "OpenAIRE": {
           "status": "verified",
@@ -1545,6 +1623,18 @@
           "url": "",
           "reason": "Save request HTTP 429; awaiting public snapshot",
           "checked": "2026-12-27T07:12:28.491647+00:00"
+        },
+        "Wayback PDF": {
+          "status": "verified",
+          "url": "https://web.archive.org/web/20261229030446/https://abcresearchalert.com/article/view/544/1047.pdf",
+          "reason": "",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
+        },
+        "Internet Archive": {
+          "status": "pending",
+          "url": "",
+          "reason": "Upload accepted; public checksum verification pending",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         }
       }
     },
@@ -1559,10 +1649,10 @@
           "checked": "2026-12-27T06:11:59.910578+00:00"
         },
         "Semantic Scholar": {
-          "status": "not_found",
+          "status": "unavailable",
           "url": "",
-          "reason": "No exact DOI in API response",
-          "checked": "2026-12-27T06:11:59.910578+00:00"
+          "reason": "HTTP 400",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         },
         "OpenAIRE": {
           "status": "verified",
@@ -1575,6 +1665,12 @@
           "url": "",
           "reason": "Save request HTTP 429; awaiting public snapshot",
           "checked": "2026-12-27T07:12:28.491647+00:00"
+        },
+        "Wayback PDF": {
+          "status": "unavailable",
+          "url": "",
+          "reason": "HTTP 503",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         }
       }
     },
@@ -1589,10 +1685,10 @@
           "checked": "2026-12-27T06:11:59.910578+00:00"
         },
         "Semantic Scholar": {
-          "status": "not_found",
+          "status": "unavailable",
           "url": "",
-          "reason": "No exact DOI in API response",
-          "checked": "2026-12-27T06:11:59.910578+00:00"
+          "reason": "HTTP 400",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         },
         "OpenAIRE": {
           "status": "verified",
@@ -1619,10 +1715,10 @@
           "checked": "2026-12-27T06:11:59.910578+00:00"
         },
         "Semantic Scholar": {
-          "status": "not_found",
+          "status": "unavailable",
           "url": "",
-          "reason": "No exact DOI in API response",
-          "checked": "2026-12-27T06:11:59.910578+00:00"
+          "reason": "HTTP 400",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         },
         "OpenAIRE": {
           "status": "verified",
@@ -1679,10 +1775,10 @@
           "checked": "2026-12-27T06:11:59.910578+00:00"
         },
         "Semantic Scholar": {
-          "status": "not_found",
+          "status": "unavailable",
           "url": "",
-          "reason": "No exact DOI in API response",
-          "checked": "2026-12-27T06:11:59.910578+00:00"
+          "reason": "HTTP 400",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         },
         "OpenAIRE": {
           "status": "verified",
@@ -1709,10 +1805,10 @@
           "checked": "2026-12-27T06:11:59.910578+00:00"
         },
         "Semantic Scholar": {
-          "status": "not_found",
+          "status": "unavailable",
           "url": "",
-          "reason": "No exact DOI in API response",
-          "checked": "2026-12-27T06:11:59.910578+00:00"
+          "reason": "HTTP 400",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         },
         "OpenAIRE": {
           "status": "verified",
@@ -1739,10 +1835,10 @@
           "checked": "2026-12-27T06:11:59.910578+00:00"
         },
         "Semantic Scholar": {
-          "status": "not_found",
+          "status": "unavailable",
           "url": "",
-          "reason": "No exact DOI in API response",
-          "checked": "2026-12-27T06:11:59.910578+00:00"
+          "reason": "HTTP 400",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         },
         "OpenAIRE": {
           "status": "verified",
@@ -1769,10 +1865,10 @@
           "checked": "2026-12-27T06:11:59.910578+00:00"
         },
         "Semantic Scholar": {
-          "status": "not_found",
+          "status": "unavailable",
           "url": "",
-          "reason": "No exact DOI in API response",
-          "checked": "2026-12-27T06:11:59.910578+00:00"
+          "reason": "HTTP 400",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         },
         "OpenAIRE": {
           "status": "verified",
@@ -1799,16 +1895,22 @@
           "checked": "2026-12-27T06:11:59.910578+00:00"
         },
         "Semantic Scholar": {
-          "status": "not_found",
+          "status": "unavailable",
           "url": "",
-          "reason": "No exact DOI in API response",
-          "checked": "2026-12-27T06:11:59.910578+00:00"
+          "reason": "HTTP 400",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         },
         "OpenAIRE": {
           "status": "verified",
           "url": "https://explore.openaire.eu/search/result?id=doi_dedup___%3A%3A333c893628e62ba4d57a70d466534126",
           "reason": "",
           "checked": "2026-12-27T06:52:02.365942+00:00"
+        },
+        "Wayback Machine": {
+          "status": "verified",
+          "url": "https://web.archive.org/web/20261229030314/https://abcresearchalert.com/2020/9/",
+          "reason": "",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         }
       }
     },
@@ -1823,16 +1925,22 @@
           "checked": "2026-12-27T06:11:59.910578+00:00"
         },
         "Semantic Scholar": {
-          "status": "not_found",
+          "status": "unavailable",
           "url": "",
-          "reason": "No exact DOI in API response",
-          "checked": "2026-12-27T06:11:59.910578+00:00"
+          "reason": "HTTP 400",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         },
         "OpenAIRE": {
           "status": "verified",
           "url": "https://explore.openaire.eu/search/result?id=doi_dedup___%3A%3A6baf69c3c9803bf4ca13bf8d3b5683fc",
           "reason": "",
           "checked": "2026-12-27T06:52:02.365942+00:00"
+        },
+        "Wayback Machine": {
+          "status": "verified",
+          "url": "https://web.archive.org/web/20261229030402/https://abcresearchalert.com/2020/8/",
+          "reason": "",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         }
       }
     },
@@ -1847,16 +1955,22 @@
           "checked": "2026-12-27T06:11:59.910578+00:00"
         },
         "Semantic Scholar": {
-          "status": "not_found",
+          "status": "unavailable",
           "url": "",
-          "reason": "No exact DOI in API response",
-          "checked": "2026-12-27T06:11:59.910578+00:00"
+          "reason": "HTTP 400",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         },
         "OpenAIRE": {
           "status": "verified",
           "url": "https://explore.openaire.eu/search/result?id=doi_dedup___%3A%3A173b7d826b32216845ca65142754a005",
           "reason": "",
           "checked": "2026-12-27T06:52:02.365942+00:00"
+        },
+        "Wayback Machine": {
+          "status": "verified",
+          "url": "https://web.archive.org/web/20261229030332/https://abcresearchalert.com/2020/7/",
+          "reason": "",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         }
       }
     },
@@ -1871,16 +1985,22 @@
           "checked": "2026-12-27T06:11:59.910578+00:00"
         },
         "Semantic Scholar": {
-          "status": "not_found",
+          "status": "unavailable",
           "url": "",
-          "reason": "No exact DOI in API response",
-          "checked": "2026-12-27T06:11:59.910578+00:00"
+          "reason": "HTTP 400",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         },
         "OpenAIRE": {
           "status": "verified",
           "url": "https://explore.openaire.eu/search/result?id=doi_dedup___%3A%3A6bcbf44bc4dbc7b6b5f009edbe3f38cc",
           "reason": "",
           "checked": "2026-12-27T06:52:02.365942+00:00"
+        },
+        "Wayback Machine": {
+          "status": "unavailable",
+          "url": "",
+          "reason": "ConnectTimeout",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         }
       }
     },
@@ -1895,16 +2015,22 @@
           "checked": "2026-12-27T06:11:59.910578+00:00"
         },
         "Semantic Scholar": {
-          "status": "not_found",
+          "status": "unavailable",
           "url": "",
-          "reason": "No exact DOI in API response",
-          "checked": "2026-12-27T06:11:59.910578+00:00"
+          "reason": "HTTP 400",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         },
         "OpenAIRE": {
           "status": "verified",
           "url": "https://explore.openaire.eu/search/result?id=doi_dedup___%3A%3Aa87249192ebe00d334861acd86545660",
           "reason": "",
           "checked": "2026-12-27T06:52:02.365942+00:00"
+        },
+        "Wayback Machine": {
+          "status": "unavailable",
+          "url": "",
+          "reason": "ConnectTimeout",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         }
       }
     },
@@ -1919,16 +2045,22 @@
           "checked": "2026-12-27T06:11:59.910578+00:00"
         },
         "Semantic Scholar": {
-          "status": "not_found",
+          "status": "unavailable",
           "url": "",
-          "reason": "No exact DOI in API response",
-          "checked": "2026-12-27T06:11:59.910578+00:00"
+          "reason": "HTTP 400",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         },
         "OpenAIRE": {
           "status": "verified",
           "url": "https://explore.openaire.eu/search/result?id=doi_dedup___%3A%3A0c447cc6e627d0174ec0d9a6baa484a1",
           "reason": "",
           "checked": "2026-12-27T06:52:02.365942+00:00"
+        },
+        "Wayback Machine": {
+          "status": "unavailable",
+          "url": "",
+          "reason": "ConnectionError",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         }
       }
     },
@@ -1943,16 +2075,22 @@
           "checked": "2026-12-27T06:11:59.910578+00:00"
         },
         "Semantic Scholar": {
-          "status": "not_found",
+          "status": "unavailable",
           "url": "",
-          "reason": "No exact DOI in API response",
-          "checked": "2026-12-27T06:11:59.910578+00:00"
+          "reason": "HTTP 400",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         },
         "OpenAIRE": {
           "status": "verified",
           "url": "https://explore.openaire.eu/search/result?id=doi_dedup___%3A%3A6a84ac7790c3e612e38b3da371030f25",
           "reason": "",
           "checked": "2026-12-27T06:52:02.365942+00:00"
+        },
+        "Wayback Machine": {
+          "status": "unavailable",
+          "url": "",
+          "reason": "HTTP 503",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         }
       }
     },
@@ -1967,16 +2105,22 @@
           "checked": "2026-12-27T06:11:59.910578+00:00"
         },
         "Semantic Scholar": {
-          "status": "not_found",
+          "status": "unavailable",
           "url": "",
-          "reason": "No exact DOI in API response",
-          "checked": "2026-12-27T06:11:59.910578+00:00"
+          "reason": "HTTP 400",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         },
         "OpenAIRE": {
           "status": "verified",
           "url": "https://explore.openaire.eu/search/result?id=doi_dedup___%3A%3A3cf172abb276e4bcba854cd50865f4dc",
           "reason": "",
           "checked": "2026-12-27T06:52:02.365942+00:00"
+        },
+        "Wayback Machine": {
+          "status": "unavailable",
+          "url": "",
+          "reason": "HTTP 503",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         }
       }
     },
@@ -1991,16 +2135,22 @@
           "checked": "2026-12-27T06:11:59.910578+00:00"
         },
         "Semantic Scholar": {
-          "status": "not_found",
+          "status": "unavailable",
           "url": "",
-          "reason": "No exact DOI in API response",
-          "checked": "2026-12-27T06:11:59.910578+00:00"
+          "reason": "HTTP 400",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         },
         "OpenAIRE": {
           "status": "verified",
           "url": "https://explore.openaire.eu/search/result?id=doi_dedup___%3A%3A18e7bcbf59e5a5265c298f358ea5d35f",
           "reason": "",
           "checked": "2026-12-27T06:52:02.365942+00:00"
+        },
+        "Wayback Machine": {
+          "status": "unavailable",
+          "url": "",
+          "reason": "ConnectTimeout",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         }
       }
     },
@@ -2025,6 +2175,12 @@
           "url": "https://explore.openaire.eu/search/result?id=doi_________%3A%3A539d13184b092640313fe0b85ab75f96",
           "reason": "",
           "checked": "2026-12-27T06:52:02.365942+00:00"
+        },
+        "Wayback Machine": {
+          "status": "unavailable",
+          "url": "",
+          "reason": "ConnectTimeout",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         }
       }
     },
@@ -2049,6 +2205,12 @@
           "url": "https://explore.openaire.eu/search/result?id=doi_________%3A%3Aded201c32b0749c682f7844cdadb6209",
           "reason": "",
           "checked": "2026-12-27T06:52:02.365942+00:00"
+        },
+        "Wayback Machine": {
+          "status": "unavailable",
+          "url": "",
+          "reason": "HTTP 503",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         }
       }
     },
@@ -2073,6 +2235,12 @@
           "url": "https://explore.openaire.eu/search/result?id=doi_________%3A%3Ab79e75253c13be058af7c6558dae7a64",
           "reason": "",
           "checked": "2026-12-27T06:52:02.365942+00:00"
+        },
+        "Wayback Machine": {
+          "status": "unavailable",
+          "url": "",
+          "reason": "HTTP 503",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         }
       }
     },
@@ -2111,10 +2279,10 @@
           "checked": "2026-12-27T06:11:59.910578+00:00"
         },
         "Semantic Scholar": {
-          "status": "not_found",
+          "status": "unavailable",
           "url": "",
-          "reason": "No exact DOI in API response",
-          "checked": "2026-12-27T06:11:59.910578+00:00"
+          "reason": "HTTP 400",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         },
         "OpenAIRE": {
           "status": "verified",
@@ -2135,10 +2303,10 @@
           "checked": "2026-12-27T06:11:59.910578+00:00"
         },
         "Semantic Scholar": {
-          "status": "not_found",
+          "status": "unavailable",
           "url": "",
-          "reason": "No exact DOI in API response",
-          "checked": "2026-12-27T06:11:59.910578+00:00"
+          "reason": "HTTP 400",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         },
         "OpenAIRE": {
           "status": "verified",
@@ -2159,10 +2327,10 @@
           "checked": "2026-12-27T06:11:59.910578+00:00"
         },
         "Semantic Scholar": {
-          "status": "not_found",
+          "status": "unavailable",
           "url": "",
-          "reason": "No exact DOI in API response",
-          "checked": "2026-12-27T06:11:59.910578+00:00"
+          "reason": "HTTP 400",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         },
         "OpenAIRE": {
           "status": "verified",
@@ -2183,10 +2351,10 @@
           "checked": "2026-12-27T06:11:59.910578+00:00"
         },
         "Semantic Scholar": {
-          "status": "not_found",
+          "status": "unavailable",
           "url": "",
-          "reason": "No exact DOI in API response",
-          "checked": "2026-12-27T06:11:59.910578+00:00"
+          "reason": "HTTP 400",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         },
         "OpenAIRE": {
           "status": "verified",
@@ -2207,10 +2375,10 @@
           "checked": "2026-12-27T06:11:59.910578+00:00"
         },
         "Semantic Scholar": {
-          "status": "not_found",
+          "status": "unavailable",
           "url": "",
-          "reason": "No exact DOI in API response",
-          "checked": "2026-12-27T06:11:59.910578+00:00"
+          "reason": "HTTP 400",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         },
         "OpenAIRE": {
           "status": "verified",
@@ -2231,10 +2399,10 @@
           "checked": "2026-12-27T06:11:59.910578+00:00"
         },
         "Semantic Scholar": {
-          "status": "not_found",
+          "status": "unavailable",
           "url": "",
-          "reason": "No exact DOI in API response",
-          "checked": "2026-12-27T06:11:59.910578+00:00"
+          "reason": "HTTP 400",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         },
         "OpenAIRE": {
           "status": "verified",
@@ -2255,10 +2423,10 @@
           "checked": "2026-12-27T06:11:59.910578+00:00"
         },
         "Semantic Scholar": {
-          "status": "not_found",
+          "status": "unavailable",
           "url": "",
-          "reason": "No exact DOI in API response",
-          "checked": "2026-12-27T06:11:59.910578+00:00"
+          "reason": "HTTP 429",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         },
         "OpenAIRE": {
           "status": "verified",
@@ -2279,10 +2447,10 @@
           "checked": "2026-12-27T06:11:59.910578+00:00"
         },
         "Semantic Scholar": {
-          "status": "not_found",
+          "status": "unavailable",
           "url": "",
-          "reason": "No exact DOI in API response",
-          "checked": "2026-12-27T06:11:59.910578+00:00"
+          "reason": "HTTP 429",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         },
         "OpenAIRE": {
           "status": "verified",
@@ -2303,10 +2471,10 @@
           "checked": "2026-12-27T06:11:59.910578+00:00"
         },
         "Semantic Scholar": {
-          "status": "not_found",
+          "status": "unavailable",
           "url": "",
-          "reason": "No exact DOI in API response",
-          "checked": "2026-12-27T06:11:59.910578+00:00"
+          "reason": "HTTP 429",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         },
         "OpenAIRE": {
           "status": "verified",
@@ -2327,10 +2495,10 @@
           "checked": "2026-12-27T06:11:59.910578+00:00"
         },
         "Semantic Scholar": {
-          "status": "not_found",
+          "status": "unavailable",
           "url": "",
-          "reason": "No exact DOI in API response",
-          "checked": "2026-12-27T06:11:59.910578+00:00"
+          "reason": "HTTP 429",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         },
         "OpenAIRE": {
           "status": "verified",
@@ -2351,10 +2519,10 @@
           "checked": "2026-12-27T06:11:59.910578+00:00"
         },
         "Semantic Scholar": {
-          "status": "not_found",
+          "status": "unavailable",
           "url": "",
-          "reason": "No exact DOI in API response",
-          "checked": "2026-12-27T06:11:59.910578+00:00"
+          "reason": "HTTP 429",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         },
         "OpenAIRE": {
           "status": "verified",
@@ -2375,10 +2543,10 @@
           "checked": "2026-12-27T06:11:59.910578+00:00"
         },
         "Semantic Scholar": {
-          "status": "not_found",
+          "status": "unavailable",
           "url": "",
-          "reason": "No exact DOI in API response",
-          "checked": "2026-12-27T06:11:59.910578+00:00"
+          "reason": "HTTP 429",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         },
         "OpenAIRE": {
           "status": "verified",
@@ -2399,10 +2567,10 @@
           "checked": "2026-12-27T06:11:59.910578+00:00"
         },
         "Semantic Scholar": {
-          "status": "not_found",
+          "status": "unavailable",
           "url": "",
-          "reason": "No exact DOI in API response",
-          "checked": "2026-12-27T06:11:59.910578+00:00"
+          "reason": "HTTP 429",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         },
         "OpenAIRE": {
           "status": "verified",
@@ -2423,10 +2591,10 @@
           "checked": "2026-12-27T06:11:59.910578+00:00"
         },
         "Semantic Scholar": {
-          "status": "not_found",
+          "status": "unavailable",
           "url": "",
-          "reason": "No exact DOI in API response",
-          "checked": "2026-12-27T06:11:59.910578+00:00"
+          "reason": "HTTP 429",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         },
         "OpenAIRE": {
           "status": "verified",
@@ -2447,10 +2615,10 @@
           "checked": "2026-12-27T06:11:59.910578+00:00"
         },
         "Semantic Scholar": {
-          "status": "not_found",
+          "status": "unavailable",
           "url": "",
-          "reason": "No exact DOI in API response",
-          "checked": "2026-12-27T06:11:59.910578+00:00"
+          "reason": "HTTP 429",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         },
         "OpenAIRE": {
           "status": "verified",
@@ -2471,10 +2639,10 @@
           "checked": "2026-12-27T06:11:59.910578+00:00"
         },
         "Semantic Scholar": {
-          "status": "not_found",
+          "status": "unavailable",
           "url": "",
-          "reason": "No exact DOI in API response",
-          "checked": "2026-12-27T06:11:59.910578+00:00"
+          "reason": "HTTP 429",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         },
         "OpenAIRE": {
           "status": "verified",
@@ -2495,10 +2663,10 @@
           "checked": "2026-12-27T06:11:59.910578+00:00"
         },
         "Semantic Scholar": {
-          "status": "not_found",
+          "status": "unavailable",
           "url": "",
-          "reason": "No exact DOI in API response",
-          "checked": "2026-12-27T06:11:59.910578+00:00"
+          "reason": "HTTP 429",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         },
         "OpenAIRE": {
           "status": "verified",
@@ -2519,10 +2687,10 @@
           "checked": "2026-12-27T06:11:59.910578+00:00"
         },
         "Semantic Scholar": {
-          "status": "not_found",
+          "status": "unavailable",
           "url": "",
-          "reason": "No exact DOI in API response",
-          "checked": "2026-12-27T06:11:59.910578+00:00"
+          "reason": "HTTP 429",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         },
         "OpenAIRE": {
           "status": "verified",
@@ -2543,10 +2711,10 @@
           "checked": "2026-12-27T06:11:59.910578+00:00"
         },
         "Semantic Scholar": {
-          "status": "not_found",
+          "status": "unavailable",
           "url": "",
-          "reason": "No exact DOI in API response",
-          "checked": "2026-12-27T06:11:59.910578+00:00"
+          "reason": "HTTP 429",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         },
         "OpenAIRE": {
           "status": "verified",
@@ -2567,10 +2735,10 @@
           "checked": "2026-12-27T06:11:59.910578+00:00"
         },
         "Semantic Scholar": {
-          "status": "not_found",
+          "status": "unavailable",
           "url": "",
-          "reason": "No exact DOI in API response",
-          "checked": "2026-12-27T06:11:59.910578+00:00"
+          "reason": "HTTP 429",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         },
         "OpenAIRE": {
           "status": "verified",
@@ -2591,10 +2759,16 @@
           "checked": "2026-12-27T06:11:59.910578+00:00"
         },
         "Semantic Scholar": {
-          "status": "not_found",
+          "status": "unavailable",
           "url": "",
-          "reason": "No exact DOI in API response",
-          "checked": "2026-12-27T06:11:59.910578+00:00"
+          "reason": "HTTP 429",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
+        },
+        "OpenAIRE": {
+          "status": "verified",
+          "url": "https://explore.openaire.eu/search/result?id=doi_dedup___%3A%3Ab6d8a2d75f8b7532f50502d081e74736",
+          "reason": "",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         }
       }
     },
@@ -2609,10 +2783,16 @@
           "checked": "2026-12-27T06:11:59.910578+00:00"
         },
         "Semantic Scholar": {
-          "status": "not_found",
+          "status": "unavailable",
           "url": "",
-          "reason": "No exact DOI in API response",
-          "checked": "2026-12-27T06:11:59.910578+00:00"
+          "reason": "HTTP 429",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
+        },
+        "OpenAIRE": {
+          "status": "verified",
+          "url": "https://explore.openaire.eu/search/result?id=doi_dedup___%3A%3A6b6d770c384990ea7a51d9398ee35ac0",
+          "reason": "",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         }
       }
     },
@@ -2631,6 +2811,12 @@
           "url": "https://www.semanticscholar.org/paper/c7794f620ea580b0aa6367ec8b3c0f0cd5da5fb2",
           "reason": "",
           "checked": "2026-12-27T06:11:59.910578+00:00"
+        },
+        "OpenAIRE": {
+          "status": "verified",
+          "url": "https://explore.openaire.eu/search/result?id=doi_________%3A%3A8437713882b1b1d3fb2a130244dff973",
+          "reason": "",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         }
       }
     },
@@ -2649,6 +2835,12 @@
           "url": "https://www.semanticscholar.org/paper/66acbeb9962de6c4e2894bc4a1ba66d2d35227aa",
           "reason": "",
           "checked": "2026-12-27T06:11:59.910578+00:00"
+        },
+        "OpenAIRE": {
+          "status": "verified",
+          "url": "https://explore.openaire.eu/search/result?id=doi_________%3A%3A24302034fb3ec7894e49721d770292ab",
+          "reason": "",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         }
       }
     },
@@ -2663,10 +2855,16 @@
           "checked": "2026-12-27T06:11:59.910578+00:00"
         },
         "Semantic Scholar": {
-          "status": "not_found",
+          "status": "unavailable",
           "url": "",
-          "reason": "No exact DOI in API response",
-          "checked": "2026-12-27T06:11:59.910578+00:00"
+          "reason": "HTTP 429",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
+        },
+        "OpenAIRE": {
+          "status": "verified",
+          "url": "https://explore.openaire.eu/search/result?id=doi_dedup___%3A%3Aebef3b70dd1b92ee7800fc055a7449ad",
+          "reason": "",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         }
       }
     },
@@ -2681,10 +2879,16 @@
           "checked": "2026-12-27T06:11:59.910578+00:00"
         },
         "Semantic Scholar": {
-          "status": "not_found",
+          "status": "unavailable",
           "url": "",
-          "reason": "No exact DOI in API response",
-          "checked": "2026-12-27T06:11:59.910578+00:00"
+          "reason": "HTTP 429",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
+        },
+        "OpenAIRE": {
+          "status": "verified",
+          "url": "https://explore.openaire.eu/search/result?id=doi_dedup___%3A%3A32bdf0621a8aef9d7b8e9d4b1e2291f2",
+          "reason": "",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         }
       }
     },
@@ -2699,10 +2903,16 @@
           "checked": "2026-12-27T06:11:59.910578+00:00"
         },
         "Semantic Scholar": {
-          "status": "not_found",
+          "status": "unavailable",
           "url": "",
-          "reason": "No exact DOI in API response",
-          "checked": "2026-12-27T06:11:59.910578+00:00"
+          "reason": "HTTP 429",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
+        },
+        "OpenAIRE": {
+          "status": "verified",
+          "url": "https://explore.openaire.eu/search/result?id=doi_dedup___%3A%3Ab53eeb47aaa9be18a6aec616523207f1",
+          "reason": "",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         }
       }
     },
@@ -2717,10 +2927,16 @@
           "checked": "2026-12-27T06:11:59.910578+00:00"
         },
         "Semantic Scholar": {
-          "status": "not_found",
+          "status": "unavailable",
           "url": "",
-          "reason": "No exact DOI in API response",
-          "checked": "2026-12-27T06:11:59.910578+00:00"
+          "reason": "HTTP 429",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
+        },
+        "OpenAIRE": {
+          "status": "verified",
+          "url": "https://explore.openaire.eu/search/result?id=doi_dedup___%3A%3A1276b4b3612bf5106db3be171e9c6faa",
+          "reason": "",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         }
       }
     },
@@ -2735,10 +2951,16 @@
           "checked": "2026-12-27T06:11:59.910578+00:00"
         },
         "Semantic Scholar": {
-          "status": "not_found",
+          "status": "unavailable",
           "url": "",
-          "reason": "No exact DOI in API response",
-          "checked": "2026-12-27T06:11:59.910578+00:00"
+          "reason": "HTTP 429",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
+        },
+        "OpenAIRE": {
+          "status": "verified",
+          "url": "https://explore.openaire.eu/search/result?id=doi_dedup___%3A%3Ac871bb17f3325b760cc8dcc99a73535b",
+          "reason": "",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         }
       }
     },
@@ -2753,10 +2975,16 @@
           "checked": "2026-12-27T06:11:59.910578+00:00"
         },
         "Semantic Scholar": {
-          "status": "not_found",
+          "status": "unavailable",
           "url": "",
-          "reason": "No exact DOI in API response",
-          "checked": "2026-12-27T06:11:59.910578+00:00"
+          "reason": "HTTP 429",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
+        },
+        "OpenAIRE": {
+          "status": "verified",
+          "url": "https://explore.openaire.eu/search/result?id=doi_dedup___%3A%3Aa1f85fe527c2bd62c88c3c27a45098e2",
+          "reason": "",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         }
       }
     },
@@ -2771,10 +2999,16 @@
           "checked": "2026-12-27T06:11:59.910578+00:00"
         },
         "Semantic Scholar": {
-          "status": "not_found",
+          "status": "unavailable",
           "url": "",
-          "reason": "No exact DOI in API response",
-          "checked": "2026-12-27T06:11:59.910578+00:00"
+          "reason": "HTTP 429",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
+        },
+        "OpenAIRE": {
+          "status": "verified",
+          "url": "https://explore.openaire.eu/search/result?id=doi_dedup___%3A%3Aaa00760a2a59babf3327a15c4c39ee77",
+          "reason": "",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         }
       }
     },
@@ -2789,10 +3023,16 @@
           "checked": "2026-12-27T06:11:59.910578+00:00"
         },
         "Semantic Scholar": {
-          "status": "not_found",
+          "status": "unavailable",
           "url": "",
-          "reason": "No exact DOI in API response",
-          "checked": "2026-12-27T06:11:59.910578+00:00"
+          "reason": "HTTP 429",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
+        },
+        "OpenAIRE": {
+          "status": "verified",
+          "url": "https://explore.openaire.eu/search/result?id=doi_dedup___%3A%3A051916263956262bf7a4ab0bb6aa9bee",
+          "reason": "",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         }
       }
     },
@@ -2807,10 +3047,16 @@
           "checked": "2026-12-27T06:11:59.910578+00:00"
         },
         "Semantic Scholar": {
-          "status": "not_found",
+          "status": "unavailable",
           "url": "",
-          "reason": "No exact DOI in API response",
-          "checked": "2026-12-27T06:11:59.910578+00:00"
+          "reason": "HTTP 429",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
+        },
+        "OpenAIRE": {
+          "status": "verified",
+          "url": "https://explore.openaire.eu/search/result?id=doi_dedup___%3A%3A30392845cb0b58cb043d529fd42f1de0",
+          "reason": "",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         }
       }
     },
@@ -2825,10 +3071,16 @@
           "checked": "2026-12-27T06:11:59.910578+00:00"
         },
         "Semantic Scholar": {
-          "status": "not_found",
+          "status": "unavailable",
           "url": "",
-          "reason": "No exact DOI in API response",
-          "checked": "2026-12-27T06:11:59.910578+00:00"
+          "reason": "HTTP 429",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
+        },
+        "OpenAIRE": {
+          "status": "verified",
+          "url": "https://explore.openaire.eu/search/result?id=doi_dedup___%3A%3A8d37f123565e86924415670d6c4d82f3",
+          "reason": "",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         }
       }
     },
@@ -2843,10 +3095,16 @@
           "checked": "2026-12-27T06:11:59.910578+00:00"
         },
         "Semantic Scholar": {
-          "status": "not_found",
+          "status": "unavailable",
           "url": "",
-          "reason": "No exact DOI in API response",
-          "checked": "2026-12-27T06:11:59.910578+00:00"
+          "reason": "HTTP 429",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
+        },
+        "OpenAIRE": {
+          "status": "verified",
+          "url": "https://explore.openaire.eu/search/result?id=doi_dedup___%3A%3Af36f427b4f55efe1a40d4c47d3b49601",
+          "reason": "",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         }
       }
     },
@@ -2861,10 +3119,16 @@
           "checked": "2026-12-27T06:11:59.910578+00:00"
         },
         "Semantic Scholar": {
-          "status": "not_found",
+          "status": "unavailable",
           "url": "",
-          "reason": "No exact DOI in API response",
-          "checked": "2026-12-27T06:11:59.910578+00:00"
+          "reason": "HTTP 429",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
+        },
+        "OpenAIRE": {
+          "status": "verified",
+          "url": "https://explore.openaire.eu/search/result?id=doi_dedup___%3A%3A3660d05e1f4606a9f964b927edc5230b",
+          "reason": "",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         }
       }
     },
@@ -2879,10 +3143,16 @@
           "checked": "2026-12-27T06:11:59.910578+00:00"
         },
         "Semantic Scholar": {
-          "status": "not_found",
+          "status": "unavailable",
           "url": "",
-          "reason": "No exact DOI in API response",
-          "checked": "2026-12-27T06:11:59.910578+00:00"
+          "reason": "HTTP 429",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
+        },
+        "OpenAIRE": {
+          "status": "verified",
+          "url": "https://explore.openaire.eu/search/result?id=doi_dedup___%3A%3A9dd08487006fde4ec2623218127bb33b",
+          "reason": "",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         }
       }
     },
@@ -2897,10 +3167,16 @@
           "checked": "2026-12-27T06:11:59.910578+00:00"
         },
         "Semantic Scholar": {
-          "status": "not_found",
+          "status": "unavailable",
           "url": "",
-          "reason": "No exact DOI in API response",
-          "checked": "2026-12-27T06:11:59.910578+00:00"
+          "reason": "HTTP 429",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
+        },
+        "OpenAIRE": {
+          "status": "verified",
+          "url": "https://explore.openaire.eu/search/result?id=doi_dedup___%3A%3A3ee7a869b1f4eea3dc1dacf3a91da819",
+          "reason": "",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         }
       }
     },
@@ -2915,10 +3191,16 @@
           "checked": "2026-12-27T06:11:59.910578+00:00"
         },
         "Semantic Scholar": {
-          "status": "not_found",
+          "status": "unavailable",
           "url": "",
-          "reason": "No exact DOI in API response",
-          "checked": "2026-12-27T06:11:59.910578+00:00"
+          "reason": "HTTP 429",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
+        },
+        "OpenAIRE": {
+          "status": "verified",
+          "url": "https://explore.openaire.eu/search/result?id=doi_dedup___%3A%3A91b37bbfa3004d8d82a66ee602b61bfa",
+          "reason": "",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         }
       }
     },
@@ -2933,10 +3215,16 @@
           "checked": "2026-12-27T06:11:59.910578+00:00"
         },
         "Semantic Scholar": {
-          "status": "not_found",
+          "status": "unavailable",
           "url": "",
-          "reason": "No exact DOI in API response",
-          "checked": "2026-12-27T06:11:59.910578+00:00"
+          "reason": "HTTP 429",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
+        },
+        "OpenAIRE": {
+          "status": "verified",
+          "url": "https://explore.openaire.eu/search/result?id=doi_dedup___%3A%3Ac1c63edcfc7ddd8e4cfbe2f0f5826fd0",
+          "reason": "",
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         }
       }
     },
@@ -2954,7 +3242,7 @@
           "status": "unavailable",
           "url": "",
           "reason": "HTTP 429",
-          "checked": "2026-12-27T06:11:59.910578+00:00"
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         }
       }
     },
@@ -2972,7 +3260,7 @@
           "status": "unavailable",
           "url": "",
           "reason": "HTTP 429",
-          "checked": "2026-12-27T06:11:59.910578+00:00"
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         }
       }
     },
@@ -2990,7 +3278,7 @@
           "status": "unavailable",
           "url": "",
           "reason": "HTTP 429",
-          "checked": "2026-12-27T06:11:59.910578+00:00"
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         }
       }
     },
@@ -3008,7 +3296,7 @@
           "status": "unavailable",
           "url": "",
           "reason": "HTTP 429",
-          "checked": "2026-12-27T06:11:59.910578+00:00"
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         }
       }
     },
@@ -3026,7 +3314,7 @@
           "status": "unavailable",
           "url": "",
           "reason": "HTTP 429",
-          "checked": "2026-12-27T06:11:59.910578+00:00"
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         }
       }
     },
@@ -3044,7 +3332,7 @@
           "status": "unavailable",
           "url": "",
           "reason": "HTTP 429",
-          "checked": "2026-12-27T06:11:59.910578+00:00"
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         }
       }
     },
@@ -3062,7 +3350,7 @@
           "status": "unavailable",
           "url": "",
           "reason": "HTTP 429",
-          "checked": "2026-12-27T06:11:59.910578+00:00"
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         }
       }
     },
@@ -3080,7 +3368,7 @@
           "status": "unavailable",
           "url": "",
           "reason": "HTTP 429",
-          "checked": "2026-12-27T06:11:59.910578+00:00"
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         }
       }
     },
@@ -3098,7 +3386,7 @@
           "status": "unavailable",
           "url": "",
           "reason": "HTTP 429",
-          "checked": "2026-12-27T06:11:59.910578+00:00"
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         }
       }
     },
@@ -3116,7 +3404,7 @@
           "status": "unavailable",
           "url": "",
           "reason": "HTTP 429",
-          "checked": "2026-12-27T06:11:59.910578+00:00"
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         }
       }
     },
@@ -3134,7 +3422,7 @@
           "status": "unavailable",
           "url": "",
           "reason": "HTTP 429",
-          "checked": "2026-12-27T06:11:59.910578+00:00"
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         }
       }
     },
@@ -3152,7 +3440,7 @@
           "status": "unavailable",
           "url": "",
           "reason": "HTTP 429",
-          "checked": "2026-12-27T06:11:59.910578+00:00"
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         }
       }
     },
@@ -3170,7 +3458,7 @@
           "status": "unavailable",
           "url": "",
           "reason": "HTTP 429",
-          "checked": "2026-12-27T06:11:59.910578+00:00"
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         }
       }
     },
@@ -3188,7 +3476,7 @@
           "status": "unavailable",
           "url": "",
           "reason": "HTTP 429",
-          "checked": "2026-12-27T06:11:59.910578+00:00"
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         }
       }
     },
@@ -3206,7 +3494,7 @@
           "status": "unavailable",
           "url": "",
           "reason": "HTTP 429",
-          "checked": "2026-12-27T06:11:59.910578+00:00"
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         }
       }
     },
@@ -3224,7 +3512,7 @@
           "status": "unavailable",
           "url": "",
           "reason": "HTTP 429",
-          "checked": "2026-12-27T06:11:59.910578+00:00"
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         }
       }
     },
@@ -3242,7 +3530,7 @@
           "status": "unavailable",
           "url": "",
           "reason": "HTTP 429",
-          "checked": "2026-12-27T06:11:59.910578+00:00"
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         }
       }
     },
@@ -3260,7 +3548,7 @@
           "status": "unavailable",
           "url": "",
           "reason": "HTTP 429",
-          "checked": "2026-12-27T06:11:59.910578+00:00"
+          "checked": "2026-12-29T09:58:12.602046+00:00"
         }
       }
     },
@@ -3915,229 +4203,229 @@
   },
   "indexnow": {
     "last_attempt": {
-      "date": "2026-12-27T07:12:28.491647+00:00",
-      "submitted": 154,
+      "date": "2026-12-29T09:58:12.602046+00:00",
+      "submitted": 218,
       "http": 200
     },
     "hashes": {
-      "https://abcresearchalert.com/": "f252ec9461b3493e53a2904d9cf650d5a87bcce522d64688f7d0d78b3c054f1c",
-      "https://abcresearchalert.com/2013/1/": "771939936763c124681adba44265ce00329804310b3073cbb1e73d0b27fa5de4",
-      "https://abcresearchalert.com/2013/2/": "8e5344427d9e193caa1cc9eac78c65bb430bf07f71d26ae1832c25100196996e",
-      "https://abcresearchalert.com/2013/3/": "5038dc781afa3c88973d3f85779142639adecc00f6f34212c48bbbe476a06d4a",
-      "https://abcresearchalert.com/2013/4/": "19e388f9550602ba18d61c430e5234bd71a03711bcaf0618e4d1327599600ac2",
-      "https://abcresearchalert.com/2013/5/": "94b3f90fdb31fc499548e03559f485aad185f54dfdaf5f5d28ebd630ab0aab08",
-      "https://abcresearchalert.com/2013/6/": "a32fe6edba0b58ed732eeb23c1947ce40ae7712ad7bc356a06ae50c098a00c22",
-      "https://abcresearchalert.com/2013/7/": "0800d36cc8f60696f30d07668f86fa13d271694bb3bf840e24f5a7e3160619e3",
-      "https://abcresearchalert.com/2013/8/": "ef3fa551ef526867f9b91dcae838c2cdbfb4d1bed1234ddc2bc15b75b0eb9d6c",
-      "https://abcresearchalert.com/2013/9/": "ed1e03c4528cffd1a0c8408f0bb628d025d3d1d20320322262766979e13b07d6",
-      "https://abcresearchalert.com/2014/1/": "f9fb4a9291ab21bc58d4eea4ef628fd13b129b3f5cccaff8bd9f39eeeae32226",
-      "https://abcresearchalert.com/2014/2/": "20ef5ed7cb93e956c0397f6cf8da49bb789035cc32c4a61b087d6c357006659e",
-      "https://abcresearchalert.com/2014/3/": "8b625a8ecc094d9e3e5bb83d98ae7245cf604aa9c24e2754a2fd137c97d08525",
-      "https://abcresearchalert.com/2014/4/": "256eabd1cd64fd2ad2c025f0aa188d0c8e8040047490d4ca399a4a6453a19fb3",
-      "https://abcresearchalert.com/2014/5/": "89c93ddc456d96ffd28662063ce52a5f6788415aea55dae8c23efe3d40da0767",
-      "https://abcresearchalert.com/2014/6/": "c265ad5195e64a1934dbd36316dbb2563bca45da3cc1d93370f4794d48e59d9b",
-      "https://abcresearchalert.com/2014/7/": "859a32a4a7ec4f58bd997532a8a4825cae1969627fbd2d65e3159cf6ace5ea1a",
-      "https://abcresearchalert.com/2014/8/": "b8c7f5563652bf41114966621130ffbe168428bdf054ac42b22ef2cd1a7b048e",
-      "https://abcresearchalert.com/2014/9/": "b72b13cff1ad60ad364db0f52fb3f9a8cbdbca3431342dad5b720acd3b860252",
-      "https://abcresearchalert.com/2015/1/": "b219395ce98fb011e20200265ab649302a87972702d18527ef4920ce445159ba",
-      "https://abcresearchalert.com/2015/2/": "1c6939b180fbe4d25a1b243b4bafaae3bc164c561cb1011e246a14099fd8d70e",
-      "https://abcresearchalert.com/2015/3/": "dcb4f7c78b28769f66cd0f5d7cd86340fe2336a86a8a5cdffe5e0a9902b6153e",
-      "https://abcresearchalert.com/2015/4/": "6c0823afa07df59e4bb1f213b700bd949d45a0f6a705e16e64599d006bb34a98",
-      "https://abcresearchalert.com/2015/5/": "58d3ef5ce73b78263f008c375de89fec40e2cdf4e596a3427888d19807946422",
-      "https://abcresearchalert.com/2015/6/": "263e026f9029c0a679c88b677d16ced42c1eb85032e8bdbc26073fc0022aa51a",
-      "https://abcresearchalert.com/2015/7/": "1323eec9c0d9a9a160e1eabbd0ebaf5a1d62ab7b8a9bd252f7a7ec35e3ab975b",
-      "https://abcresearchalert.com/2015/8/": "0e632273e4ea1e4aa9fbe96917d976877fcf18d610e78e25e16d2baa5880372d",
-      "https://abcresearchalert.com/2015/9/": "e042b12e1bb69a3208f07e94dc5e0a54bda6c0f59b51e665b03c9069a614e8de",
-      "https://abcresearchalert.com/2016/1/": "dd7df88bd915e36199cc8cd157fdc2d8146627dd448a81955c730eb1d6a9b51d",
-      "https://abcresearchalert.com/2016/10/": "c287ca2d945266a982f675f38f98efdb94e829282d7871f063113f413104f22e",
-      "https://abcresearchalert.com/2016/2/": "befa95afbd9af9736a27166bf10bfbca7039960eb5044979e85f0de6c1768036",
-      "https://abcresearchalert.com/2016/3/": "be5629cfd356a198480ffcf8d3bca8b2d1a5dfd2c3324c774980d1d9d7d37a86",
-      "https://abcresearchalert.com/2016/4/": "ea59753a56464694a333516839a1f780b5c0dd49c84dc4643815f13bc2e40671",
-      "https://abcresearchalert.com/2016/5/": "3b34e0f15d1b94bd5bfbaacfc4c8944a6cb803194715fbf89ac5148e6c3a0907",
-      "https://abcresearchalert.com/2016/6/": "a3bfe19ab6a1b47e4a3e50e096ee2ff59689345e349764760bda2cd5949030e5",
-      "https://abcresearchalert.com/2016/7/": "c772a79fed699640887c553820a910aea57c79195163b33c7917f0e4fa41c33e",
-      "https://abcresearchalert.com/2016/8/": "55010a927d50ecf601056f0e466761c79549b5ece0d9df2d6be8d7636007f72b",
-      "https://abcresearchalert.com/2016/9/": "4d3a8a81a670a72c47849ab92d6d64008a13e04b9b4bb2941a48cc9bb79b7a3c",
-      "https://abcresearchalert.com/2017/1/": "5dc31a55824959a8f83d7fa3c01c0261d9ed0e4fbc36e19caf040dfb330d964e",
-      "https://abcresearchalert.com/2017/10/": "7b4fb534a80969598e1f0afba0f453747a3a78be9cca358a2f607f7d26a179b0",
-      "https://abcresearchalert.com/2017/11/": "de1bd611d139cf1bf21095d2348078bbbe4e05bc7e59762c3435ede64d47d6f9",
-      "https://abcresearchalert.com/2017/12/": "b7d06f529764ba3842f673626437d36042ea589597f2739441d1917aa98df8e2",
-      "https://abcresearchalert.com/2017/13/": "8f543e1d96ee0aa43250a7feb393453b415b0350c8614d2780e0108faf2a3df8",
-      "https://abcresearchalert.com/2017/2/": "0264ee338648421898848f1ff838b87b80a938abff01898cf014718bbb763f5a",
-      "https://abcresearchalert.com/2017/3/": "7da4e935fd13a0bf1336a26a10a3a462781af58be902fb16fc5b7757cdcc6878",
-      "https://abcresearchalert.com/2017/4/": "a34b16b9163b3be34b81bf41c1cdd2e946a126acdd8f2a6ed0fbf8b6e091aeb8",
-      "https://abcresearchalert.com/2017/5/": "2e1fb9eb388bf1efaaf01c5f76e32fc5565b0d808a01e3c45f8f0206b6af1ec5",
-      "https://abcresearchalert.com/2017/6/": "9d1b9bd6b25829bc5f59007a43b5beb0e2bd9a1b70e928a35ce067ece83e265d",
-      "https://abcresearchalert.com/2017/7/": "d15b8052bf6070c86d98358c1629fa6034933973c4055de7f810f845dc41b811",
-      "https://abcresearchalert.com/2017/8/": "a7be435f02601e357548ca600e49a299935589498c002cae2eec6351ecd962d5",
-      "https://abcresearchalert.com/2017/9/": "4da323d8ec215f9453db7b099befd3f6a3758cba954a6573845740a71b5faa8a",
-      "https://abcresearchalert.com/2018/1/": "7daf7452ee368b37fbfd803ab4550f6c1a5494e4d4d4eaf490c24967520be2c8",
-      "https://abcresearchalert.com/2018/10/": "a53d2eb1a181a758c3c1bf2362da65dfa4c227c7ae67278ee7b7878e9a4f9dc9",
-      "https://abcresearchalert.com/2018/11/": "80354855b5dd8cfc5e7a84898a65ede58429616416204f66d267923a46b7c833",
-      "https://abcresearchalert.com/2018/12/": "b949871c6aa0ae57a5251870e13716dd92df80a6e883a7a41fe75cae3dd61bd0",
-      "https://abcresearchalert.com/2018/13/": "159954e948dcde75b496a228316066bb0965200c85f354e16a372e9d8e04b7ea",
-      "https://abcresearchalert.com/2018/14/": "bc777b9b9ec58987c37feea7d4d1cb8be81eb12fba2709619ca4609b2b8d082a",
-      "https://abcresearchalert.com/2018/15/": "7ca73bc92114ce93381c702036c3777081178bb5ee3cb8fa96dd07d77d6d477f",
-      "https://abcresearchalert.com/2018/16/": "5952360221b590adab4162f81ed57f9e10ff755f63de82a61fbf989ded7c0d34",
-      "https://abcresearchalert.com/2018/17/": "1d181ab6d6e29f1a59c671903f78f9391c838a9658bcfa46bfb8600d1dd1084c",
-      "https://abcresearchalert.com/2018/18/": "484bfc12ec06ea06bf1d005d9b9fbe1103b07c1a8840b505418eb1afc572715d",
-      "https://abcresearchalert.com/2018/19/": "ad998ca0168bff5d2298fceff3de1afbff4965d62686baddf9ff7d9a1d5db4e1",
-      "https://abcresearchalert.com/2018/2/": "8f96a61f13029394023a5317637d343a0e4648c0c3e337544b71ca75d069e465",
-      "https://abcresearchalert.com/2018/20/": "f2cc0ee2e7e84275faa902cfbadb3b2c6224a63bc51df3ac856cca44e071b0fa",
-      "https://abcresearchalert.com/2018/21/": "2fb4cde0fa540a5deca5320d2bffd1e8e54f296c97ced51726c6121ab7be69fd",
-      "https://abcresearchalert.com/2018/3/": "aaa74005340be0827bd9ae5e8eee81920880cc585bac907b46f946ed2a428c9d",
-      "https://abcresearchalert.com/2018/4/": "44d64bcf21e49286aae92155cb60dca194184a8eae19864429b6820315d78e35",
-      "https://abcresearchalert.com/2018/5/": "7635dbd16ea08889eb0021fae2aece91ad6961c0d439ae8ff5684f15c502c34f",
-      "https://abcresearchalert.com/2018/6/": "d5b88f917d6127ce149b6cc0fad7f6a1a4100adaf380f1108b7bc52a730e9319",
-      "https://abcresearchalert.com/2018/7/": "c842f9d64db7e4792fd7df17d2014c3da23820bc7e9a9fcc026247d89d68656f",
-      "https://abcresearchalert.com/2018/8/": "03383b3dbf8d689c8ce5556a1f397e014e0ac3f5a0d1bc3e8125cd89730e623e",
-      "https://abcresearchalert.com/2018/9/": "a98c1e8c57e0b3e0851e9e5b569cb6eecf31b6ebea32c4f935ca0b463578e8ec",
-      "https://abcresearchalert.com/2019/1/": "7eb0c2e95715c1124cad6d622a5c46e2d57dbe584b5c72196b3fa253cc3780f5",
-      "https://abcresearchalert.com/2019/10/": "f0c27f03a93c45464e03867c1ede8c6a237f5304840b3175f74a080433f9c22e",
-      "https://abcresearchalert.com/2019/11/": "1b7dc64854506b87aa3d83173d3ab441acac3e6bbe296687f469898d59acf507",
-      "https://abcresearchalert.com/2019/12/": "f14f53a7f5cda4650c1803140ee3a79a36c055183959f9c6749724a9309f5822",
-      "https://abcresearchalert.com/2019/13/": "7da14881784c92c06b60e877c4b0b84ba97bce78e822e25041f361d1be771351",
-      "https://abcresearchalert.com/2019/14/": "5abd7cbf1d33806a3c83eb45a45298ef798bc2ed5b64599d4e22a24ed3d4e27b",
-      "https://abcresearchalert.com/2019/15/": "3b5b06f7f89b1e0c2b3b5ed72c9b450f4674beeaab6c0bae34b653dd033fd471",
-      "https://abcresearchalert.com/2019/16/": "1b0ce3a373de13fa7c07eabc780fc02b56b35e188d79431d958cd0f68dca2d76",
-      "https://abcresearchalert.com/2019/17/": "b9081a1e7db98eb608f707101d1fca1a30218eeec3658c302575457d350683b3",
-      "https://abcresearchalert.com/2019/18/": "f5b988b03d4f9f54c6391587fc9c904431418e1797ce8d2b085ed5369b249fbe",
-      "https://abcresearchalert.com/2019/19/": "c7d7f9236fbc432266850b2c2708f6369e7e6c1231edf561e75abe60f2b91ba6",
-      "https://abcresearchalert.com/2019/2/": "fd068c863edc51f2fbe070f9461990132d0b2675b4e8fa65269c4fa27108a3d0",
-      "https://abcresearchalert.com/2019/20/": "4263fa38fe60b40c32eb33c46e5859d9cf8578f4ef5aee8824c0d1bbb7e6d675",
-      "https://abcresearchalert.com/2019/21/": "c1f2d073eddb930857fe1a9b86c1b0e1315f1bd91600a1a892462f606056904d",
-      "https://abcresearchalert.com/2019/22/": "3677c5be330029b239fdb553c9669c66a50f6971ba700c59da204f1bd7ba196d",
-      "https://abcresearchalert.com/2019/23/": "62ce8db331818dd9e38ab6b664f7182d8c2e4171669e0e603af7347c3b612ca9",
-      "https://abcresearchalert.com/2019/24/": "536f4bdf8ed5bd8b395689e4958f858138ec381501049ee7e89ca002f18604e2",
-      "https://abcresearchalert.com/2019/25/": "931c6b05179e681a2a68c5e0c3b9d30108dea921aa3945e229496d6526a184ce",
-      "https://abcresearchalert.com/2019/26/": "08c7dd86e6581b9e88e93af5bc86a3443410f84f30dc04a10a456b96fc5ce30e",
-      "https://abcresearchalert.com/2019/3/": "d0a80f28b36214103c3305cf5c5aafec1f5d05d1540b2432b57cb97aabe2ffc8",
-      "https://abcresearchalert.com/2019/4/": "3590ad69122ce6b75bed6f9839d3bd425ceed1d20a5106f5e0f75472a117fb85",
-      "https://abcresearchalert.com/2019/5/": "d3496c55eed9ae1d9048f2c6d5adc2d271f74a8d3791a3405656c9df7817966b",
-      "https://abcresearchalert.com/2019/6/": "f226dababffee85e7014250d5821742626b67433968dbd071d35242e03facc16",
-      "https://abcresearchalert.com/2019/7/": "32719589a5eb1b6347124e3760dddc28dd750877b0a8377745b2ce24af96a2ea",
-      "https://abcresearchalert.com/2019/8/": "06637e600bbf98e81b87c68f29c0f56e6a2e724133be3f93bb9b16170da6e22e",
-      "https://abcresearchalert.com/2019/9/": "afa0de6a939ad7d0e520c3e76f9c3bc28e2ac3b54303854406c0f678b3f8e20f",
-      "https://abcresearchalert.com/2020/1/": "b52caf2be54b65dac53f6cb9a2073eb8cd757c19987449a05e62ff7bb441cb33",
-      "https://abcresearchalert.com/2020/10/": "61ccbff00189eda269a6af94ccec4152981729f5e7642336d5e83ec9e8f3ac38",
-      "https://abcresearchalert.com/2020/11/": "d06aa03eb4101f59519550582d6e8a952a79c5b708e1b1068724829ffd7e6f1c",
-      "https://abcresearchalert.com/2020/12/": "e0485b458a7e397c07d908b6ccf4388b1e2c0558af8786629de7b435f9a30051",
-      "https://abcresearchalert.com/2020/13/": "832be3a5166990f24e12097907f68b684bf08799bd61ad50a04d4434cd7720b1",
-      "https://abcresearchalert.com/2020/14/": "7b82d04ddcf04c299924e592cf1cba19c11a35fb9a76b3301403bb10fc292fab",
-      "https://abcresearchalert.com/2020/2/": "43cc4e390ccc32621c0a921bbecf52dd8e958e2353cea6cb194b5ec5e15cd87f",
-      "https://abcresearchalert.com/2020/3/": "c253a10aae714de0f51f02bd5a7c7648d85dbca07120b224aca2230f3c3b046a",
-      "https://abcresearchalert.com/2020/4/": "5b9cafd3e0ff5c02121c435ba07da96a2077b6390de8dc6cdcc15937aa5bf4f7",
-      "https://abcresearchalert.com/2020/5/": "8f6858d5d67a82426dd03326aef73ef615dfa4256cb3c04cf749687af505c385",
-      "https://abcresearchalert.com/2020/6/": "1c36860787a1461782fd3de75f42e159d2979c19fd54595283630fac83cd34b1",
-      "https://abcresearchalert.com/2020/7/": "e06faf4a9aba81e453d4b44fc7bdd7c3941dababca0f584711566c9a00defdf7",
-      "https://abcresearchalert.com/2020/8/": "71ce6e405499713a2a5a01838ff22434262db5c7d38875a7a29d5fba5e5ee38d",
-      "https://abcresearchalert.com/2020/9/": "ea77ddd2acd7f8677c65e4ed676080df23c1316475fb1079e1298b36338f3891",
-      "https://abcresearchalert.com/2021/1/": "ba4eed08f25dd522ebd8981f41a6306cfc027bfe67c2a924e9e2fb82a5b8c6a6",
-      "https://abcresearchalert.com/2021/10/": "392493d7e22cc501c0d51d890bb6a3d671a4d00b0b8ff2ab1687dbf4a4b922a5",
-      "https://abcresearchalert.com/2021/11/": "c8c4fa3578d6d5efcc21b2ee874b9521b14dc3211bdd187a635f3f90efa8c1f2",
-      "https://abcresearchalert.com/2021/2/": "1db46a6fb17fde71efcad8f1a38a7c392f3fa559dbee56ebae5aebfc110efaae",
-      "https://abcresearchalert.com/2021/3/": "958fc2f5c8ea3db3192cc2e745b9080db616933a35ea5bf33a88e99499cc64e8",
-      "https://abcresearchalert.com/2021/4/": "2287f9d3d01043b474c8a6d7c4f320f39ff19d23d7524b49983181239e640af2",
-      "https://abcresearchalert.com/2021/5/": "0d59f9240417063357dd05595ccfcc7421e2778e1ac31c6886cd4e008ecbfef0",
-      "https://abcresearchalert.com/2021/6/": "f8d6d95f4ace433f9e9d9b01a3ae44b5b9e4d166d7e6eefc3f464b723ff98157",
-      "https://abcresearchalert.com/2021/7/": "718bfab759120bdcb236c3b73cfb27da33b1d5dbe6073733314f6374f84fa096",
-      "https://abcresearchalert.com/2021/8/": "3f0527c016c7011710053516148d29f2d2e75b2d0a77b5281f15c4b983121383",
-      "https://abcresearchalert.com/2021/9/": "3fb65790cea26e33f38a4e22752acce4513c32a97f28b20339c07cfda8debaab",
-      "https://abcresearchalert.com/2022/1/": "785d0616cf556012ce4a62c1206ad7309205c9193edb539d3695b07445f15bb5",
-      "https://abcresearchalert.com/2022/10/": "951d10263ffafaf502bf04d81518e98896264ee135832fa28cc669fb8f2529c4",
-      "https://abcresearchalert.com/2022/11/": "2ef6b45aba03f60bfded4ef9df3038be4e2b24a33421ae4e1d34e2b0d72bde87",
-      "https://abcresearchalert.com/2022/12/": "7da6b167d1ae2cfee2d77b571a1b133ce6a63ecbafd64524ce24d41ac2272441",
-      "https://abcresearchalert.com/2022/13/": "8d6631c758fa7f393d3cc63cb511aa91ca34300abfd4a8acfba6780fe322caf4",
-      "https://abcresearchalert.com/2022/14/": "f85864483513b819d46e94d895011485bf752505829df74687547ed843c43bbc",
-      "https://abcresearchalert.com/2022/15/": "07ad938c2c781486f24fe9c33f4fa17f5c0adbb5198fce3d4d5c031e90327b88",
-      "https://abcresearchalert.com/2022/16/": "443c6a24bef1b8e5777518f210e39cbd7734346eb18742e023437dbd15ed47b7",
-      "https://abcresearchalert.com/2022/17/": "5eb84a55eea59e3c5b6efed55c1d3b3e1fec7f6045ed7622efe3ce91f015f96b",
-      "https://abcresearchalert.com/2022/18/": "66044d026a277f2528d1fbc2aff8525ab6b9828b73b186e0b53a3cb68333b8bd",
-      "https://abcresearchalert.com/2022/19/": "170048fcc7c630aa3119c8c4a94d80cbaa4baad8939b94f2a94543bb18496d19",
-      "https://abcresearchalert.com/2022/2/": "55bdbb6b7a71a97e57edb189ec7e6654e11e46f067f4c7890bf0888ec0e8f0a9",
-      "https://abcresearchalert.com/2022/3/": "6bc199caad614e929d9e30fc93f0d14f9a2f737daf1be7e5ee23f3336c805984",
-      "https://abcresearchalert.com/2022/4/": "d1176fc803dc400d302a22b19c7aa6bd6acfce282f5a1d27eefba042c52c26c4",
-      "https://abcresearchalert.com/2022/5/": "4d098c36a9c82c68fba909d82c4dde5abc42f61bb02567069e1916719d79c4af",
-      "https://abcresearchalert.com/2022/6/": "fed3e6c4d614c121309ff5d045688458cd409d3ed32554584df3be7e0e35358a",
-      "https://abcresearchalert.com/2022/7/": "1915bc40db48e41554675fa0f8c42bc9be514740c966348225fe3fcdeb98be17",
-      "https://abcresearchalert.com/2022/8/": "cbb29032a999cc4d0629af171ae162ceed36894d5ea5f6f4a2a0504eb199df26",
-      "https://abcresearchalert.com/2022/9/": "908f3bff49c915e76aea599d7a2e69457bf225c3b3e1b66554480a371b6dd35a",
-      "https://abcresearchalert.com/2023/1/": "8917276c72ed3d3eb149e46578c9ec3df385c0c660836cb586695ea81abac610",
-      "https://abcresearchalert.com/2023/2/": "4dff89ceafeb0b2ddc88788f9f3f3470959ef872fbf1879ede3c9b74ee3b7de7",
-      "https://abcresearchalert.com/2023/3/": "7f466b56a546f4c748347b0a6a5147c0901c9de6911e679e9128a29a846ae1a0",
-      "https://abcresearchalert.com/2023/4/": "de40b62b6526d32b44f175761cd64ffe1b512d85568384efe0213795d8ce5646",
-      "https://abcresearchalert.com/2023/5/": "3b9152691aa988bf0d5ce22689a02cd34451d2517c14cbd94623da89a6b155c2",
-      "https://abcresearchalert.com/2023/6/": "e1ef9aa562a684e07e288942b60d901584a8b49fdcdc4ba369da488190490022",
-      "https://abcresearchalert.com/2023/7/": "b2514673836e5c86d3b2814a957af81a4beacf18640f3f28f48c7d27a2618d2a",
-      "https://abcresearchalert.com/2023/8/": "5e6bcb80b27143b4241ddf5ef11bd01c21589ed231ea45dc99dac6dbe1ea97f4",
-      "https://abcresearchalert.com/2024/1/": "9e35eab47616eaa6abfd69da8553c7a94f6fde6f8dab313dbbbedf5f8cb5903d",
-      "https://abcresearchalert.com/2024/2/": "9bcabd4d0e27b1e267852180c7be7d282334a2efc16e68f2aa04c3c3af804a7e",
-      "https://abcresearchalert.com/2024/3/": "b7a5b0bcdd5716fe6841383d2000badb8388380108b7e96e37a4993a91d28f46",
-      "https://abcresearchalert.com/2024/4/": "9c89d65f71e3bc714cdcd70449157127055268a143cf46dba04f225ae0d594dc",
-      "https://abcresearchalert.com/2025/1/": "b335b788a8428314623cb5fe4b8324a2f5ec07d237607530bf4ad63969d27679",
-      "https://abcresearchalert.com/about/": "e762122996707180395cbd9ebb9589f6ed844e7c0b7213aca15fbd757acdcdc6",
-      "https://abcresearchalert.com/apc/": "ee34de672b49dfc7f9bda7e818344ca2b96f8abc39959edfc4df3dfd433f75a3",
-      "https://abcresearchalert.com/archives/": "b6f61aecf14cd9e0befe36728ca3b7c3bc67a99654f6a3e48e16b4fac489c4dc",
-      "https://abcresearchalert.com/archives/2013/": "de667a692deed2ec3073ea713a27951b0fef7625c9c021aa5a7a697395319dc5",
-      "https://abcresearchalert.com/archives/2014/": "5a1539d8b99718001d7b9042fc0517702585d768a72ed5dbb736ab22df310c58",
-      "https://abcresearchalert.com/archives/2015/": "2b99db09eb9b25b60ec5eb43afa9e3a79b60aed75c32e83b86196a5ccd377db7",
-      "https://abcresearchalert.com/archives/2016/": "f148a5602690b85edbd9fca070a3535ad0da64cd7b4e9d41e9b72201838ea46c",
-      "https://abcresearchalert.com/archives/2017/": "4449d0b07cde45f8d49f9f5f575afed556fd2310321646214b4d8da70c2280bd",
-      "https://abcresearchalert.com/archives/2018/": "f969e4de630dfcf3f5248b20ba9946721dda2a2bdfc53b0ed35b3b17751e759c",
-      "https://abcresearchalert.com/archives/2019/": "0d1ba9b6ce4231ea86fe10707b1c82393ba1071ebf8de4986e43a3a6019012fb",
-      "https://abcresearchalert.com/archives/2020/": "a3ec39eaa4f95bd9d3c611ab0a40d6743b2319ea865e032d637c22e18d305826",
-      "https://abcresearchalert.com/archives/2021/": "1d70d58fb6910ed8eee8afc1993be3ce994d10d85ed8ac8aa31964979e553483",
-      "https://abcresearchalert.com/archives/2022/": "772eb79cb9da830e86a7dc9d63c6f7b04d19ac82e62bb89ad44f9b3235fedb4f",
-      "https://abcresearchalert.com/archives/2023/": "7f265e83c4b27619f28a80f271ed9d34ca412f53ebff09ff714d25358bf6b4d8",
-      "https://abcresearchalert.com/archives/2024/": "b6929ab06c769ab3abf63d188cab6db75a8ec96f7a95f46c63e21a683dc2fa28",
-      "https://abcresearchalert.com/archives/2025/": "fa7e566cc43153b09610711a534ba8e40e5973fdac539c974243d3a793be5833",
-      "https://abcresearchalert.com/contact/": "1cee5d45610824dfdeb35df91370c009593d99ebf525c4ddc842c87be7829dd9",
-      "https://abcresearchalert.com/copyright/": "0edb109e743ce8482a30c3294928b2913dba99aeafca86229d7990220da7bd6e",
-      "https://abcresearchalert.com/editors/": "1ffdf71992fbb00aa96a17917a14aefb8c6393405f877ccf71525f6626e34d7c",
-      "https://abcresearchalert.com/ethics/": "be1656585a1a67b05eedf58f07d9920fd74a9ed5858b1610ccf5e538561457f4",
-      "https://abcresearchalert.com/faq/": "91ec775f3bc7870719bcdda78a55ca0a2460bfef8fa5021e1dcf009ee4d681c3",
-      "https://abcresearchalert.com/issue/view/102/": "71339abeb13d04e45687a3270aa71cd3493d5ba42a73aafe0e06921e121ed52d",
-      "https://abcresearchalert.com/issue/view/106/": "3bea2e359ef200b13e230ade000b3db446e3ba2f5464799be434498c6588d85e",
-      "https://abcresearchalert.com/issue/view/107/": "c90dde6c5cbbfe5951e93bd2aae57ed0eee7307c681ee81898a8f0bc54b1e6cc",
-      "https://abcresearchalert.com/issue/view/110/": "0f96a7b0157b2ee275522035fb723309c69098c5f299edb1b3e2c4ce09346123",
-      "https://abcresearchalert.com/issue/view/113/": "f30ee28eda36c37420cde164bdad4a636eb886e645939e44e5d102f9e5c03d39",
-      "https://abcresearchalert.com/issue/view/116/": "396f26420f7981d70e380cf6d043b1755926c49a5fceb52708cd0357f9af9d88",
-      "https://abcresearchalert.com/issue/view/119/": "1ea352adab37a86372f7e89ae26fb9cdc8b5a51f7ec4e6587bd7df08daf37fc0",
-      "https://abcresearchalert.com/issue/view/120/": "ae7517ee9f4cabb4c1bb54752e7a3624e194031de7244223eb43078d8995955b",
-      "https://abcresearchalert.com/issue/view/121/": "4ec96e4df1d7e2117cdb3c9a32541d28f6061762614f76d18cad684f5fc0f960",
-      "https://abcresearchalert.com/issue/view/122/": "b63920958212595314ba1d3984e47e32ec366a48585a17d0f988bbbb67a47371",
-      "https://abcresearchalert.com/issue/view/123/": "6f0726a9349a2d427cf589e72e8f32cd0cdbb0f9fe620795aae9fa8d0190fafc",
-      "https://abcresearchalert.com/issue/view/124/": "2c786be48c8d88eff8ebe8b5d5da621f0dbec36c34c6504e68955235c399ee2e",
-      "https://abcresearchalert.com/issue/view/42/": "0c1f2a7449e190797815f59d21a047387285584c7e757e6bca911f1968f0ad15",
-      "https://abcresearchalert.com/issue/view/43/": "71bd27ea092584e340bfbdaa958122114601611f1c5de5b9ade5164da8aa26ba",
-      "https://abcresearchalert.com/issue/view/44/": "b11ce0dde4cfe59ccbaf7c9225cbf28dbe731b2a4f4d449ae8afd8e688df9635",
-      "https://abcresearchalert.com/issue/view/45/": "fdd4b799abe4e35325bcf2dcd24cd5d1f26b529762bc726103aa8671c33b38b9",
-      "https://abcresearchalert.com/issue/view/46/": "a86c0a85dc7f6aebf55a73144d8d7b14a0e76464fdb2c7717417bfcff02e2acc",
-      "https://abcresearchalert.com/issue/view/47/": "d78804e6df885be1d0a0f1a1490c437fc9aab79f56d1cbaea47c9ee345722a96",
-      "https://abcresearchalert.com/issue/view/48/": "dd3093045dd648c27f4261395679f2f529dee239cd72780aeee9dbc3c970fb9c",
-      "https://abcresearchalert.com/issue/view/49/": "5566fa028e038b76025c93780383d03ba1c43d14ba88b427b73e0b005244ccaa",
-      "https://abcresearchalert.com/issue/view/50/": "0b3e3bf9140c1a4e30fdfeca0973a6e68f25d76b9968aabf4b9a647a778d3692",
-      "https://abcresearchalert.com/issue/view/51/": "70504a64bb2b6e6fa04bc71f13ddd0c4ac40a383d3df71011e2a0bda019bcaac",
-      "https://abcresearchalert.com/issue/view/52/": "2f7ec1278345420118bfa7ef931b685149233f846a0af61291fabdff8670f554",
-      "https://abcresearchalert.com/issue/view/53/": "ff7e6ed007a367494d9af8900d7528429549a3833ec53dec062a23fb8803905f",
-      "https://abcresearchalert.com/issue/view/54/": "3f74ef76c8811ce8ac916e47420f10ad5a2305c16f986c4e84c9e5c3b9691b4d",
-      "https://abcresearchalert.com/issue/view/55/": "9918378bf0a1fbdcda4b6ed0595637b8e54037f63fa5a89e7c511b57412c78e7",
-      "https://abcresearchalert.com/issue/view/56/": "96e5b66ca8b576d1c1524483c4c742e007bed0963d2b61eec2571dc4da346bcf",
-      "https://abcresearchalert.com/issue/view/57/": "51b6067a6c746483f7ec66f2ba5825055c445c9a234e7186195f058258b7ae61",
-      "https://abcresearchalert.com/issue/view/58/": "a28efcdfd1205129df95a09ec0d4b304a34a81c65dba9deaed2a04f31c5bc407",
-      "https://abcresearchalert.com/issue/view/59/": "85bd4132ef47ce2321e39a59771a0601fdd4fe8381527541e2bae8ed55e2134b",
-      "https://abcresearchalert.com/issue/view/60/": "64da7824600b99345bdf33e1353b45b722b35399e43eca0088dca6d3ed906983",
-      "https://abcresearchalert.com/issue/view/61/": "7458b3bb2516fb737345746c1047d147c33a143ebd3fe5bab2c3f677f7571789",
-      "https://abcresearchalert.com/issue/view/62/": "b69008f8dcc9978f5fdd36befcbe78b7bb459ea5261c0b1456ffdf66abcf66b5",
-      "https://abcresearchalert.com/issue/view/64/": "20b197f63538e636427e981acacb3e671ea5dc19ac5bb43d8ed48f35f1b69229",
-      "https://abcresearchalert.com/issue/view/65/": "4e3e0359b635da4bb6a1318de387ec65507c1a9107108e7a0892f1e86b0640d2",
-      "https://abcresearchalert.com/issue/view/66/": "1dd189436df5adfa85f0c93b5b9b92ffa7c1521391bb68f40f42090e26db3d62",
-      "https://abcresearchalert.com/issue/view/96/": "91a74c6f9358ca6292787a669b97fb3637548efdcda5c7d72c336abf6736aa13",
-      "https://abcresearchalert.com/preservation/": "2191de5b08218ff296abd65e0ca1daf6b3a1731cd2f9ddfd8f0ba1310f0a3d73",
-      "https://abcresearchalert.com/privacy/": "9dc8622e62dd729c70d2832d2350d39116f24e2334115b32503a63c6309cc37a",
-      "https://abcresearchalert.com/retractions/": "5bc98bef3c5c38d7aa9343f9c55d67e4867915fc72907a86e1496c38757f88b9",
-      "https://abcresearchalert.com/submissions/": "7ac3fcf94f563d3b753a8a0cac33959c6146bba6aa72e70528b9d618fb18ec0e",
-      "https://abcresearchalert.com/thesis/": "d4338cbefb6ba0f28da0f1164f1b077a0d0821f93a7cd627e7a30b45f06299f1"
+      "https://abcresearchalert.com/": "19063934ee9f6df5ccfdb3a36aa374bfed4ef13f0e3b3bf39cdfe7406482dbbb",
+      "https://abcresearchalert.com/2013/1/": "f8a86518719981a2c169366db47343a0a664ee4359ab0362bae0609581fa811e",
+      "https://abcresearchalert.com/2013/2/": "4843ff8f9c17a9a494b3ed6dc2991e600d0e59f05e80a56f349a99a7b1ae93a6",
+      "https://abcresearchalert.com/2013/3/": "0917d95c0978df8b565901adb1602a807df09fbcb800b001aa2a7eda689510d9",
+      "https://abcresearchalert.com/2013/4/": "1876152140ad0aaa4795b17cfe9768c855c41fff07cdc3522fbd801764c7970b",
+      "https://abcresearchalert.com/2013/5/": "d8a43a6c5fd54c65c895fd9e3782742384450038bd46d706469ab7c853f1c535",
+      "https://abcresearchalert.com/2013/6/": "06d9f581c218dac1e51dd38bca045ba09a2988d4b0379595fe3f7d7092d6493c",
+      "https://abcresearchalert.com/2013/7/": "7a63e2f16d8b1e3d1f01dbfb5fce3c32c5dfa55a661f753026a190aacb6280ed",
+      "https://abcresearchalert.com/2013/8/": "48e419b9b46ad0313b791582949ba77bd20e7be174a8b7af512ee0858f72398e",
+      "https://abcresearchalert.com/2013/9/": "1af8129f7a1aa1ed2a46264862d74c411345f8fa653099ebbf254aeaced362a2",
+      "https://abcresearchalert.com/2014/1/": "322c9640bee1950214f79d502facbe5aef46592fed09d54fc988471a8eaab7e3",
+      "https://abcresearchalert.com/2014/2/": "c4b7900d21120e27be37e28e0b74d6bf075191414b18a7b905e7c14f79bb7206",
+      "https://abcresearchalert.com/2014/3/": "0c89fc40263b105550d4d2e1a79b5ce94f36487c83a6aaae7f627eeec2f92e73",
+      "https://abcresearchalert.com/2014/4/": "9f44344e2bf0bd6792ef78bd5912e1f0d979132460f77c6caf60fa9e5f69259d",
+      "https://abcresearchalert.com/2014/5/": "2ac72bf1085999edea5bc5cb0e50e3f271f507741840048a645775b94cf59c91",
+      "https://abcresearchalert.com/2014/6/": "c015102a4115eb076c6d8f60c7da14644ef991488a3d0a39567c2682ec801edb",
+      "https://abcresearchalert.com/2014/7/": "12cd4fd5c6d3730b467de0cb622500216b2abbb9d5509bc95f2da748653a15b5",
+      "https://abcresearchalert.com/2014/8/": "2802b46ca6721c71a5ea625b0407fb67faa373b904363ddab8eca5e4acc197f3",
+      "https://abcresearchalert.com/2014/9/": "eef291852cbc64298aecd4b8f3609c23706d4a68236d864604b87c5ad1ae5214",
+      "https://abcresearchalert.com/2015/1/": "cc64319372d083ba354ecf19d016b702e3602912cc903f65bf48a9c5abd2ea44",
+      "https://abcresearchalert.com/2015/2/": "e5514f5733b644807d459129d97e6770214e2c8637c24d20ca6acf55b7a70a92",
+      "https://abcresearchalert.com/2015/3/": "63533bf26b61a91b0972febac131b0410fe25a436572bc9f41f799067b47931a",
+      "https://abcresearchalert.com/2015/4/": "fe856ed5dd09bb14439f5f32e2f818d0dd1efbdc642185cd6b220de5b5e72153",
+      "https://abcresearchalert.com/2015/5/": "4adf100606d8382fede70489d9dfdf6fdd1f51c3c7ec71f022c2e6d51d9a9cbe",
+      "https://abcresearchalert.com/2015/6/": "c39f07e087c3b6df4a59b90418c9f9b505397f77bcfdead0b4d91f24972ab55d",
+      "https://abcresearchalert.com/2015/7/": "3ccaf81f22b7fb2c9d891dbcf7c965097a82ef91188993661c8755537f0fef71",
+      "https://abcresearchalert.com/2015/8/": "7801ffdb428acd0670d66bb898fbef4d97c3f67b7f9f23d4e9e68bbb32b906ea",
+      "https://abcresearchalert.com/2015/9/": "331368ccdf18a2f62aaad4c23f3d57cb971c6f36670dbaab16ee4ee6b1cc17cf",
+      "https://abcresearchalert.com/2016/1/": "d109fcd9e17297afedfef9d10d5618dbbfa4532e6d40ab547fc0caf07d5087ec",
+      "https://abcresearchalert.com/2016/10/": "463e2c142fbedf29d64d6acb4e6b6bb7ea8655d720622283bde2357f16469e74",
+      "https://abcresearchalert.com/2016/2/": "61fbbfbeb9c1803181e03d3fcaf0b41bc650d2362b1dd5ca00b368745c7de7e8",
+      "https://abcresearchalert.com/2016/3/": "a7f88517cb1daaf87aacfcaaaeea4c11c17d88c0447bae0b3765feb04ccf403f",
+      "https://abcresearchalert.com/2016/4/": "f06ac8a99a0563dd542e29151df0538e14c9907824ade369a9ec6a71a1e52f8e",
+      "https://abcresearchalert.com/2016/5/": "96a0e948d7dfbf1d4b020bfad863d987b452348ff7f8775f261fac8094e083f4",
+      "https://abcresearchalert.com/2016/6/": "f728fe67d395b047ea5d37aa8c0eaa68048feb3df9154c633d7e3c8238922def",
+      "https://abcresearchalert.com/2016/7/": "34c569631f11af97f5f6c2060d2d355e3c3b5bb33c016162a24dc93d2d93149f",
+      "https://abcresearchalert.com/2016/8/": "cd6836fd24f81bfdc9094764309e3b64373063b9fc55006edb41df8f7cd73114",
+      "https://abcresearchalert.com/2016/9/": "0f69a7174a911059afdff08867a2b98916eebfc7bde5d57c61b43d3a6f7247ed",
+      "https://abcresearchalert.com/2017/1/": "e4bf9951c25c032a076c980db7614982c923782f11b96a45918231fa4d1c9749",
+      "https://abcresearchalert.com/2017/10/": "cfba12e881967f8061f5cdd33f26725cdb7f18c2277305dcccc5013351dc33a8",
+      "https://abcresearchalert.com/2017/11/": "4df87a65fed9a89cfecd61cfa7d4d7c570296a1f31805e8ab1fb7a6c0f3c36ed",
+      "https://abcresearchalert.com/2017/12/": "0ffaa36bba004c8b71e9e7dd17e812ca181b42a504e0d2794f59747e4e7d2c6b",
+      "https://abcresearchalert.com/2017/13/": "cdd29077d9911b13d85f3d51b08924ad532a8cb2fd2a6aac1a1778fae1cb7e51",
+      "https://abcresearchalert.com/2017/2/": "1ea01392ea21b391e6d811ff2a2dc813b36a1496affc4860a79b35eef894aee7",
+      "https://abcresearchalert.com/2017/3/": "97a1b05bbef3d5d7e2c393b77dc460f3285630ba4876f977a02f204725860ff8",
+      "https://abcresearchalert.com/2017/4/": "4bce6632876ae0cb8b7b4077b25354e72f3b8564922e2ad1ea624d16c0c1d017",
+      "https://abcresearchalert.com/2017/5/": "95f40276729c0a3e6ebaaa608c6dd22ff359dfd7753bb3aacd4d017a692e47bd",
+      "https://abcresearchalert.com/2017/6/": "34c246e3f1da7849a95120ba86d5d8d20a1e889a72504553151b8306bbba139d",
+      "https://abcresearchalert.com/2017/7/": "ebc05b6c61d14374b8a280a94a2676b451029d7ca7b58bf4dba293c5a54f61ae",
+      "https://abcresearchalert.com/2017/8/": "1a469c87dfa0c2fce132b12e6b430a3c7ea6829fe7141d9252fe9e16117f0dce",
+      "https://abcresearchalert.com/2017/9/": "8a080f356b1cfe5c53eb6ed4904567b5650fdbc762045b52882af1f60610e477",
+      "https://abcresearchalert.com/2018/1/": "7c11387ffd3744bdeb4f8bedf1a2540ff2e47355de49e4c3891cff7ec38a70df",
+      "https://abcresearchalert.com/2018/10/": "4e468693ae09812be1e07822ffe8ef07bec39069252f8c394d98aa7b6e04a47a",
+      "https://abcresearchalert.com/2018/11/": "ddc9040d8255eb74cc832bd7cc3422a4ca14023a968e86ed27dab86377432a2b",
+      "https://abcresearchalert.com/2018/12/": "c5d7e044abac56a3bd5a1c9f153dd6d89ffc013d8f9f6f82c7630de9efe1f217",
+      "https://abcresearchalert.com/2018/13/": "f837f13313e0191d4d916098a8cca1ffbc9ec512a7df34d4104bcc7c99852ec0",
+      "https://abcresearchalert.com/2018/14/": "604dd9b98d3a3d4c961cb90eeb7d398ee112a0be4339ae79431a17e51de5d0f0",
+      "https://abcresearchalert.com/2018/15/": "3a326691a6527a4a2a69c9b0f1d6cd00b81c5cc6164483ac008a564c69839fba",
+      "https://abcresearchalert.com/2018/16/": "17e4cbd31acdee0092c051243811a86077334e9f05dc6d5d25e2d5df3dd68f76",
+      "https://abcresearchalert.com/2018/17/": "36ff6e375ea64446359bfdd6910efb5b3fbda70c980fe5400898cdd3a6b66c2d",
+      "https://abcresearchalert.com/2018/18/": "a8ce2dd3a279cdb682174d5dea72064323261096e06c895643a74460c1e8bcd0",
+      "https://abcresearchalert.com/2018/19/": "ddea6103dc68cb0ef0a4db275d8f60227153b58aca63367af2b45a20f471579f",
+      "https://abcresearchalert.com/2018/2/": "e28bbfeddca4ae979f91e6a94d7768061a56a3d99706a281ce164cdb20d9c590",
+      "https://abcresearchalert.com/2018/20/": "46d75122ce1048480805f8a7e08203d31295733d76676fb0748517fefc8547c0",
+      "https://abcresearchalert.com/2018/21/": "de6cadd0083160a960389e68bf4d2473a1d8161a4aca712403d009c758cf34e2",
+      "https://abcresearchalert.com/2018/3/": "c0b4e7aaeb6ecf0348f1c6d2ddfc693d61ea314ea37ab3b37c5dbd2bb3a9a946",
+      "https://abcresearchalert.com/2018/4/": "1d9928be3e66b2f08265f3e568c941d12ce3be8edf35de62a7b4d575f63a4199",
+      "https://abcresearchalert.com/2018/5/": "e22ac3d462c56f47d35e5195ae10e1d408b85220971cb716c212c2facabc7934",
+      "https://abcresearchalert.com/2018/6/": "06d990445a0899108e8dd377c047e1b532372b712ae46ae8c4831e1426716951",
+      "https://abcresearchalert.com/2018/7/": "9d1ac482209a8b4a0aedbec81fff1c3542aebfddf91dff96294fe1f912788fa3",
+      "https://abcresearchalert.com/2018/8/": "ea0d04e1d8b8b39385e4c40aef4c49fe2faae0d0372a57fe5a2162a01838268d",
+      "https://abcresearchalert.com/2018/9/": "c690c915820b43ac43f5ce5180434d82390bde8b7d60ea6648c88380befb9156",
+      "https://abcresearchalert.com/2019/1/": "2d0c5e6c33d770713765b54f010a711eaa5f97be4ffe3a20efa512e9424d9a84",
+      "https://abcresearchalert.com/2019/10/": "0069143ce3be6cee5a9deef46a9aaae12a43d4788d7252471eb01a5897b3dc9c",
+      "https://abcresearchalert.com/2019/11/": "acb90c1b947126ed695f95a4ebdf6a4819ef6ccd97763f9ad0e38c89461b9812",
+      "https://abcresearchalert.com/2019/12/": "3aa4d000a958293900b6070810274504a83d905648347ba7c604d864166627d2",
+      "https://abcresearchalert.com/2019/13/": "3180480ad5e1419008eeddcb195eee261e7efb73bf9a961f51600a52f3e845ec",
+      "https://abcresearchalert.com/2019/14/": "fc48d3b42d52b24e2f329afa6bd60a9d72a906c52a82422e2a1695ad54956254",
+      "https://abcresearchalert.com/2019/15/": "0dfaaa4e512fc959218d8f9b874d8f0f71503db56565ba8c7045bc1e57869a1c",
+      "https://abcresearchalert.com/2019/16/": "e6ed13d5215a88bfcbee9358728367609b1e69dc1c2a7ff2c31d652fc6201f83",
+      "https://abcresearchalert.com/2019/17/": "a8f9f4b00720dc84b45e4f61ed3fa78b1709bec024bf6e591e7a98f2785849d9",
+      "https://abcresearchalert.com/2019/18/": "d5a29dd2d751563a21467d0bb8bbbc3bb0495d86c261986e5701be1e565119d5",
+      "https://abcresearchalert.com/2019/19/": "dfeac57f936836a2437aa50c08a06dadcabf7fb34da65a383a6d97e15c6a313b",
+      "https://abcresearchalert.com/2019/2/": "4890e1836ee31030609aeb153c28249f42c1c30a25dd5544c9051d03c6c4c7ad",
+      "https://abcresearchalert.com/2019/20/": "5d8cfa9ad019dd13334f46988f10e56fb82f087d81dc837ae353c1f56ba74bc5",
+      "https://abcresearchalert.com/2019/21/": "09a503cc9c3f82e4b02cb16843e8f01f33d90f13ea59a31d496a7c0d074a280c",
+      "https://abcresearchalert.com/2019/22/": "9d8e6b177a0d8ca135a3301055032251310b2176f09d1d355003c2a0a969c75e",
+      "https://abcresearchalert.com/2019/23/": "9af72aa1759f378e948f4f54b40efd4a66c137f27483597932eafb4f82f86f72",
+      "https://abcresearchalert.com/2019/24/": "93f818031ec2a254679227b19bb89b4cb6b054338cfa87a6335568a3a454acab",
+      "https://abcresearchalert.com/2019/25/": "07978203bd387464a06cdf2e12ef110218419c44a7d45c6285813056c35518b1",
+      "https://abcresearchalert.com/2019/26/": "6e7e566f718a4060b9139b61e9c238fbf62387f398594f4b0dde2e714cf1c4ac",
+      "https://abcresearchalert.com/2019/3/": "b6643d22e209d1ff7b61565837d73a88fabcc4185ac95de8680a71b0a4e9d136",
+      "https://abcresearchalert.com/2019/4/": "279b2a9232570eff133122495ab5fc693f9f54f26cf48a9e2ad2412b9a08381d",
+      "https://abcresearchalert.com/2019/5/": "2e17f63ca18ae1cd47a0a715d5936e795ad47fa0177423a7779d4f235f87ac2d",
+      "https://abcresearchalert.com/2019/6/": "6ac98d019f3a354066f6552b5851a7d23de463058a588f3cd05df458b9a0a773",
+      "https://abcresearchalert.com/2019/7/": "7887c45017e47d83cc7e129c5c24d3a955cef5e8031aa0bee72ec65d4884808b",
+      "https://abcresearchalert.com/2019/8/": "7b147cb290d626bfeeacf08da3c96cb2d948ce065c399b38b3731c85d3a73599",
+      "https://abcresearchalert.com/2019/9/": "f6a30f873084ace76260a681b300d4641cc33f4a8347d6022b390c4f8cf0c2b0",
+      "https://abcresearchalert.com/2020/1/": "0f580f3e59af3b3cd6177c28c4231ba9eb82ed791952d8c38050c67ee334f0ee",
+      "https://abcresearchalert.com/2020/10/": "629f1207663d072dfa2ebd8a2d3da90b6c0b7aa6b2ddce19ea921405613c4850",
+      "https://abcresearchalert.com/2020/11/": "0cf89706f2f91c43c78ab9d063adaf1136c906f96fab172521d4451cddd80b2a",
+      "https://abcresearchalert.com/2020/12/": "7031370a81e35c3bc926c21497cbddfc5cbbcc64dfe48f0b0f6f4be3276a2929",
+      "https://abcresearchalert.com/2020/13/": "815a2cdaf03487440a6d5c00d3137e1de2adae8179d56a144949c8e1b717b3a4",
+      "https://abcresearchalert.com/2020/14/": "48c214d620c33e901267baf03150b62d38cdbd391a5027e434fe6b0d7bc78a2a",
+      "https://abcresearchalert.com/2020/2/": "4f8374d460186b7982be063f828278f55018f90b332763784be37f130f05b44f",
+      "https://abcresearchalert.com/2020/3/": "bf0b43a7d9d7d11a0370fc4b9f4f8d9b7df6c6c5a00013082771b15e82a33d59",
+      "https://abcresearchalert.com/2020/4/": "bc0d9c957d59c5a3448c078a8fb6c0316c2f0fb9235911a65ba57704fc56d3c5",
+      "https://abcresearchalert.com/2020/5/": "9f13bcb72875cd6bea7f0b29b0056a0a1dfa0ab2c91cf6602aa674748b31f38b",
+      "https://abcresearchalert.com/2020/6/": "89cf017e55acd34fb51015b44ac62efb28d9c876f252068b527ef7f1ff06afdf",
+      "https://abcresearchalert.com/2020/7/": "a348adb329705c31084acd8fbc1a46393447e91cfbe14ca780b645f77b0fcbad",
+      "https://abcresearchalert.com/2020/8/": "a9e81f5bb35bb7771f61ddf2b88e4704485fffa15817b9ae5d25bf1e0729db8a",
+      "https://abcresearchalert.com/2020/9/": "a384b3c3bde3fd9c2d76467200d065a1673b8392451b114cebec4deae87d15cf",
+      "https://abcresearchalert.com/2021/1/": "98342d1b3ad1f6139b8d3e7288d069030c49aada8a1313ef34d0dea299718152",
+      "https://abcresearchalert.com/2021/10/": "36da3c7c9771380308c9e4ed16820dbcba8df68131819dc72a063bd66b74775b",
+      "https://abcresearchalert.com/2021/11/": "2dc088a00e345c9e2bb448c7b981e9f2e03fe3c63d898b28e71506bcfc1c7efa",
+      "https://abcresearchalert.com/2021/2/": "8677c62478897df0c5d10bb510fd360edea7a2fab802aaa27a8b7cb7399134e3",
+      "https://abcresearchalert.com/2021/3/": "26d39bd0afac0df4741e827a42c0b06794cc4922e468525da76bd6c1f41a532f",
+      "https://abcresearchalert.com/2021/4/": "3ad45faaeadc69f8acf9ccb433ec84c2889d8f19a8b38320ba53c720baecb0b4",
+      "https://abcresearchalert.com/2021/5/": "8f0910004b31fbf7c76f9e95fa041b11a6b61d374e3fab7c751ef5992477f9de",
+      "https://abcresearchalert.com/2021/6/": "f565f401bd483ce8fbb73306d9d6e71b138bce4e91801a76ae71a8e3948d1a7d",
+      "https://abcresearchalert.com/2021/7/": "e415665f2095c1e814224a459cd95d50e6f7f5233c37cd0ccfb83a1b406a5e90",
+      "https://abcresearchalert.com/2021/8/": "b648811c95e57570d1c92144e566600934451916bc6ed55f94b399feb8bd249c",
+      "https://abcresearchalert.com/2021/9/": "cb6a5db4ad2ab4a588510969895b9c83482814c2ffcd5ab4b906f19e3dcbf9f3",
+      "https://abcresearchalert.com/2022/1/": "10f5b973c2c293acfc20cfaac5b429585b85d80a9b9cad773d464462ead4b833",
+      "https://abcresearchalert.com/2022/10/": "60af5f763986ae4b0452e60b828972fb60c5e8ba0eec648b1d195b255a963a22",
+      "https://abcresearchalert.com/2022/11/": "ee2644a8ac2a2afafcbe50210b7fdb31e97a8444593ee17690bbfee2c77a0ef7",
+      "https://abcresearchalert.com/2022/12/": "e8ab70a19de7d24b9a1d4e734115e1c11b74bdb19bade249525b7723b7cec9b5",
+      "https://abcresearchalert.com/2022/13/": "ea476d97ec21f234e1a3123e1ecc8d83229aae137efce6aa66f1451ac2e5444f",
+      "https://abcresearchalert.com/2022/14/": "b4bf455b127f34a42d83860bb27449c62b74b6cd262a1a51ebf659d1187ba98d",
+      "https://abcresearchalert.com/2022/15/": "1e6b965c3fce4f53525f816717eb4bf2887b91856a2bc5a8052b3180319526a9",
+      "https://abcresearchalert.com/2022/16/": "844d9746e63ba4863080fb34e294ee15622b7d785ef78da6424f7a0168fdec5b",
+      "https://abcresearchalert.com/2022/17/": "41759ae7cd82dbfb05178178030b1b922d160a9dd478040fbcfa7e71eb64d63a",
+      "https://abcresearchalert.com/2022/18/": "4b1c623db3baff2a23bac55535200cb3734d44a206f959b593633b761d6cdf97",
+      "https://abcresearchalert.com/2022/19/": "6505eba454b557b52990d12349b02c572304a392541746cb6dfde2ed0ba1a2aa",
+      "https://abcresearchalert.com/2022/2/": "cd055a528074317ca56d505d315183325ef31db066200d2061136471bcdcb0ba",
+      "https://abcresearchalert.com/2022/3/": "5228786ca4b874d7e8413e34c2f57307c4e22440e5ae4f1dda149507e1bb2ba6",
+      "https://abcresearchalert.com/2022/4/": "af35d54f32406c024244283a3b8ff5c2e80c186b98413de8d69f1f5a31f2dc87",
+      "https://abcresearchalert.com/2022/5/": "250baa3cc1d12e690320bae0f853041eba8d65e62930aca5389e0930ac6d25de",
+      "https://abcresearchalert.com/2022/6/": "efa49a26ebbd9a1c9df5897dffb53b77469a9a7062862a971de14de5b475c775",
+      "https://abcresearchalert.com/2022/7/": "acb00701790ecc1d1172bd4461aec3da62f2274800da7bfe5f1a8ec434514a5e",
+      "https://abcresearchalert.com/2022/8/": "1a1c1466e628d9e37a93edc7bbc1b255f376522878de6c73023bb84377e159bd",
+      "https://abcresearchalert.com/2022/9/": "2461660312080815345ddcb3d5125bd809bb2ace02ddf9125f176e699217cffb",
+      "https://abcresearchalert.com/2023/1/": "a6330993da22a16988db9e82d4fe7263cda717fca21a4dd9b621ee923fdf740d",
+      "https://abcresearchalert.com/2023/2/": "e231f9ef3d32231f261a24ec2037c0e9321dbead25a0dfcef7a6b50f8d86c676",
+      "https://abcresearchalert.com/2023/3/": "73eb12ad315ca8430e018cc0b17b044450c366b9d3334368ca286f96d58a6f79",
+      "https://abcresearchalert.com/2023/4/": "f960945deeb7d4e21b8239177d85ca4ae4b5761a7dee09c97bd4237f6188db94",
+      "https://abcresearchalert.com/2023/5/": "47175ba80e3bdff8da7930fc34b9c220d665554f8e221fbf5cb90a947384915a",
+      "https://abcresearchalert.com/2023/6/": "3dba53dfcebaa95c2b24276f4b8dc40d555564108f94ae0308736b19e471b0f1",
+      "https://abcresearchalert.com/2023/7/": "c90041c2d1607ec9bc915116ee6100da28f05ba4bcf3ac0fc894194265be84e2",
+      "https://abcresearchalert.com/2023/8/": "682f5976cb842cb916ad834492c4f88607fb95cb20eba864c4c478ffe9acd04e",
+      "https://abcresearchalert.com/2024/1/": "4becb4b4badb143b1b94cffc6aa93d32db6eb56324d48023ed5f3050816ca577",
+      "https://abcresearchalert.com/2024/2/": "c513adea380ea387f5d6ce89c7d4ad5bb9a11162f357542d6c10b856df5c56b5",
+      "https://abcresearchalert.com/2024/3/": "fd9409cd2f2c40ac1c20b770ef3b48084dc15306962ac60c589f146b1a777af4",
+      "https://abcresearchalert.com/2024/4/": "5c126633c3c7a62df38b8e9c6b0c4903aa1149c2bfaf6b0fba94c84e1b242690",
+      "https://abcresearchalert.com/2025/1/": "c44c6d0e898542fc3859908288e48a3535988abd0dc298797e4b3ff17a85dbb8",
+      "https://abcresearchalert.com/about/": "9aba35e8a557ee08f24db6d52655f8f88c821399193c0e16f1fa8bd11e3c5638",
+      "https://abcresearchalert.com/apc/": "6316dbbdadfd5dad1c3c868dd3882455e33b0a5ce6673db4727d56736c0967cb",
+      "https://abcresearchalert.com/archives/": "fabd66efd508c24ebf43fc09bedb84b9668241a33cb39a59586d77420df837cb",
+      "https://abcresearchalert.com/archives/2013/": "4bd1b6c2bade0d426a80ee71bfa34d6b944903c788828919a178a27fd127776e",
+      "https://abcresearchalert.com/archives/2014/": "1d300cb12789360c5daa6a0093f137e8fffae099cdd345c67cb390a7fe34ad19",
+      "https://abcresearchalert.com/archives/2015/": "8314edfeb611884ed5fedd085419b9756ca0c71fcf143daf3d9b43b4144f6110",
+      "https://abcresearchalert.com/archives/2016/": "16b009783b22383910134227fce370490f49a3135d9abf3403e49a1cf0fcc494",
+      "https://abcresearchalert.com/archives/2017/": "52041bf74ff67164d1785c8f9734787fcb81b4e860860f6770135017d176c150",
+      "https://abcresearchalert.com/archives/2018/": "1e9ddf0abb1e39c895fa87fd7fc9b0a8b59f093bb166884f16f74fea554f94de",
+      "https://abcresearchalert.com/archives/2019/": "36c07b7b2e1f27fa88e217d486d028b47b58da7c395bd01928a77ed2232082ee",
+      "https://abcresearchalert.com/archives/2020/": "59f9a97306bd3aba35fec1a9a4711b7b8927d8f2c82d2464fa98aabf51684c85",
+      "https://abcresearchalert.com/archives/2021/": "db3e5d581051d809015c75d86c34fca23c9f6e0f410536b2b17ccbc6ae28e380",
+      "https://abcresearchalert.com/archives/2022/": "705a98be9e1760ac06c8e89d0cadfa9082e756cea548b7638eebcd18ecee9afa",
+      "https://abcresearchalert.com/archives/2023/": "7085d38d648ee85e46e42a5d4de4fc68c25e70347e9ac3e5f5d7b3d59d67e280",
+      "https://abcresearchalert.com/archives/2024/": "c3e4fa3735a2755e28284c154a6c1d1dbdac55435eb2e20c367301615fd72dec",
+      "https://abcresearchalert.com/archives/2025/": "5719c28ee12f740d6934121ed85e16f4ab902f58a4817457bec636d69c22e006",
+      "https://abcresearchalert.com/contact/": "d9fb591d6c0647b0edc415f675ed51319128a2805e75b0e7acfd5a0bf9fb6f7a",
+      "https://abcresearchalert.com/copyright/": "9bae883bc66af681dd5720f489f220afd9aaddf6ff2f0924a9906dc9238e94a3",
+      "https://abcresearchalert.com/editors/": "784263700abba90ff6328045e3af686349e1894011a2a09abdf071d40a2f84be",
+      "https://abcresearchalert.com/ethics/": "6fb8e3f26b867b981422640ace846f72e58bd3fac021c362e1fb5ab59de3f0f6",
+      "https://abcresearchalert.com/faq/": "e5805d83ef08646a57b9a8d4c333c4300ae3c13598e9b9348f4a3c30cd783847",
+      "https://abcresearchalert.com/issue/view/102/": "e980431c254e8c8e4d423f1c58ec001b3587de459791700cbb422f06291b34ec",
+      "https://abcresearchalert.com/issue/view/106/": "b7b7697af7f3527c00fdc6d1206344d81677dd50ea28f9bdd09c75d5fa694794",
+      "https://abcresearchalert.com/issue/view/107/": "94cc1d7ff2809b78c6b2935762cd0fd3c2088f421b37e1c7f43378620d2873d1",
+      "https://abcresearchalert.com/issue/view/110/": "8086025fcc62f5df79554b8f242132c07d6be28b725b1dedae0b910aa4eb7a4a",
+      "https://abcresearchalert.com/issue/view/113/": "9f8c8916ffc730f68df5be48fe58b1d7fa3d17ab748cef7dae9aa523d739fbe1",
+      "https://abcresearchalert.com/issue/view/116/": "3c06d6e7dc8ac0a666c3e80ae133efa801a6a238ae269f483ac22a240273c02a",
+      "https://abcresearchalert.com/issue/view/119/": "f2bfa35fbeadbc9cbef05d13e8c95bad3b864d06865574ff51ad02b2f82f43d1",
+      "https://abcresearchalert.com/issue/view/120/": "3cd6153ddda991d38631809194a67ea16939a851e00982af944b470b6a407e2f",
+      "https://abcresearchalert.com/issue/view/121/": "e54534c141ac5ef43f35fc1e070566203e8fe1c4f2fcb2292d969773b3576900",
+      "https://abcresearchalert.com/issue/view/122/": "dd73b691300804caf65dba9ed28f5fd8ef58d791baa23cf0ffc45c6c49efdb15",
+      "https://abcresearchalert.com/issue/view/123/": "681aff71aaa1db8bd41c8165901a4f53aeb2612872597c35658ffb0fd124f250",
+      "https://abcresearchalert.com/issue/view/124/": "303d64551810942d72560a591bcd58713c367077014daed2663de1e996ecf44a",
+      "https://abcresearchalert.com/issue/view/42/": "3946f7d4a9924cf1065b31a72a58410e0ffff71b6bae178d49998ce76be89040",
+      "https://abcresearchalert.com/issue/view/43/": "d8017f9af09fed50d9836e6a8764b975776d825da5a1e3550e2a143f60e63403",
+      "https://abcresearchalert.com/issue/view/44/": "c0e56a0ae23a4c77ecee483126c8ec714a035642a7a167143fd02562735e9568",
+      "https://abcresearchalert.com/issue/view/45/": "ba84083223a2b7108f59ecdc059064858b6d4d3438fad5b1d0ddd76298715bde",
+      "https://abcresearchalert.com/issue/view/46/": "ccf696c0196560fd23e3584971df7ed1b3d6d23abf1d5e1fd5eedb051c870753",
+      "https://abcresearchalert.com/issue/view/47/": "3be6eead8bee08dfe0b7cb316feca104fa818222d2ab431506ff5fd61783b952",
+      "https://abcresearchalert.com/issue/view/48/": "f51db34c3988f4ebc8abeafb791bddedff3d9f29cc65f5ec528a9dffc28a5cbc",
+      "https://abcresearchalert.com/issue/view/49/": "b475d8a73e33ab01adb74d2525dd41788c258de4dfdd31490fff23ce9483b2d1",
+      "https://abcresearchalert.com/issue/view/50/": "24ca312790478946bceb5c2ba14ea9d39bcbb4dd5e5638766a0f89140d2ad0fc",
+      "https://abcresearchalert.com/issue/view/51/": "d395784c14228969f7d03fb18ed63053829e637844b827f2c4bd6d5ac14ab069",
+      "https://abcresearchalert.com/issue/view/52/": "775993a5d29bb88402512903804ad9b3e47965144becb1130225de997abd26ba",
+      "https://abcresearchalert.com/issue/view/53/": "2b4a2d725509b5434c2c2a56f4c505fe631ad877aedf02b1c677c62f7c06b735",
+      "https://abcresearchalert.com/issue/view/54/": "b5c65b27998c785c956f11e41642d32c880673d530d4640709cb2891a83e3456",
+      "https://abcresearchalert.com/issue/view/55/": "786370357ace0e7ddcbcba9c07576da6fc6f5181a0cd3ef3b035525ed31a99c1",
+      "https://abcresearchalert.com/issue/view/56/": "4d37672c1c1433baa26f261a5301cef06249b20d82da2f0c01444e92543d8103",
+      "https://abcresearchalert.com/issue/view/57/": "bce06de71bdb4e5e8c3d81285bb216eb08017101d2dc71daea03a21a2834c858",
+      "https://abcresearchalert.com/issue/view/58/": "54c7d82821d0b7363903b713eef51fc5081d200419871bd2f3258911a57053f5",
+      "https://abcresearchalert.com/issue/view/59/": "afbbd8a7736ea8616b9ba4ead011fdfcfd44fbd61fc791a3c2e9639c03cb9c0e",
+      "https://abcresearchalert.com/issue/view/60/": "3cbeda5ef9d66b8b235b1cb717fc0aec9d959bc80bfc881aac31bb261e4be2d8",
+      "https://abcresearchalert.com/issue/view/61/": "e480da6428b2e6c65466288da71c093b277eccfd092d367373ce3d575f95f31f",
+      "https://abcresearchalert.com/issue/view/62/": "1de4f7ab0bc4eaab69c7850af499dab140796dcf276d66f8c8be130ba79c35e2",
+      "https://abcresearchalert.com/issue/view/64/": "0064e45444647d9c265524141563ff9cc41e9478b1fb223396bb7dd124b0e44f",
+      "https://abcresearchalert.com/issue/view/65/": "96967129ae9093b3d78e5696c5054d254718d1ceb5677a953cd2a8ab41b16601",
+      "https://abcresearchalert.com/issue/view/66/": "2689ba15f4d5ee305b945c0cf363c9cfd5c2d59d84f0216b5535a2e4fd281bc2",
+      "https://abcresearchalert.com/issue/view/96/": "c8032726439d16f1fb5ec94c35b97afb556d4d01a539dacb01aa1068e5f8544c",
+      "https://abcresearchalert.com/preservation/": "c2fca0a697f12b3f2ca3b1c4c6cb00a439e812e06cc5f9f4baf6fb987dc2f8b5",
+      "https://abcresearchalert.com/privacy/": "c1058bdb863c6a9c2cca15cf16a825158f6bad0eb07d0bfaad84601b383db507",
+      "https://abcresearchalert.com/retractions/": "7bd81526c0e4c11761544130f96a7c8894509321f56736a311116b3531fec8b7",
+      "https://abcresearchalert.com/submissions/": "7961a777b373aa239d7fe5fc665929b1c6b3c64460d03838c026c9eb9d089a96",
+      "https://abcresearchalert.com/thesis/": "fada11f06bc88aa3e222da0b1af2e4712d7f84d11f261a41b7353d75136d71c0"
     }
   },
   "limitations": {
@@ -4147,5 +4435,5 @@
     "Google Scholar": "Title search URLs only; no supported verification API.",
     "LOCKSS": "Application pending; acceptance not confirmed."
   },
-  "last_run": "2026-12-27T07:12:28.491647+00:00"
+  "last_run": "2026-12-29T09:58:12.602046+00:00"
 }
