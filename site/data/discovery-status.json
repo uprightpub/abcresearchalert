@@ -434,7 +434,7 @@
           "status": "unavailable",
           "url": "",
           "reason": "HTTP 429",
-          "checked": "2026-12-30T09:49:36.140029+00:00"
+          "checked": "2026-12-31T09:49:44.730184+00:00"
         },
         "OpenAIRE": {
           "status": "verified",
@@ -470,13 +470,13 @@
           "status": "not_found",
           "url": "",
           "reason": "No exact DOI in API response",
-          "checked": "2026-12-30T09:49:36.140029+00:00"
+          "checked": "2026-12-31T09:49:44.730184+00:00"
         },
         "Semantic Scholar": {
           "status": "unavailable",
           "url": "",
           "reason": "HTTP 429",
-          "checked": "2026-12-30T09:49:36.140029+00:00"
+          "checked": "2026-12-31T09:49:44.730184+00:00"
         },
         "OpenAIRE": {
           "status": "verified",
@@ -512,13 +512,13 @@
           "status": "not_found",
           "url": "",
           "reason": "No exact DOI in API response",
-          "checked": "2026-12-30T09:49:36.140029+00:00"
+          "checked": "2026-12-31T09:49:44.730184+00:00"
         },
         "Semantic Scholar": {
           "status": "unavailable",
           "url": "",
           "reason": "HTTP 429",
-          "checked": "2026-12-30T09:49:36.140029+00:00"
+          "checked": "2026-12-31T09:49:44.730184+00:00"
         },
         "OpenAIRE": {
           "status": "verified",
@@ -596,13 +596,13 @@
           "status": "not_found",
           "url": "",
           "reason": "No exact DOI in API response",
-          "checked": "2026-12-30T09:49:36.140029+00:00"
+          "checked": "2026-12-31T09:49:44.730184+00:00"
         },
         "Semantic Scholar": {
           "status": "unavailable",
           "url": "",
           "reason": "HTTP 429",
-          "checked": "2026-12-30T09:49:36.140029+00:00"
+          "checked": "2026-12-31T09:49:44.730184+00:00"
         },
         "OpenAIRE": {
           "status": "verified",
@@ -644,7 +644,7 @@
           "status": "unavailable",
           "url": "",
           "reason": "HTTP 429",
-          "checked": "2026-12-30T09:49:36.140029+00:00"
+          "checked": "2026-12-31T09:49:44.730184+00:00"
         },
         "OpenAIRE": {
           "status": "verified",
@@ -686,7 +686,7 @@
           "status": "unavailable",
           "url": "",
           "reason": "HTTP 429",
-          "checked": "2026-12-30T09:49:36.140029+00:00"
+          "checked": "2026-12-31T09:49:44.730184+00:00"
         },
         "OpenAIRE": {
           "status": "verified",
@@ -728,7 +728,7 @@
           "status": "unavailable",
           "url": "",
           "reason": "HTTP 429",
-          "checked": "2026-12-30T09:49:36.140029+00:00"
+          "checked": "2026-12-31T09:49:44.730184+00:00"
         },
         "OpenAIRE": {
           "status": "verified",
@@ -770,7 +770,7 @@
           "status": "unavailable",
           "url": "",
           "reason": "HTTP 429",
-          "checked": "2026-12-30T09:49:36.140029+00:00"
+          "checked": "2026-12-31T09:49:44.730184+00:00"
         },
         "OpenAIRE": {
           "status": "verified",
@@ -812,7 +812,7 @@
           "status": "unavailable",
           "url": "",
           "reason": "HTTP 429",
-          "checked": "2026-12-30T09:49:36.140029+00:00"
+          "checked": "2026-12-31T09:49:44.730184+00:00"
         },
         "OpenAIRE": {
           "status": "verified",
@@ -854,7 +854,7 @@
           "status": "unavailable",
           "url": "",
           "reason": "HTTP 429",
-          "checked": "2026-12-30T09:49:36.140029+00:00"
+          "checked": "2026-12-31T09:49:44.730184+00:00"
         },
         "OpenAIRE": {
           "status": "verified",
@@ -896,7 +896,7 @@
           "status": "unavailable",
           "url": "",
           "reason": "HTTP 429",
-          "checked": "2026-12-30T09:49:36.140029+00:00"
+          "checked": "2026-12-31T09:49:44.730184+00:00"
         },
         "OpenAIRE": {
           "status": "verified",
@@ -938,7 +938,7 @@
           "status": "unavailable",
           "url": "",
           "reason": "HTTP 429",
-          "checked": "2026-12-30T09:49:36.140029+00:00"
+          "checked": "2026-12-31T09:49:44.730184+00:00"
         },
         "OpenAIRE": {
           "status": "verified",
@@ -980,7 +980,7 @@
           "status": "unavailable",
           "url": "",
           "reason": "HTTP 429",
-          "checked": "2026-12-30T09:49:36.140029+00:00"
+          "checked": "2026-12-31T09:49:44.730184+00:00"
         },
         "OpenAIRE": {
           "status": "verified",
@@ -1022,7 +1022,7 @@
           "status": "unavailable",
           "url": "",
           "reason": "HTTP 429",
-          "checked": "2026-12-30T09:49:36.140029+00:00"
+          "checked": "2026-12-31T09:49:44.730184+00:00"
         },
         "OpenAIRE": {
           "status": "verified",
@@ -1064,7 +1064,7 @@
           "status": "unavailable",
           "url": "",
           "reason": "HTTP 429",
-          "checked": "2026-12-30T09:49:36.140029+00:00"
+          "checked": "2026-12-31T09:49:44.730184+00:00"
         },
         "OpenAIRE": {
           "status": "verified",
@@ -1106,7 +1106,7 @@
           "status": "unavailable",
           "url": "",
           "reason": "HTTP 429",
-          "checked": "2026-12-30T09:49:36.140029+00:00"
+          "checked": "2026-12-31T09:49:44.730184+00:00"
         },
         "OpenAIRE": {
           "status": "verified",
@@ -1148,7 +1148,7 @@
           "status": "unavailable",
           "url": "",
           "reason": "HTTP 429",
-          "checked": "2026-12-30T09:49:36.140029+00:00"
+          "checked": "2026-12-31T09:49:44.730184+00:00"
         },
         "OpenAIRE": {
           "status": "verified",
@@ -1190,7 +1190,7 @@
           "status": "unavailable",
           "url": "",
           "reason": "HTTP 429",
-          "checked": "2026-12-30T09:49:36.140029+00:00"
+          "checked": "2026-12-31T09:49:44.730184+00:00"
         },
         "OpenAIRE": {
           "status": "verified",
@@ -1232,7 +1232,7 @@
           "status": "unavailable",
           "url": "",
           "reason": "HTTP 429",
-          "checked": "2026-12-30T09:49:36.140029+00:00"
+          "checked": "2026-12-31T09:49:44.730184+00:00"
         },
         "OpenAIRE": {
           "status": "verified",
@@ -1274,7 +1274,7 @@
           "status": "unavailable",
           "url": "",
           "reason": "HTTP 429",
-          "checked": "2026-12-30T09:49:36.140029+00:00"
+          "checked": "2026-12-31T09:49:44.730184+00:00"
         },
         "OpenAIRE": {
           "status": "verified",
@@ -1316,7 +1316,7 @@
           "status": "unavailable",
           "url": "",
           "reason": "HTTP 429",
-          "checked": "2026-12-30T09:49:36.140029+00:00"
+          "checked": "2026-12-31T09:49:44.730184+00:00"
         },
         "OpenAIRE": {
           "status": "verified",
@@ -1358,7 +1358,7 @@
           "status": "unavailable",
           "url": "",
           "reason": "HTTP 429",
-          "checked": "2026-12-30T09:49:36.140029+00:00"
+          "checked": "2026-12-31T09:49:44.730184+00:00"
         },
         "OpenAIRE": {
           "status": "verified",
@@ -1400,7 +1400,7 @@
           "status": "unavailable",
           "url": "",
           "reason": "HTTP 429",
-          "checked": "2026-12-30T09:49:36.140029+00:00"
+          "checked": "2026-12-31T09:49:44.730184+00:00"
         },
         "OpenAIRE": {
           "status": "verified",
@@ -1442,7 +1442,7 @@
           "status": "unavailable",
           "url": "",
           "reason": "HTTP 429",
-          "checked": "2026-12-30T09:49:36.140029+00:00"
+          "checked": "2026-12-31T09:49:44.730184+00:00"
         },
         "OpenAIRE": {
           "status": "verified",
@@ -1484,7 +1484,7 @@
           "status": "unavailable",
           "url": "",
           "reason": "HTTP 429",
-          "checked": "2026-12-30T09:49:36.140029+00:00"
+          "checked": "2026-12-31T09:49:44.730184+00:00"
         },
         "OpenAIRE": {
           "status": "verified",
@@ -1526,7 +1526,7 @@
           "status": "unavailable",
           "url": "",
           "reason": "HTTP 429",
-          "checked": "2026-12-30T09:49:36.140029+00:00"
+          "checked": "2026-12-31T09:49:44.730184+00:00"
         },
         "OpenAIRE": {
           "status": "verified",
@@ -1568,7 +1568,7 @@
           "status": "unavailable",
           "url": "",
           "reason": "HTTP 429",
-          "checked": "2026-12-30T09:49:36.140029+00:00"
+          "checked": "2026-12-31T09:49:44.730184+00:00"
         },
         "OpenAIRE": {
           "status": "verified",
@@ -1610,7 +1610,7 @@
           "status": "unavailable",
           "url": "",
           "reason": "HTTP 429",
-          "checked": "2026-12-30T09:49:36.140029+00:00"
+          "checked": "2026-12-31T09:49:44.730184+00:00"
         },
         "OpenAIRE": {
           "status": "verified",
@@ -1652,7 +1652,7 @@
           "status": "unavailable",
           "url": "",
           "reason": "HTTP 429",
-          "checked": "2026-12-30T09:49:36.140029+00:00"
+          "checked": "2026-12-31T09:49:44.730184+00:00"
         },
         "OpenAIRE": {
           "status": "verified",
@@ -1694,7 +1694,7 @@
           "status": "unavailable",
           "url": "",
           "reason": "HTTP 429",
-          "checked": "2026-12-30T09:49:36.140029+00:00"
+          "checked": "2026-12-31T09:49:44.730184+00:00"
         },
         "OpenAIRE": {
           "status": "verified",
@@ -1736,7 +1736,7 @@
           "status": "unavailable",
           "url": "",
           "reason": "HTTP 429",
-          "checked": "2026-12-30T09:49:36.140029+00:00"
+          "checked": "2026-12-31T09:49:44.730184+00:00"
         },
         "OpenAIRE": {
           "status": "verified",
@@ -1820,7 +1820,7 @@
           "status": "unavailable",
           "url": "",
           "reason": "HTTP 429",
-          "checked": "2026-12-30T09:49:36.140029+00:00"
+          "checked": "2026-12-31T09:49:44.730184+00:00"
         },
         "OpenAIRE": {
           "status": "verified",
@@ -1862,7 +1862,7 @@
           "status": "unavailable",
           "url": "",
           "reason": "HTTP 429",
-          "checked": "2026-12-30T09:49:36.140029+00:00"
+          "checked": "2026-12-31T09:49:44.730184+00:00"
         },
         "OpenAIRE": {
           "status": "verified",
@@ -1904,7 +1904,7 @@
           "status": "unavailable",
           "url": "",
           "reason": "HTTP 429",
-          "checked": "2026-12-30T09:49:36.140029+00:00"
+          "checked": "2026-12-31T09:49:44.730184+00:00"
         },
         "OpenAIRE": {
           "status": "verified",
@@ -1946,7 +1946,7 @@
           "status": "unavailable",
           "url": "",
           "reason": "HTTP 429",
-          "checked": "2026-12-30T09:49:36.140029+00:00"
+          "checked": "2026-12-31T09:49:44.730184+00:00"
         },
         "OpenAIRE": {
           "status": "verified",
@@ -1988,7 +1988,7 @@
           "status": "unavailable",
           "url": "",
           "reason": "HTTP 429",
-          "checked": "2026-12-30T09:49:36.140029+00:00"
+          "checked": "2026-12-31T09:49:44.730184+00:00"
         },
         "OpenAIRE": {
           "status": "verified",
@@ -2007,6 +2007,12 @@
           "url": "",
           "reason": "Save request HTTP 429",
           "checked": "2026-12-30T09:49:36.140029+00:00"
+        },
+        "Internet Archive": {
+          "status": "unavailable",
+          "url": "",
+          "reason": "ReadTimeout",
+          "checked": "2026-12-31T09:49:44.730184+00:00"
         }
       }
     },
@@ -2024,7 +2030,7 @@
           "status": "unavailable",
           "url": "",
           "reason": "HTTP 429",
-          "checked": "2026-12-30T09:49:36.140029+00:00"
+          "checked": "2026-12-31T09:49:44.730184+00:00"
         },
         "OpenAIRE": {
           "status": "verified",
@@ -2037,6 +2043,18 @@
           "url": "https://web.archive.org/web/20261229030402/https://abcresearchalert.com/2020/8/",
           "reason": "",
           "checked": "2026-12-29T09:58:12.602046+00:00"
+        },
+        "Wayback PDF": {
+          "status": "pending",
+          "url": "",
+          "reason": "Save request HTTP 429",
+          "checked": "2026-12-31T09:49:44.730184+00:00"
+        },
+        "Internet Archive": {
+          "status": "pending",
+          "url": "",
+          "reason": "Upload accepted; public checksum verification pending",
+          "checked": "2026-12-31T09:49:44.730184+00:00"
         }
       }
     },
@@ -2054,7 +2072,7 @@
           "status": "unavailable",
           "url": "",
           "reason": "HTTP 429",
-          "checked": "2026-12-30T09:49:36.140029+00:00"
+          "checked": "2026-12-31T09:49:44.730184+00:00"
         },
         "OpenAIRE": {
           "status": "verified",
@@ -2067,6 +2085,18 @@
           "url": "https://web.archive.org/web/20261229030332/https://abcresearchalert.com/2020/7/",
           "reason": "",
           "checked": "2026-12-29T09:58:12.602046+00:00"
+        },
+        "Wayback PDF": {
+          "status": "pending",
+          "url": "",
+          "reason": "Save request HTTP 429",
+          "checked": "2026-12-31T09:49:44.730184+00:00"
+        },
+        "Internet Archive": {
+          "status": "pending",
+          "url": "",
+          "reason": "Upload accepted; public checksum verification pending",
+          "checked": "2026-12-31T09:49:44.730184+00:00"
         }
       }
     },
@@ -2084,7 +2114,7 @@
           "status": "unavailable",
           "url": "",
           "reason": "HTTP 429",
-          "checked": "2026-12-30T09:49:36.140029+00:00"
+          "checked": "2026-12-31T09:49:44.730184+00:00"
         },
         "OpenAIRE": {
           "status": "verified",
@@ -2097,6 +2127,18 @@
           "url": "",
           "reason": "ConnectTimeout",
           "checked": "2026-12-29T09:58:12.602046+00:00"
+        },
+        "Wayback PDF": {
+          "status": "pending",
+          "url": "",
+          "reason": "Save request HTTP 429",
+          "checked": "2026-12-31T09:49:44.730184+00:00"
+        },
+        "Internet Archive": {
+          "status": "pending",
+          "url": "",
+          "reason": "Upload accepted; public checksum verification pending",
+          "checked": "2026-12-31T09:49:44.730184+00:00"
         }
       }
     },
@@ -2114,7 +2156,7 @@
           "status": "unavailable",
           "url": "",
           "reason": "HTTP 429",
-          "checked": "2026-12-30T09:49:36.140029+00:00"
+          "checked": "2026-12-31T09:49:44.730184+00:00"
         },
         "OpenAIRE": {
           "status": "verified",
@@ -2127,6 +2169,18 @@
           "url": "",
           "reason": "ConnectTimeout",
           "checked": "2026-12-29T09:58:12.602046+00:00"
+        },
+        "Wayback PDF": {
+          "status": "pending",
+          "url": "",
+          "reason": "Save request HTTP 429",
+          "checked": "2026-12-31T09:49:44.730184+00:00"
+        },
+        "Internet Archive": {
+          "status": "pending",
+          "url": "",
+          "reason": "Upload accepted; public checksum verification pending",
+          "checked": "2026-12-31T09:49:44.730184+00:00"
         }
       }
     },
@@ -2144,7 +2198,7 @@
           "status": "unavailable",
           "url": "",
           "reason": "HTTP 429",
-          "checked": "2026-12-30T09:49:36.140029+00:00"
+          "checked": "2026-12-31T09:49:44.730184+00:00"
         },
         "OpenAIRE": {
           "status": "verified",
@@ -2157,6 +2211,18 @@
           "url": "",
           "reason": "ConnectionError",
           "checked": "2026-12-29T09:58:12.602046+00:00"
+        },
+        "Wayback PDF": {
+          "status": "pending",
+          "url": "",
+          "reason": "Save request HTTP 429",
+          "checked": "2026-12-31T09:49:44.730184+00:00"
+        },
+        "Internet Archive": {
+          "status": "pending",
+          "url": "",
+          "reason": "Upload accepted; public checksum verification pending",
+          "checked": "2026-12-31T09:49:44.730184+00:00"
         }
       }
     },
@@ -2174,7 +2240,7 @@
           "status": "unavailable",
           "url": "",
           "reason": "HTTP 429",
-          "checked": "2026-12-30T09:49:36.140029+00:00"
+          "checked": "2026-12-31T09:49:44.730184+00:00"
         },
         "OpenAIRE": {
           "status": "verified",
@@ -2187,6 +2253,18 @@
           "url": "",
           "reason": "HTTP 503",
           "checked": "2026-12-29T09:58:12.602046+00:00"
+        },
+        "Wayback PDF": {
+          "status": "pending",
+          "url": "",
+          "reason": "Save request HTTP 429",
+          "checked": "2026-12-31T09:49:44.730184+00:00"
+        },
+        "Internet Archive": {
+          "status": "unavailable",
+          "url": "",
+          "reason": "HTTPError",
+          "checked": "2026-12-31T09:49:44.730184+00:00"
         }
       }
     },
@@ -2204,7 +2282,7 @@
           "status": "unavailable",
           "url": "",
           "reason": "HTTP 429",
-          "checked": "2026-12-30T09:49:36.140029+00:00"
+          "checked": "2026-12-31T09:49:44.730184+00:00"
         },
         "OpenAIRE": {
           "status": "verified",
@@ -2217,6 +2295,18 @@
           "url": "",
           "reason": "HTTP 503",
           "checked": "2026-12-29T09:58:12.602046+00:00"
+        },
+        "Wayback PDF": {
+          "status": "pending",
+          "url": "",
+          "reason": "Save request HTTP 429",
+          "checked": "2026-12-31T09:49:44.730184+00:00"
+        },
+        "Internet Archive": {
+          "status": "unavailable",
+          "url": "",
+          "reason": "HTTPError",
+          "checked": "2026-12-31T09:49:44.730184+00:00"
         }
       }
     },
@@ -2234,7 +2324,7 @@
           "status": "unavailable",
           "url": "",
           "reason": "HTTP 429",
-          "checked": "2026-12-30T09:49:36.140029+00:00"
+          "checked": "2026-12-31T09:49:44.730184+00:00"
         },
         "OpenAIRE": {
           "status": "verified",
@@ -2247,6 +2337,12 @@
           "url": "",
           "reason": "ConnectTimeout",
           "checked": "2026-12-29T09:58:12.602046+00:00"
+        },
+        "Wayback PDF": {
+          "status": "pending",
+          "url": "",
+          "reason": "Save request HTTP 429",
+          "checked": "2026-12-31T09:49:44.730184+00:00"
         }
       }
     },
@@ -2384,7 +2480,7 @@
           "status": "unavailable",
           "url": "",
           "reason": "HTTP 429",
-          "checked": "2026-12-30T09:49:36.140029+00:00"
+          "checked": "2026-12-31T09:49:44.730184+00:00"
         },
         "OpenAIRE": {
           "status": "verified",
@@ -2414,7 +2510,7 @@
           "status": "unavailable",
           "url": "",
           "reason": "HTTP 429",
-          "checked": "2026-12-30T09:49:36.140029+00:00"
+          "checked": "2026-12-31T09:49:44.730184+00:00"
         },
         "OpenAIRE": {
           "status": "verified",
@@ -2444,7 +2540,7 @@
           "status": "unavailable",
           "url": "",
           "reason": "HTTP 429",
-          "checked": "2026-12-30T09:49:36.140029+00:00"
+          "checked": "2026-12-31T09:49:44.730184+00:00"
         },
         "OpenAIRE": {
           "status": "verified",
@@ -2474,7 +2570,7 @@
           "status": "unavailable",
           "url": "",
           "reason": "HTTP 429",
-          "checked": "2026-12-30T09:49:36.140029+00:00"
+          "checked": "2026-12-31T09:49:44.730184+00:00"
         },
         "OpenAIRE": {
           "status": "verified",
@@ -2504,7 +2600,7 @@
           "status": "unavailable",
           "url": "",
           "reason": "HTTP 429",
-          "checked": "2026-12-30T09:49:36.140029+00:00"
+          "checked": "2026-12-31T09:49:44.730184+00:00"
         },
         "OpenAIRE": {
           "status": "verified",
@@ -2534,7 +2630,7 @@
           "status": "unavailable",
           "url": "",
           "reason": "HTTP 429",
-          "checked": "2026-12-30T09:49:36.140029+00:00"
+          "checked": "2026-12-31T09:49:44.730184+00:00"
         },
         "OpenAIRE": {
           "status": "verified",
@@ -2721,6 +2817,12 @@
           "url": "https://explore.openaire.eu/search/result?id=doi_dedup___%3A%3Aa2d9c64c574762aa44aa79e4c3d0c496",
           "reason": "",
           "checked": "2026-12-27T07:12:28.491647+00:00"
+        },
+        "Wayback Machine": {
+          "status": "pending",
+          "url": "",
+          "reason": "Save request HTTP 200; awaiting public snapshot",
+          "checked": "2026-12-31T09:49:44.730184+00:00"
         }
       }
     },
@@ -2745,6 +2847,12 @@
           "url": "https://explore.openaire.eu/search/result?id=doi_dedup___%3A%3Af94b9ab834da108232c60de6f884a65d",
           "reason": "",
           "checked": "2026-12-27T07:12:28.491647+00:00"
+        },
+        "Wayback Machine": {
+          "status": "pending",
+          "url": "",
+          "reason": "Save request HTTP 200; awaiting public snapshot",
+          "checked": "2026-12-31T09:49:44.730184+00:00"
         }
       }
     },
@@ -2769,6 +2877,12 @@
           "url": "https://explore.openaire.eu/search/result?id=doi_dedup___%3A%3Aa5b12382a7a5cd035790a8f5bf82b97c",
           "reason": "",
           "checked": "2026-12-27T07:12:28.491647+00:00"
+        },
+        "Wayback Machine": {
+          "status": "pending",
+          "url": "",
+          "reason": "Save request HTTP 200; awaiting public snapshot",
+          "checked": "2026-12-31T09:49:44.730184+00:00"
         }
       }
     },
@@ -2793,6 +2907,12 @@
           "url": "https://explore.openaire.eu/search/result?id=doi_dedup___%3A%3A7ee47e741b75e40843e8492741eff668",
           "reason": "",
           "checked": "2026-12-27T07:12:28.491647+00:00"
+        },
+        "Wayback Machine": {
+          "status": "pending",
+          "url": "",
+          "reason": "Save request HTTP 429; awaiting public snapshot",
+          "checked": "2026-12-31T09:49:44.730184+00:00"
         }
       }
     },
@@ -2817,6 +2937,12 @@
           "url": "https://explore.openaire.eu/search/result?id=doi_dedup___%3A%3A39256e5300ef8b1219d21e71263f3eef",
           "reason": "",
           "checked": "2026-12-27T07:12:28.491647+00:00"
+        },
+        "Wayback Machine": {
+          "status": "pending",
+          "url": "",
+          "reason": "Save request HTTP 429; awaiting public snapshot",
+          "checked": "2026-12-31T09:49:44.730184+00:00"
         }
       }
     },
@@ -2841,6 +2967,12 @@
           "url": "https://explore.openaire.eu/search/result?id=doi_dedup___%3A%3A16507588ab04880c659623f59d4f346e",
           "reason": "",
           "checked": "2026-12-27T07:12:28.491647+00:00"
+        },
+        "Wayback Machine": {
+          "status": "pending",
+          "url": "",
+          "reason": "Save request HTTP 429; awaiting public snapshot",
+          "checked": "2026-12-31T09:49:44.730184+00:00"
         }
       }
     },
@@ -2865,6 +2997,12 @@
           "url": "https://explore.openaire.eu/search/result?id=doi_dedup___%3A%3Abde4d0548322e74edc780529eeb845b5",
           "reason": "",
           "checked": "2026-12-27T07:12:28.491647+00:00"
+        },
+        "Wayback Machine": {
+          "status": "pending",
+          "url": "",
+          "reason": "Save request HTTP 200; awaiting public snapshot",
+          "checked": "2026-12-31T09:49:44.730184+00:00"
         }
       }
     },
@@ -2889,6 +3027,12 @@
           "url": "https://explore.openaire.eu/search/result?id=doi_dedup___%3A%3A5fdf446fd35f0a8282d9243c210c52c7",
           "reason": "",
           "checked": "2026-12-27T07:12:28.491647+00:00"
+        },
+        "Wayback Machine": {
+          "status": "pending",
+          "url": "",
+          "reason": "Save request HTTP 200; awaiting public snapshot",
+          "checked": "2026-12-31T09:49:44.730184+00:00"
         }
       }
     },
@@ -2913,6 +3057,12 @@
           "url": "https://explore.openaire.eu/search/result?id=doi_dedup___%3A%3A5fa5d9a13b899b2015274b8e6b70f683",
           "reason": "",
           "checked": "2026-12-27T07:12:28.491647+00:00"
+        },
+        "Wayback Machine": {
+          "status": "pending",
+          "url": "",
+          "reason": "Save request HTTP 200; awaiting public snapshot",
+          "checked": "2026-12-31T09:49:44.730184+00:00"
         }
       }
     },
@@ -2937,6 +3087,12 @@
           "url": "https://explore.openaire.eu/search/result?id=doi_dedup___%3A%3Ab6d8a2d75f8b7532f50502d081e74736",
           "reason": "",
           "checked": "2026-12-29T09:58:12.602046+00:00"
+        },
+        "Wayback Machine": {
+          "status": "pending",
+          "url": "",
+          "reason": "Save request HTTP 429; awaiting public snapshot",
+          "checked": "2026-12-31T09:49:44.730184+00:00"
         }
       }
     },
@@ -2961,6 +3117,12 @@
           "url": "https://explore.openaire.eu/search/result?id=doi_dedup___%3A%3A6b6d770c384990ea7a51d9398ee35ac0",
           "reason": "",
           "checked": "2026-12-29T09:58:12.602046+00:00"
+        },
+        "Wayback Machine": {
+          "status": "pending",
+          "url": "",
+          "reason": "Save request HTTP 429; awaiting public snapshot",
+          "checked": "2026-12-31T09:49:44.730184+00:00"
         }
       }
     },
@@ -2985,6 +3147,12 @@
           "url": "https://explore.openaire.eu/search/result?id=doi_________%3A%3A8437713882b1b1d3fb2a130244dff973",
           "reason": "",
           "checked": "2026-12-29T09:58:12.602046+00:00"
+        },
+        "Wayback Machine": {
+          "status": "pending",
+          "url": "",
+          "reason": "Save request HTTP 429; awaiting public snapshot",
+          "checked": "2026-12-31T09:49:44.730184+00:00"
         }
       }
     },
@@ -3891,6 +4059,12 @@
           "url": "",
           "reason": "HTTP 429",
           "checked": "2026-12-27T06:11:59.910578+00:00"
+        },
+        "OpenAIRE": {
+          "status": "verified",
+          "url": "https://explore.openaire.eu/search/result?id=doi_dedup___%3A%3Ab5a32a4246fbc12be87af7aea1ce2641",
+          "reason": "",
+          "checked": "2026-12-31T09:49:44.730184+00:00"
         }
       }
     },
@@ -3909,6 +4083,12 @@
           "url": "",
           "reason": "HTTP 429",
           "checked": "2026-12-27T06:11:59.910578+00:00"
+        },
+        "OpenAIRE": {
+          "status": "verified",
+          "url": "https://explore.openaire.eu/search/result?id=doi_dedup___%3A%3A9874a8d7a500563794de8a1f5b0242c6",
+          "reason": "",
+          "checked": "2026-12-31T09:49:44.730184+00:00"
         }
       }
     },
@@ -3927,6 +4107,12 @@
           "url": "",
           "reason": "HTTP 429",
           "checked": "2026-12-27T06:11:59.910578+00:00"
+        },
+        "OpenAIRE": {
+          "status": "verified",
+          "url": "https://explore.openaire.eu/search/result?id=doi_dedup___%3A%3A1d8829673ec3db49fbbd63be7a1891dd",
+          "reason": "",
+          "checked": "2026-12-31T09:49:44.730184+00:00"
         }
       }
     },
@@ -3945,6 +4131,12 @@
           "url": "",
           "reason": "HTTP 429",
           "checked": "2026-12-27T06:11:59.910578+00:00"
+        },
+        "OpenAIRE": {
+          "status": "verified",
+          "url": "https://explore.openaire.eu/search/result?id=doi_dedup___%3A%3A9b26d19273b280251cbff8d3ab4c4162",
+          "reason": "",
+          "checked": "2026-12-31T09:49:44.730184+00:00"
         }
       }
     },
@@ -3963,6 +4155,12 @@
           "url": "",
           "reason": "HTTP 429",
           "checked": "2026-12-27T06:11:59.910578+00:00"
+        },
+        "OpenAIRE": {
+          "status": "verified",
+          "url": "https://explore.openaire.eu/search/result?id=doi_dedup___%3A%3Adec2eb3819e321b2c3dc8e9b2e985ba4",
+          "reason": "",
+          "checked": "2026-12-31T09:49:44.730184+00:00"
         }
       }
     },
@@ -3981,6 +4179,12 @@
           "url": "",
           "reason": "HTTP 429",
           "checked": "2026-12-27T06:11:59.910578+00:00"
+        },
+        "OpenAIRE": {
+          "status": "verified",
+          "url": "https://explore.openaire.eu/search/result?id=doi_dedup___%3A%3Ad35e7bf179c3076474fc46f80f6cef53",
+          "reason": "",
+          "checked": "2026-12-31T09:49:44.730184+00:00"
         }
       }
     },
@@ -3999,6 +4203,12 @@
           "url": "",
           "reason": "HTTP 429",
           "checked": "2026-12-27T06:11:59.910578+00:00"
+        },
+        "OpenAIRE": {
+          "status": "verified",
+          "url": "https://explore.openaire.eu/search/result?id=doi_dedup___%3A%3Ab88888213659a567f5b57078f69624f5",
+          "reason": "",
+          "checked": "2026-12-31T09:49:44.730184+00:00"
         }
       }
     },
@@ -4017,6 +4227,12 @@
           "url": "",
           "reason": "HTTP 429",
           "checked": "2026-12-27T06:11:59.910578+00:00"
+        },
+        "OpenAIRE": {
+          "status": "verified",
+          "url": "https://explore.openaire.eu/search/result?id=doi_dedup___%3A%3A24e68bb239f4484a4b1bf9b27db4d570",
+          "reason": "",
+          "checked": "2026-12-31T09:49:44.730184+00:00"
         }
       }
     },
@@ -4035,6 +4251,12 @@
           "url": "",
           "reason": "HTTP 429",
           "checked": "2026-12-27T06:11:59.910578+00:00"
+        },
+        "OpenAIRE": {
+          "status": "verified",
+          "url": "https://explore.openaire.eu/search/result?id=doi_dedup___%3A%3Accccb148f427790a038341f11056284a",
+          "reason": "",
+          "checked": "2026-12-31T09:49:44.730184+00:00"
         }
       }
     },
@@ -4053,6 +4275,12 @@
           "url": "",
           "reason": "HTTP 429",
           "checked": "2026-12-27T06:11:59.910578+00:00"
+        },
+        "OpenAIRE": {
+          "status": "verified",
+          "url": "https://explore.openaire.eu/search/result?id=doi_dedup___%3A%3Ace1386a283b8e1a7828b0d2c2a419fe3",
+          "reason": "",
+          "checked": "2026-12-31T09:49:44.730184+00:00"
         }
       }
     },
@@ -4071,6 +4299,12 @@
           "url": "",
           "reason": "HTTP 429",
           "checked": "2026-12-27T06:11:59.910578+00:00"
+        },
+        "OpenAIRE": {
+          "status": "verified",
+          "url": "https://explore.openaire.eu/search/result?id=doi_dedup___%3A%3A5bb02b81e995ebf9654d19ca3429d848",
+          "reason": "",
+          "checked": "2026-12-31T09:49:44.730184+00:00"
         }
       }
     },
@@ -4089,6 +4323,12 @@
           "url": "",
           "reason": "HTTP 429",
           "checked": "2026-12-27T06:11:59.910578+00:00"
+        },
+        "OpenAIRE": {
+          "status": "verified",
+          "url": "https://explore.openaire.eu/search/result?id=doi_dedup___%3A%3Ad3e17a9cddd5fb7bc3df82dfb98c9cd5",
+          "reason": "",
+          "checked": "2026-12-31T09:49:44.730184+00:00"
         }
       }
     },
@@ -4107,6 +4347,12 @@
           "url": "",
           "reason": "HTTP 429",
           "checked": "2026-12-27T06:11:59.910578+00:00"
+        },
+        "OpenAIRE": {
+          "status": "verified",
+          "url": "https://explore.openaire.eu/search/result?id=doi_dedup___%3A%3Aa9daa5c33ee5fdb598514ac204f05c42",
+          "reason": "",
+          "checked": "2026-12-31T09:49:44.730184+00:00"
         }
       }
     },
@@ -4125,6 +4371,12 @@
           "url": "",
           "reason": "HTTP 429",
           "checked": "2026-12-27T06:11:59.910578+00:00"
+        },
+        "OpenAIRE": {
+          "status": "verified",
+          "url": "https://explore.openaire.eu/search/result?id=doi_dedup___%3A%3Ad9eca08b2b880b477daf4b34a73fb6a0",
+          "reason": "",
+          "checked": "2026-12-31T09:49:44.730184+00:00"
         }
       }
     },
@@ -4143,6 +4395,12 @@
           "url": "",
           "reason": "HTTP 429",
           "checked": "2026-12-27T06:11:59.910578+00:00"
+        },
+        "OpenAIRE": {
+          "status": "verified",
+          "url": "https://explore.openaire.eu/search/result?id=doi_dedup___%3A%3A532d5ca6eeeb9b611bf2d9770324d4b6",
+          "reason": "",
+          "checked": "2026-12-31T09:49:44.730184+00:00"
         }
       }
     },
@@ -4161,6 +4419,12 @@
           "url": "",
           "reason": "HTTP 429",
           "checked": "2026-12-27T06:11:59.910578+00:00"
+        },
+        "OpenAIRE": {
+          "status": "verified",
+          "url": "https://explore.openaire.eu/search/result?id=doi_dedup___%3A%3A0853c6d07c64dfb04582d9252fa234a4",
+          "reason": "",
+          "checked": "2026-12-31T09:49:44.730184+00:00"
         }
       }
     },
@@ -4179,6 +4443,12 @@
           "url": "",
           "reason": "HTTP 429",
           "checked": "2026-12-27T06:11:59.910578+00:00"
+        },
+        "OpenAIRE": {
+          "status": "verified",
+          "url": "https://explore.openaire.eu/search/result?id=doi_dedup___%3A%3A60018361a1d4598062f0a813f2968aa1",
+          "reason": "",
+          "checked": "2026-12-31T09:49:44.730184+00:00"
         }
       }
     },
@@ -4197,6 +4467,12 @@
           "url": "",
           "reason": "HTTP 429",
           "checked": "2026-12-27T06:11:59.910578+00:00"
+        },
+        "OpenAIRE": {
+          "status": "verified",
+          "url": "https://explore.openaire.eu/search/result?id=doi_dedup___%3A%3A03fad0c6787ef15b8d33723c2ba79d6d",
+          "reason": "",
+          "checked": "2026-12-31T09:49:44.730184+00:00"
         }
       }
     },
@@ -4215,6 +4491,12 @@
           "url": "",
           "reason": "HTTP 429",
           "checked": "2026-12-27T06:11:59.910578+00:00"
+        },
+        "OpenAIRE": {
+          "status": "verified",
+          "url": "https://explore.openaire.eu/search/result?id=doi_dedup___%3A%3Ade6199f66e293eaf0f5e3d557cf4b547",
+          "reason": "",
+          "checked": "2026-12-31T09:49:44.730184+00:00"
         }
       }
     },
@@ -4233,6 +4515,12 @@
           "url": "",
           "reason": "HTTP 429",
           "checked": "2026-12-27T06:11:59.910578+00:00"
+        },
+        "OpenAIRE": {
+          "status": "verified",
+          "url": "https://explore.openaire.eu/search/result?id=doi_dedup___%3A%3Abe6c759da0df785f4629fc3053d1fd7a",
+          "reason": "",
+          "checked": "2026-12-31T09:49:44.730184+00:00"
         }
       }
     },
@@ -4491,8 +4779,8 @@
   },
   "indexnow": {
     "last_attempt": {
-      "date": "2026-12-30T09:49:36.140029+00:00",
-      "submitted": 29,
+      "date": "2026-12-31T09:49:44.730184+00:00",
+      "submitted": 20,
       "http": 200
     },
     "hashes": {
@@ -4525,29 +4813,29 @@
       "https://abcresearchalert.com/2015/8/": "7801ffdb428acd0670d66bb898fbef4d97c3f67b7f9f23d4e9e68bbb32b906ea",
       "https://abcresearchalert.com/2015/9/": "331368ccdf18a2f62aaad4c23f3d57cb971c6f36670dbaab16ee4ee6b1cc17cf",
       "https://abcresearchalert.com/2016/1/": "d109fcd9e17297afedfef9d10d5618dbbfa4532e6d40ab547fc0caf07d5087ec",
-      "https://abcresearchalert.com/2016/10/": "463e2c142fbedf29d64d6acb4e6b6bb7ea8655d720622283bde2357f16469e74",
+      "https://abcresearchalert.com/2016/10/": "79298e737c711564a0ba571867050bfe478c6fb3d0d45461b264a34ad9c109c9",
       "https://abcresearchalert.com/2016/2/": "61fbbfbeb9c1803181e03d3fcaf0b41bc650d2362b1dd5ca00b368745c7de7e8",
       "https://abcresearchalert.com/2016/3/": "a7f88517cb1daaf87aacfcaaaeea4c11c17d88c0447bae0b3765feb04ccf403f",
       "https://abcresearchalert.com/2016/4/": "f06ac8a99a0563dd542e29151df0538e14c9907824ade369a9ec6a71a1e52f8e",
       "https://abcresearchalert.com/2016/5/": "96a0e948d7dfbf1d4b020bfad863d987b452348ff7f8775f261fac8094e083f4",
       "https://abcresearchalert.com/2016/6/": "f728fe67d395b047ea5d37aa8c0eaa68048feb3df9154c633d7e3c8238922def",
-      "https://abcresearchalert.com/2016/7/": "34c569631f11af97f5f6c2060d2d355e3c3b5bb33c016162a24dc93d2d93149f",
-      "https://abcresearchalert.com/2016/8/": "cd6836fd24f81bfdc9094764309e3b64373063b9fc55006edb41df8f7cd73114",
-      "https://abcresearchalert.com/2016/9/": "0f69a7174a911059afdff08867a2b98916eebfc7bde5d57c61b43d3a6f7247ed",
-      "https://abcresearchalert.com/2017/1/": "e4bf9951c25c032a076c980db7614982c923782f11b96a45918231fa4d1c9749",
-      "https://abcresearchalert.com/2017/10/": "cfba12e881967f8061f5cdd33f26725cdb7f18c2277305dcccc5013351dc33a8",
-      "https://abcresearchalert.com/2017/11/": "4df87a65fed9a89cfecd61cfa7d4d7c570296a1f31805e8ab1fb7a6c0f3c36ed",
-      "https://abcresearchalert.com/2017/12/": "0ffaa36bba004c8b71e9e7dd17e812ca181b42a504e0d2794f59747e4e7d2c6b",
-      "https://abcresearchalert.com/2017/13/": "cdd29077d9911b13d85f3d51b08924ad532a8cb2fd2a6aac1a1778fae1cb7e51",
-      "https://abcresearchalert.com/2017/2/": "1ea01392ea21b391e6d811ff2a2dc813b36a1496affc4860a79b35eef894aee7",
-      "https://abcresearchalert.com/2017/3/": "97a1b05bbef3d5d7e2c393b77dc460f3285630ba4876f977a02f204725860ff8",
-      "https://abcresearchalert.com/2017/4/": "4bce6632876ae0cb8b7b4077b25354e72f3b8564922e2ad1ea624d16c0c1d017",
-      "https://abcresearchalert.com/2017/5/": "95f40276729c0a3e6ebaaa608c6dd22ff359dfd7753bb3aacd4d017a692e47bd",
-      "https://abcresearchalert.com/2017/6/": "34c246e3f1da7849a95120ba86d5d8d20a1e889a72504553151b8306bbba139d",
-      "https://abcresearchalert.com/2017/7/": "ebc05b6c61d14374b8a280a94a2676b451029d7ca7b58bf4dba293c5a54f61ae",
-      "https://abcresearchalert.com/2017/8/": "1a469c87dfa0c2fce132b12e6b430a3c7ea6829fe7141d9252fe9e16117f0dce",
-      "https://abcresearchalert.com/2017/9/": "8a080f356b1cfe5c53eb6ed4904567b5650fdbc762045b52882af1f60610e477",
-      "https://abcresearchalert.com/2018/1/": "7c11387ffd3744bdeb4f8bedf1a2540ff2e47355de49e4c3891cff7ec38a70df",
+      "https://abcresearchalert.com/2016/7/": "6f6f76aa7079e25a7958f46fc377bfa1ad8d785a6724ed76da1c87453bbebee8",
+      "https://abcresearchalert.com/2016/8/": "0e6a4d3b5a201bcd1ec4495394f32d20d6f7aa79317927a7b026b58e1b1e062a",
+      "https://abcresearchalert.com/2016/9/": "343506effefbe83086830298767e628bf549d00bd857567ba503b3331d360e58",
+      "https://abcresearchalert.com/2017/1/": "f2f7795f64f6254924515aea28d6d55a86698fd2a4589748b003d35e7cfdf1d6",
+      "https://abcresearchalert.com/2017/10/": "909b563e21f3739547a3eaa43f79bba4de6e0a6550b297a6b4bb4ce8ba213ed2",
+      "https://abcresearchalert.com/2017/11/": "5b704d49e310b152f0ce4043c4f87c397efdf242932190696e07ed67d2d5872f",
+      "https://abcresearchalert.com/2017/12/": "b784c57a16dd7cf0fdffda7c3ce64594952bac3bbf297acb7cc762b5149cc495",
+      "https://abcresearchalert.com/2017/13/": "e1f455e508b1767358253ee26d092c06e5182ae412814cba136b41dd78a609ce",
+      "https://abcresearchalert.com/2017/2/": "42699e7d017fdbb462197e630e8dbef27da19607f5dac8384b69bd91e2bafbfc",
+      "https://abcresearchalert.com/2017/3/": "675e279bef17f7fbad39e84d45ce24bbebe708c997a19e7bb8e2910a6af28d32",
+      "https://abcresearchalert.com/2017/4/": "36deed21a16421f2ef60151fc5b9748e9a100d973b68e8fc6741ffd79adc5c8f",
+      "https://abcresearchalert.com/2017/5/": "648887e26f1dd2c3201319d7eb614f85bdd3f84d66484599dd4da907a088b38a",
+      "https://abcresearchalert.com/2017/6/": "4ff8ded1dd31b4be7a56767c7067fcb4f678d85cda858dd45ae40413a255929e",
+      "https://abcresearchalert.com/2017/7/": "8c21ac2f420e024df8a4767a6b1d2cc37a41dcf8883c87c6ae4d6c16066e2f8c",
+      "https://abcresearchalert.com/2017/8/": "8c45fc7c2b374b561ef328570422a483dfd273b898490249d68e19181bd62529",
+      "https://abcresearchalert.com/2017/9/": "9ee993ee68f03a29a9648e8e6d0b4cf35a2a83a52233c7642651117c3bb9d527",
+      "https://abcresearchalert.com/2018/1/": "fe66ca18c67a30f109cf83061b4869939700eb9617631158c0e6e19eeaf29508",
       "https://abcresearchalert.com/2018/10/": "054a8e3a01c5875b253a22358261deb3353f008e786491538d43856c7ee1784d",
       "https://abcresearchalert.com/2018/11/": "a538c308fb3d8fec27455554741d6c476b3e984eaab075754415f1491e741444",
       "https://abcresearchalert.com/2018/12/": "607086efe3cc659be788be09ea9d76b35bca9eb34e14e6ebe9a0ebccc371e12e",
@@ -4558,10 +4846,10 @@
       "https://abcresearchalert.com/2018/17/": "74a07983921b05391451a539f11f05834008ff2df09d843aee02a7dca00b8774",
       "https://abcresearchalert.com/2018/18/": "c534a1f70e178af4e51782fad4a0bd173576513b145ab3782f95a2a84e84c339",
       "https://abcresearchalert.com/2018/19/": "37bd8970bccb0978c34aa9f153d2fb45ddfe0b23d55c2428ed8074f45c814562",
-      "https://abcresearchalert.com/2018/2/": "e28bbfeddca4ae979f91e6a94d7768061a56a3d99706a281ce164cdb20d9c590",
+      "https://abcresearchalert.com/2018/2/": "a8007507ea62078431fdc7bcaf5718f670f8f46517430ee36c2120cd272472d0",
       "https://abcresearchalert.com/2018/20/": "a7e27eb27ff7fa17cbada2517e1043f3fa09551da33d957230ddb5052ce69160",
       "https://abcresearchalert.com/2018/21/": "97b0f66b8819b9fcbeeac692a38ed38e8586bdb068e34c4ebcbf5cd4583eb1b5",
-      "https://abcresearchalert.com/2018/3/": "c0b4e7aaeb6ecf0348f1c6d2ddfc693d61ea314ea37ab3b37c5dbd2bb3a9a946",
+      "https://abcresearchalert.com/2018/3/": "5b096769e7e22c59ee02c9ba6b0c32e91e9e1c67a9397fd1bf1fafc008c92a1c",
       "https://abcresearchalert.com/2018/4/": "b7b733566afce5ba93bd72983e5f3064f17a2ae46cfb38b5e2c910316bf2e65d",
       "https://abcresearchalert.com/2018/5/": "c7701125ccf96d82666bd21f860103ba40ffc2afef900bd7e03860a168de02bb",
       "https://abcresearchalert.com/2018/6/": "1e33e44c15c92eef5050d0d9d69818f1a50e5adca0d8d200fc8fcc7c43148e2a",
@@ -4723,5 +5011,5 @@
     "Google Scholar": "Title search URLs only; no supported verification API.",
     "LOCKSS": "Application pending; acceptance not confirmed."
   },
-  "last_run": "2026-12-30T09:49:36.140029+00:00"
+  "last_run": "2026-12-31T09:49:44.730184+00:00"
 }
